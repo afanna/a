@@ -1,0 +1,40 @@
+{
+  "deviceProfile": "phone",
+  "deviceType": "普通直板",
+  "moduleScope": {
+    "selected": [
+      "lock",
+      "home",
+      "icons",
+      "aod",
+      "skin",
+      "control-center",
+      "playback",
+      "notifications",
+      "volume",
+      "charging",
+      "earphone"
+    ],
+    "skipped": ["fa", "long_take"],
+    "pending": []
+  },
+  "theme": {
+    "name": "Jay 拼贴",
+    "style": "复古胶片照片拼贴（周杰伦）",
+    "specVersion": "7.0",
+    "apiVersion": 5,
+    "direction": "暖棕底板 #5A3927 + 奶白 #FEEEE6 + 青色点缀 #53E2E9，复古胶片颗粒与胶带拼贴质感"
+  },
+  "notes": {
+    "reference": "用户上传成品.jpg（1440x3118 播放器截图，密集倾斜叠放卡片拼贴）",
+    "wallpaperSource": "collage",
+    "collage": "11 张素材（p1 p2 p5 p6 p7 p8 p9 p11 p12 p15 p20）密集拼贴，覆盖率 0.95，人脸遮挡 0、裁切 0，审计全通过",
+    "lock": "底部半透明圆角卡片 + 青色短条 + 大号时间/日期，避开人脸",
+    "home": "同一拼贴壁纸（桌面端加模糊）",
+    "icons": "ai_material 图集 93 入口，复古底板 + 奶白前景 + 青色点缀",
+    "aod": "digitalClock 独立透明配图（歌手剪影暖金边光），24 帧轻动，静图 1080x744 / 动帧 810x744",
+    "charging": "rim_scan 环形扫描 + scene 背景",
+    "earphone": "四类耳机（真无线/颈戴/智能眼镜/头戴）1440x1792 base+dark，复古拼贴纸背景",
+    "panels": "控制中心/播控中心/通知中心/音量条按 theme_palette accent 生成浅深两套"
+  }
+}

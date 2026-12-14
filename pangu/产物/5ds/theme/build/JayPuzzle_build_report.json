@@ -1,0 +1,46 @@
+{
+  "src": "D:\\小艺Work工作空间\\20261214092254\\theme",
+  "build_dir": "D:\\小艺Work工作空间\\20261214092254\\theme\\build\\JayPuzzle",
+  "out": "D:\\小艺Work工作空间\\20261214092254\\Jay拼贴.hwt",
+  "forms": [
+    "lock",
+    "home",
+    "icons",
+    "skin",
+    "aod"
+  ],
+  "profile": "phone",
+  "pc_land_resources": [],
+  "copied_files": 263,
+  "aigc": {
+    "script": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\skills\\aigc-marker-win\\scripts\\main.py",
+    "total": 219,
+    "ok": 219,
+    "failed": 0,
+    "errors": [],
+    "workers": 8,
+    "marked_backdrop_sha256": {
+      "home/base/resources/home_wallpaper_0.jpg": "c8998f46a9dbd9b7b9d120d125e309353d99c32ed2b9aaa1730574fe13ade8ce",
+      "lock/base/resources/lock_wallpaper_0.jpg": "3a4ab8028f24ce28fc5a4abaa41f46117765b8bcb58802a1bcf6523643956a7b"
+    },
+    "duration_s": 11.45,
+    "enabled": true
+  },
+  "gate": {
+    "skipped": false,
+    "returncode": 0,
+    "log": "D:\\小艺Work工作空间\\20261214092254\\theme\\build\\JayPuzzle_gate.log",
+    "json": "D:\\小艺Work工作空间\\20261214092254\\theme\\build\\JayPuzzle_gate.json",
+    "tail": [
+      "GATE_FALLBACK_BACKGROUND 512x512 source=mobile-icons/1",
+      "GATE_PROFILE phone wallpaper=1440x3120 icon=256x256",
+      "RESULT: FAIL=0 WARN=0；自动检查通过"
+    ]
+  },
+  "pack": {
+    "skipped": false,
+    "returncode": 0,
+    "size_bytes": 42629910
+  },
+  "duration_s": 18.86
+}

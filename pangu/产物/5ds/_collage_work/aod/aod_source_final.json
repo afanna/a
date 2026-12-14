@@ -1,0 +1,75 @@
+{
+  "source": "D:\\小艺Work工作空间\\20261214092254\\_collage_work\\aod\\aod_cut2.png",
+  "source_sha256": "a8bc40896913beb74e151fd7bddbd4f7a02b9dcf1ad2dc59ded9a03c16853f5b",
+  "source_size": [
+    1487,
+    2074
+  ],
+  "roi": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "roi_pixels": [
+    0,
+    0,
+    1487,
+    2074
+  ],
+  "source_content_pixels": [
+    127,
+    127,
+    1360,
+    1947
+  ],
+  "context_roi": null,
+  "context_roi_pixels": null,
+  "framed_context_pixels": null,
+  "matte": "alpha",
+  "matte_rgb": null,
+  "mask": null,
+  "mask_sha256": null,
+  "output": "D:\\小艺Work工作空间\\20261214092254\\_collage_work\\aod\\aod_art_final.png",
+  "output_sha256": "9d7663e6bacc95cf8982ffc8850ee8b39df8fa961ebede6e3408eeeda9d1a0ec",
+  "output_size": [
+    640,
+    640
+  ],
+  "subject_scale": 0.9,
+  "min_focus_scale": null,
+  "output_focus_pixels": [
+    125,
+    32,
+    515,
+    608
+  ],
+  "output_content_pixels": [
+    125,
+    32,
+    515,
+    608
+  ],
+  "asset_visible_pixels_on_black": 27101,
+  "dark_detail_lift": {
+    "requested": false,
+    "applied": false,
+    "peak_p90_before": 190,
+    "peak_p90_after": 190,
+    "gain_limit": 1.0,
+    "pixels_adjusted": 0
+  },
+  "composition": "authored",
+  "authored_black_preview": {
+    "screen_width": 220,
+    "art_size": [
+      127,
+      127
+    ],
+    "luma_at_least_48_pixels": 577,
+    "luma_at_least_80_pixels": 249,
+    "color_contrast_pixels": 0,
+    "contrast_visible_pixels": 577,
+    "edge_samples_luma_delta_at_least_12": 2177
+  }
+}

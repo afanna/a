@@ -1,0 +1,34 @@
+{
+  "src": "D:\\小艺Work工作空间\\20261214162255\\theme",
+  "build_dir": "D:\\小艺Work工作空间\\20261214162255\\theme\\build\\theme",
+  "out": "D:\\小艺Work工作空间\\20261214162255\\theme\\build\\theme.hwt",
+  "forms": [
+    "lock",
+    "home",
+    "icons",
+    "skin"
+  ],
+  "profile": "phone",
+  "pc_land_resources": [],
+  "copied_files": 216,
+  "aigc": {
+    "enabled": false
+  },
+  "gate": {
+    "skipped": false,
+    "returncode": 0,
+    "log": "D:\\小艺Work工作空间\\20261214162255\\theme\\build\\theme_gate.log",
+    "json": "D:\\小艺Work工作空间\\20261214162255\\theme\\build\\theme_gate.json",
+    "tail": [
+      "GATE_FALLBACK_BACKGROUND 512x512 source=mobile-icons/1",
+      "GATE_PROFILE phone wallpaper=1440x3120 icon=256x256",
+      "RESULT: FAIL=0 WARN=0；自动检查通过"
+    ]
+  },
+  "pack": {
+    "skipped": false,
+    "returncode": 0,
+    "size_bytes": 12576408
+  },
+  "duration_s": 3.71
+}

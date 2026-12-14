@@ -1,0 +1,11 @@
+{
+  "art": "aod_art_final.png",
+  "frames": 24,
+  "main_track": [
+    {"frame": 0},
+    {"frame": 5, "y": 6, "scale": 0.975},
+    {"frame": 12, "y": -16, "scale": 1.0},
+    {"frame": 18, "y": 4, "scale": 0.99},
+    {"frame": 23}
+  ]
+}

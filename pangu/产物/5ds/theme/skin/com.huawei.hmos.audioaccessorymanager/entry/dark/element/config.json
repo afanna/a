@@ -1,0 +1,234 @@
+{
+  "tws": {
+    "imageResource": "wt_earphone_tws.png",
+    "connectText": {
+      "textColor": "#FFFFFFFF",
+      "textSize": 0.05555555,
+      "locationY": 0.84821429,
+      "align": 0
+    },
+    "businessText": {
+      "textPrimaryColor": "#FFFFFFFF",
+      "textSecondaryColor": "#FFB8E2E4",
+      "locationY": 0.93080357
+    },
+    "leftOrSingleBattery": {
+      "smallIcon": {
+        "location": "0.10416667,0.16964286",
+        "size": "0.06666667,0.05357143",
+        "sysColor": "#FFB8E2E4"
+      },
+      "levelIcon": {
+        "location": "0.18611111,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysBorderColor": "#FFFFFFFF"
+      },
+      "chargeIcon": {
+        "location": "0.18611111,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysColor": "#FFFFFFFF"
+      },
+      "percentageText": {
+        "location": "0.27361111,0.16964286",
+        "textSize": 0.02777777,
+        "textColor": "#FFFFFFFF"
+      }
+    },
+    "rightBattery": {
+      "smallIcon": {
+        "location": "0.41527778,0.16964286",
+        "size": "0.06666667,0.05357143",
+        "sysColor": "#FFB8E2E4"
+      },
+      "levelIcon": {
+        "location": "0.49722222,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysBorderColor": "#FFFFFFFF"
+      },
+      "chargeIcon": {
+        "location": "0.49722222,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysColor": "#FFFFFFFF"
+      },
+      "percentageText": {
+        "location": "0.58472222,0.16964286",
+        "textSize": 0.02777777,
+        "textColor": "#FFFFFFFF"
+      }
+    },
+    "boxBattery": {
+      "smallIcon": {
+        "location": "0.72638889,0.16964286",
+        "size": "0.06666667,0.05357143",
+        "sysColor": "#FFB8E2E4"
+      },
+      "levelIcon": {
+        "location": "0.80833333,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysBorderColor": "#FFFFFFFF"
+      },
+      "chargeIcon": {
+        "location": "0.80833333,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysColor": "#FFFFFFFF"
+      },
+      "percentageText": {
+        "location": "0.89583333,0.16964286",
+        "textSize": 0.02777777,
+        "textColor": "#FFFFFFFF"
+      }
+    },
+    "unifyEarBattery": {
+      "smallIcon": {
+        "location": "0.25972222,0.16964286",
+        "size": "0.06666667,0.05357143",
+        "sysColor": "#FFB8E2E4"
+      },
+      "levelIcon": {
+        "location": "0.34166667,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysBorderColor": "#FFFFFFFF"
+      },
+      "chargeIcon": {
+        "location": "0.34166667,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysColor": "#FFFFFFFF"
+      },
+      "percentageText": {
+        "location": "0.42916667,0.16964286",
+        "textSize": 0.02777777,
+        "textColor": "#FFFFFFFF"
+      }
+    },
+    "unifyBoxBattery": {
+      "smallIcon": {
+        "location": "0.57083333,0.16964286",
+        "size": "0.06666667,0.05357143",
+        "sysColor": "#FFB8E2E4"
+      },
+      "levelIcon": {
+        "location": "0.65277778,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysBorderColor": "#FFFFFFFF"
+      },
+      "chargeIcon": {
+        "location": "0.65277778,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysColor": "#FFFFFFFF"
+      },
+      "percentageText": {
+        "location": "0.74027778,0.16964286",
+        "textSize": 0.02777777,
+        "textColor": "#FFFFFFFF"
+      }
+    }
+  },
+  "neckband": {
+    "imageResource": "wt_earphone_neckband.png",
+    "connectText": {
+      "textColor": "#FFFFFFFF",
+      "textSize": 0.05555555,
+      "locationY": 0.84821429,
+      "align": 0
+    },
+    "businessText": {
+      "textPrimaryColor": "#FFFFFFFF",
+      "textSecondaryColor": "#FFB8E2E4",
+      "locationY": 0.93080357
+    },
+    "leftOrSingleBattery": {
+      "smallIcon": {
+        "location": "0.41527778,0.16964286",
+        "size": "0.06666667,0.05357143",
+        "sysColor": "#FFB8E2E4"
+      },
+      "levelIcon": {
+        "location": "0.49722222,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysBorderColor": "#FFFFFFFF"
+      },
+      "chargeIcon": {
+        "location": "0.49722222,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysColor": "#FFFFFFFF"
+      },
+      "percentageText": {
+        "location": "0.58472222,0.16964286",
+        "textSize": 0.02777777,
+        "textColor": "#FFFFFFFF"
+      }
+    }
+  },
+  "glasses": {
+    "imageResource": "wt_earphone_glasses.png",
+    "connectText": {
+      "textColor": "#FFFFFFFF",
+      "textSize": 0.05555555,
+      "locationY": 0.84821429,
+      "align": 0
+    },
+    "businessText": {
+      "textPrimaryColor": "#FFFFFFFF",
+      "textSecondaryColor": "#FFB8E2E4",
+      "locationY": 0.93080357
+    },
+    "leftOrSingleBattery": {
+      "smallIcon": {
+        "location": "0.41527778,0.16964286",
+        "size": "0.06666667,0.05357143",
+        "sysColor": "#FFB8E2E4"
+      },
+      "levelIcon": {
+        "location": "0.49722222,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysBorderColor": "#FFFFFFFF"
+      },
+      "chargeIcon": {
+        "location": "0.49722222,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysColor": "#FFFFFFFF"
+      },
+      "percentageText": {
+        "location": "0.58472222,0.16964286",
+        "textSize": 0.02777777,
+        "textColor": "#FFFFFFFF"
+      }
+    }
+  },
+  "headphones": {
+    "imageResource": "wt_earphone_headphones.png",
+    "connectText": {
+      "textColor": "#FFFFFFFF",
+      "textSize": 0.05555555,
+      "locationY": 0.84821429,
+      "align": 0
+    },
+    "businessText": {
+      "textPrimaryColor": "#FFFFFFFF",
+      "textSecondaryColor": "#FFB8E2E4",
+      "locationY": 0.93080357
+    },
+    "leftOrSingleBattery": {
+      "smallIcon": {
+        "location": "0.41527778,0.16964286",
+        "size": "0.06666667,0.05357143",
+        "sysColor": "#FFB8E2E4"
+      },
+      "levelIcon": {
+        "location": "0.49722222,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysBorderColor": "#FFFFFFFF"
+      },
+      "chargeIcon": {
+        "location": "0.49722222,0.16964286",
+        "size": "0.07222222,0.04464286",
+        "sysColor": "#FFFFFFFF"
+      },
+      "percentageText": {
+        "location": "0.58472222,0.16964286",
+        "textSize": 0.02777777,
+        "textColor": "#FFFFFFFF"
+      }
+    }
+  }
+}

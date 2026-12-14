@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "model_id": "seedream-5.0-flash",
+  "input_sig": "015ed80aeb68e953b00332222c25d48e199af57bb93e3a6d963f770cd8513e3d",
+  "cache_key": "ef5a3ed4d1a8b4996b7733ca6e1a9fbf0f1c5de2b7a073883cb0094fca5f2ffa",
+  "mainline_role_hint": {
+    "schema_version": 1,
+    "contract": "ai-material/4",
+    "role": "decoration_carrier",
+    "craft": {
+      "preset": "soft",
+      "description": "Coherent restrained satin surface with legible application details."
+    },
+    "input_sig": "015ed80aeb68e953b00332222c25d48e199af57bb93e3a6d963f770cd8513e3d",
+    "cache_key": "ef5a3ed4d1a8b4996b7733ca6e1a9fbf0f1c5de2b7a073883cb0094fca5f2ffa",
+    "digest": "6458f0214b8e19d294920285fb2749ed4ceed32aa355e05089e72ad1c6489713"
+  }
+}

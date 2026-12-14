@@ -1,0 +1,321 @@
+{
+  "angle_convention": "pil_ccw_upright_v2",
+  "coverage": 0.9000783699059561,
+  "photos_expected": [
+    "p1.png",
+    "p10.png",
+    "p11.png",
+    "p12.png",
+    "p14.png",
+    "p15.png",
+    "p17.png",
+    "p2.png",
+    "p20.png",
+    "p3.png",
+    "p4.png",
+    "p5.png",
+    "p6.png",
+    "p7.png",
+    "p8.png",
+    "p9.png"
+  ],
+  "photos_used": [
+    "p10.png",
+    "p3.png",
+    "p15.png",
+    "p12.png",
+    "p6.png",
+    "p11.png",
+    "p2.png",
+    "p14.png",
+    "p9.png",
+    "p4.png",
+    "p1.png",
+    "p17.png",
+    "p20.png",
+    "p8.png",
+    "p7.png",
+    "p5.png"
+  ],
+  "no_face": [],
+  "unique_photos": 16,
+  "face_burial": [
+    {
+      "photo": "p10.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p3.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p15.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p12.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p6.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p11.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p2.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p14.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p9.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p4.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p1.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p17.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p20.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p8.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p7.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    },
+    {
+      "photo": "p5.png",
+      "buried": 0.0,
+      "clipped": 0.0
+    }
+  ],
+  "worst_burial": 0.0,
+  "worst_clipping": 0.0,
+  "face_quality": [
+    {
+      "photo": "p10.png",
+      "buried": 0.0,
+      "source_luma": 33.95,
+      "base_face_luma": 32.22,
+      "lock_face_luma": 32.22,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": -1.65,
+      "final_eye_angle": -1.6500000000000057,
+      "status": "pass"
+    },
+    {
+      "photo": "p3.png",
+      "buried": 0.0,
+      "source_luma": 91.2,
+      "base_face_luma": 91.05,
+      "lock_face_luma": 91.05,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": 6.79,
+      "final_eye_angle": 10.457785644531242,
+      "status": "pass"
+    },
+    {
+      "photo": "p15.png",
+      "buried": 0.0,
+      "source_luma": 109.21,
+      "base_face_luma": 106.86,
+      "lock_face_luma": 106.86,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": 0.46,
+      "final_eye_angle": 2.7973031616211017,
+      "status": "pass"
+    },
+    {
+      "photo": "p12.png",
+      "buried": 0.0,
+      "source_luma": 122.47,
+      "base_face_luma": 119.5,
+      "lock_face_luma": 78.76,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": -5.05,
+      "final_eye_angle": 0.8417312622070199,
+      "status": "pass"
+    },
+    {
+      "photo": "p6.png",
+      "buried": 0.0,
+      "source_luma": 117.9,
+      "base_face_luma": 112.76,
+      "lock_face_luma": 112.76,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": -0.18,
+      "final_eye_angle": -0.18000000000000682,
+      "status": "pass"
+    },
+    {
+      "photo": "p11.png",
+      "buried": 0.0,
+      "source_luma": 63.06,
+      "base_face_luma": 60.49,
+      "lock_face_luma": 60.49,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": 3.91,
+      "final_eye_angle": 10.250194702148434,
+      "status": "pass"
+    },
+    {
+      "photo": "p2.png",
+      "buried": 0.0,
+      "source_luma": 71.24,
+      "base_face_luma": 66.52,
+      "lock_face_luma": 66.52,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": 4.76,
+      "final_eye_angle": 4.900090942382803,
+      "status": "pass"
+    },
+    {
+      "photo": "p14.png",
+      "buried": 0.0,
+      "source_luma": 60.34,
+      "base_face_luma": 55.81,
+      "lock_face_luma": 34.82,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": -7.35,
+      "final_eye_angle": -3.8566299438476506,
+      "status": "pass"
+    },
+    {
+      "photo": "p9.png",
+      "buried": 0.0,
+      "source_luma": 78.04,
+      "base_face_luma": 75.7,
+      "lock_face_luma": 75.7,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": 11.22,
+      "final_eye_angle": 14.286482543945311,
+      "status": "pass"
+    },
+    {
+      "photo": "p4.png",
+      "buried": 0.0,
+      "source_luma": 128.65,
+      "base_face_luma": 123.47,
+      "lock_face_luma": 92.53,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": 5.03,
+      "final_eye_angle": 9.373238830566407,
+      "status": "pass"
+    },
+    {
+      "photo": "p1.png",
+      "buried": 0.0,
+      "source_luma": 109.95,
+      "base_face_luma": 106.12,
+      "lock_face_luma": 106.12,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": -14.83,
+      "final_eye_angle": -9.067365722656263,
+      "status": "pass"
+    },
+    {
+      "photo": "p17.png",
+      "buried": 0.0,
+      "source_luma": 131.31,
+      "base_face_luma": 126.67,
+      "lock_face_luma": 126.67,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": -14.69,
+      "final_eye_angle": -11.485944213867185,
+      "status": "pass"
+    },
+    {
+      "photo": "p20.png",
+      "buried": 0.0,
+      "source_luma": 78.14,
+      "base_face_luma": 75.08,
+      "lock_face_luma": 65.36,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": -7.75,
+      "final_eye_angle": -10.61240530014038,
+      "status": "pass"
+    },
+    {
+      "photo": "p8.png",
+      "buried": 0.0,
+      "source_luma": 129.88,
+      "base_face_luma": 126.24,
+      "lock_face_luma": 126.12,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": -4.82,
+      "final_eye_angle": -1.909164733886712,
+      "status": "pass"
+    },
+    {
+      "photo": "p7.png",
+      "buried": 0.0,
+      "source_luma": 77.2,
+      "base_face_luma": 71.67,
+      "lock_face_luma": 71.67,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": -15.78,
+      "final_eye_angle": -17.604089765548707,
+      "status": "pass"
+    },
+    {
+      "photo": "p5.png",
+      "buried": 0.0,
+      "source_luma": 135.12,
+      "base_face_luma": 128.8,
+      "lock_face_luma": 128.8,
+      "shadow_luma_loss": 0.0,
+      "shadow_loss_ratio": 0.0,
+      "source_eye_angle": 4.98,
+      "final_eye_angle": 7.7063107299804585,
+      "status": "pass"
+    }
+  ],
+  "quality_warnings": []
+}

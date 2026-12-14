@@ -1,0 +1,18 @@
+{
+  "deviceProfile": "phone",
+  "specVersion": "7.0",
+  "apiVersion": 5,
+  "creationMode": "simple",
+  "querySpecificity": "guided",
+  "directorArchetype": "fallback_general",
+  "wallpaperMotionRoute": "depth_dual_layer",
+  "motionPreset": "depth_clock",
+  "homeStrategy": "static_harmonized",
+  "recommendedIconStyle": "modern_frosted_depth",
+  "recommendedIconTemplate": "translucent_glass",
+  "recommendedGlowSubstyle": null,
+  "askMotionCard": false,
+  "iconMode": "standard",
+  "iconModeSource": "engine_default",
+  "iconRoute": "ai_material"
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": 3,
+  "icon_mode": "standard",
+  "target_profile": "huawei_icon93_2026",
+  "plan": {
+    "plan_version": 1,
+    "selections": {
+      "subject_series": "classic",
+      "materials": {
+        "default": "materials.satin",
+        "subject": "materials.sculpted"
+      },
+      "plate": "bases.squircle",
+      "frame": "bases.squircle",
+      "decoration": "decorations.none",
+      "mask": "masks.plate_window",
+      "effects": {
+        "lighting": "effects.lighting.soft",
+        "shadow": "effects.shadow.soft",
+        "glow": "effects.glow.none"
+      }
+    },
+    "layers": {
+      "plate": true,
+      "frame": false,
+      "decoration": false
+    },
+    "adjustments": {
+      "colors": {
+        "palette": {
+          "plate": "#3A3A3E",
+          "body": "#F6EFE6",
+          "secondary": "#8C7B6B",
+          "accent": "#53E2E8",
+          "ink": "#1A1A1A"
+        }
+      },
+      "materials": {
+        "subject": {
+          "texture_strength": 0.75
+        }
+      }
+    },
+    "user_overrides": {
+      "selections": {
+        "subject_series": "classic"
+      },
+      "layers": {
+        "frame": false,
+        "decoration": false,
+        "glow": false
+      },
+      "adjustments": {
+        "colors": {
+          "brand_retention": 0.55
+        }
+      }
+    },
+    "visual_suggestions": [
+      "sculpted_plate"
+    ],
+    "reason": "黑底照片拼贴主题：统一深灰圆角底板保留应用识别度，主体用细腻缎面工艺承接舞台写真的明暗，弱调色以保留原应用品牌色。"
+  },
+  "context": {
+  "art_direction": "黑底照片卡片拼贴，深灰圆角底板配暖白主体与青色点缀，缎面柔光，保留应用本身识别色。"
+  },
+  "applications": {
+    "extra": [],
+    "overrides": {}
+  },
+  "other_icons": {
+    "enabled": true,
+    "mask_scale": 0.72
+  }
+}

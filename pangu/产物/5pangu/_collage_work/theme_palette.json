@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "style_id": "natural_balanced",
+  "style_label": "中性真实光影基线（纯 OKLCH 动态）",
+  "style_anchor_applied": false,
+  "anchor_weight": 0.0,
+  "sources": {
+    "lock_base": "D:\\小艺Work工作空间\\20261214162255\\theme\\lock\\base\\resources\\lock_wallpaper_0.jpg",
+    "home_base": "D:\\小艺Work工作空间\\20261214162255\\theme\\home\\base\\resources\\home_wallpaper_0.jpg"
+  },
+  "overall_tone": "dark",
+  "theme_colors": {
+    "ambient": "#282422",
+    "primary": "#282422",
+    "accent": "#00999E"
+  },
+  "zones": {
+    "lock_clock": {
+      "box_ratio": [
+        0.1,
+        0.07,
+        0.9,
+        0.28
+      ],
+      "luma_mean": 0.0601,
+      "luma_p15": 0.0103,
+      "luma_p85": 0.1439,
+      "bg_tone": "dark",
+      "needs_scrim": false,
+      "scrim_applied": false,
+      "scrim_alpha": 0.0,
+      "scrim_color": null,
+      "raw_backup": null
+    },
+    "home_icons": {
+      "box_ratio": [
+        0.06,
+        0.12,
+        0.94,
+        0.8
+      ],
+      "luma_mean": 0.0581,
+      "oklch_L_mean": 0.3344,
+      "bg_tone": "dark",
+      "sampled_from": "D:\\小艺Work工作空间\\20261214162255\\theme\\home\\base\\resources\\home_wallpaper_0.jpg"
+    }
+  },
+  "clock": {
+    "time_color": "#FBFAF8",
+    "date_color": "#EDEEE6",
+    "polarity": "light",
+    "contrast_p10": 4.55,
+    "contrast_mean": 11.89,
+    "low3_ratio": 0.0104,
+    "date_contrast_p10": 4.06
+  },
+  "icons": {
+    "recommended_mode": "duotone",
+    "recommended": {
+      "mode": "duotone",
+      "primary": "#5A3928",
+      "plate": "#5A3928",
+      "body": "#FEEEE6",
+      "accent": "#53E2E8"
+    },
+    "duotone": {
+      "mode": "duotone",
+      "primary": "#5A3928",
+      "plate": "#5A3928",
+      "body": "#FEEEE6",
+      "accent": "#53E2E8"
+    },
+    "semantic": {
+      "mode": "semantic",
+      "primary": "#7E5A47",
+      "communication": "#765872",
+      "productivity": "#7E5A47",
+      "media": "#3F6E62",
+      "life": "#7F565C",
+      "system": "#6C633E"
+    }
+  },
+  "pc_icons": {
+    "plate_base_color": "#5A3928",
+    "glyph_ink": "#FEEEE6",
+    "glyph_ink_light": "#DACEC8",
+    "accent": "#53E2E8",
+    "primary": "#5A3928",
+    "secondary": "#796459",
+    "shadow_color": "#27160D",
+    "dark_ink": "#1F2329"
+  },
+  "effects": {
+    "tint": "#A7A4A2",
+    "highlight": "#53E2E8"
+  },
+  "aod": {
+    "time_color": "#FEEEE6",
+    "accent": "#4BDCE2"
+  }
+}

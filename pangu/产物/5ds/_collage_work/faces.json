@@ -1,0 +1,228 @@
+{
+  "box_space": "raw_pixels",
+  "faces": {
+    "p1.png": {
+      "box": [
+        0.2474,
+        0.1969,
+        0.6215,
+        0.5201
+      ],
+      "exif_orientation": 1,
+      "eye_angle": -14.83,
+      "score": 0.9166
+    },
+    "p10.png": {
+      "box": [
+        0.2232,
+        0.6363,
+        0.2836,
+        0.7206
+      ],
+      "exif_orientation": 1,
+      "eye_angle": -1.65,
+      "score": 0.5803
+    },
+    "p11.png": {
+      "box": [
+        0.581,
+        0.157,
+        0.8337,
+        0.408
+      ],
+      "exif_orientation": 1,
+      "eye_angle": 3.91,
+      "score": 0.9354
+    },
+    "p12.png": {
+      "box": [
+        0.2907,
+        0.2118,
+        0.5839,
+        0.4404
+      ],
+      "exif_orientation": 1,
+      "eye_angle": -5.05,
+      "score": 0.9351
+    },
+    "p13.png": {
+      "box": [
+        0.2403,
+        0.2428,
+        0.8107,
+        0.7913
+      ],
+      "exif_orientation": 1,
+      "eye_angle": -3.16,
+      "score": 0.9263
+    },
+    "p14.png": {
+      "box": [
+        0.676,
+        0.3572,
+        0.7992,
+        0.5925
+      ],
+      "exif_orientation": 1,
+      "eye_angle": -7.35,
+      "score": 0.8708
+    },
+    "p15.png": {
+      "box": [
+        0.4075,
+        0.5002,
+        0.5841,
+        0.6026
+      ],
+      "exif_orientation": 1,
+      "eye_angle": 0.46,
+      "score": 0.9198
+    },
+    "p16.png": {
+      "box": [
+        0.3982,
+        0.2515,
+        0.8143,
+        0.7643
+      ],
+      "exif_orientation": 1,
+      "eye_angle": -2.91,
+      "score": 0.9427
+    },
+    "p17.png": {
+      "box": [
+        0.399,
+        0.1335,
+        0.5714,
+        0.2813
+      ],
+      "exif_orientation": 1,
+      "eye_angle": -14.69,
+      "score": 0.9215
+    },
+    "p18.png": {
+      "box": [
+        0.3485,
+        0.377,
+        0.6275,
+        0.5939
+      ],
+      "exif_orientation": 1,
+      "eye_angle": -6.23,
+      "score": 0.9446
+    },
+    "p19.png": {
+      "box": [
+        0.0336,
+        0.0504,
+        0.4395,
+        0.6662
+      ],
+      "exif_orientation": 1,
+      "eye_angle": -6.85,
+      "score": 0.9108
+    },
+    "p2.png": {
+      "box": [
+        0.5234,
+        0.3088,
+        0.8668,
+        0.7048
+      ],
+      "exif_orientation": 1,
+      "eye_angle": 4.76,
+      "score": 0.8362
+    },
+    "p20.png": {
+      "box": [
+        0.5384,
+        0.1555,
+        0.7741,
+        0.7153
+      ],
+      "exif_orientation": 1,
+      "eye_angle": -7.75,
+      "score": 0.9246
+    },
+    "p3.png": {
+      "box": [
+        0.2371,
+        0.1955,
+        0.5208,
+        0.5582
+      ],
+      "exif_orientation": 1,
+      "eye_angle": 6.79,
+      "score": 0.9048
+    },
+    "p4.png": {
+      "box": [
+        0.2318,
+        0.166,
+        0.5586,
+        0.4916
+      ],
+      "exif_orientation": 1,
+      "eye_angle": 5.03,
+      "score": 0.9114
+    },
+    "p5.png": {
+      "box": [
+        0.3418,
+        0.1343,
+        0.6575,
+        0.4104
+      ],
+      "exif_orientation": 1,
+      "eye_angle": 4.98,
+      "score": 0.9068
+    },
+    "p6.png": {
+      "box": [
+        0.2344,
+        0.2445,
+        0.702,
+        0.7163
+      ],
+      "exif_orientation": 1,
+      "eye_angle": -0.18,
+      "score": 0.5099
+    },
+    "p7.png": {
+      "box": [
+        0.3652,
+        0.0827,
+        0.614,
+        0.3813
+      ],
+      "exif_orientation": 1,
+      "eye_angle": -15.78,
+      "score": 0.8794
+    },
+    "p8.png": {
+      "box": [
+        0.3832,
+        0.1468,
+        0.6757,
+        0.5411
+      ],
+      "exif_orientation": 1,
+      "eye_angle": -4.82,
+      "score": 0.8761
+    },
+    "p9.png": {
+      "box": [
+        0.5109,
+        0.1698,
+        0.6699,
+        0.3836
+      ],
+      "exif_orientation": 1,
+      "eye_angle": 11.22,
+      "score": 0.9163
+    }
+  },
+  "missed": [],
+  "tilted": [],
+  "excluded": []
+}

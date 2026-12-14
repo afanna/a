@@ -1,0 +1,78 @@
+{
+  "wall_s": 47.3,
+  "max_parallel": 4,
+  "results": [
+    {
+      "name": "neckband_dark",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261214092254\\earphone_work\\raw\\neckband_dark\\20261214_095446_380_Cr_neckband_dark_generated.png"
+      ],
+      "cost_detail": "5.5 输入0.0积分(0张) + 输出4.6积分(2K) = 4.6积分",
+      "elapsed_s": 21.8
+    },
+    {
+      "name": "tws_base",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261214092254\\earphone_work\\raw\\tws_base\\20261214_095446_856_VZ_tws_base_generated.png"
+      ],
+      "cost_detail": "5.5 输入0.0积分(0张) + 输出4.6积分(2K) = 4.6积分",
+      "elapsed_s": 22.3
+    },
+    {
+      "name": "neckband_base",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261214092254\\earphone_work\\raw\\neckband_base\\20261214_095447_947_hz_neckband_base_generated.png"
+      ],
+      "cost_detail": "5.5 输入0.0积分(0张) + 输出4.6积分(2K) = 4.6积分",
+      "elapsed_s": 23.4
+    },
+    {
+      "name": "tws_dark",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261214092254\\earphone_work\\raw\\tws_dark\\20261214_095451_691_am_tws_dark_generated.png"
+      ],
+      "cost_detail": "5.5 输入0.0积分(0张) + 输出4.6积分(2K) = 4.6积分",
+      "elapsed_s": 27.1
+    },
+    {
+      "name": "glasses_dark",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261214092254\\earphone_work\\raw\\glasses_dark\\20261214_095503_138_K7_glasses_dark_generated.png"
+      ],
+      "cost_detail": "5.5 输入0.0积分(0张) + 输出4.6积分(2K) = 4.6积分",
+      "elapsed_s": 16.3
+    },
+    {
+      "name": "headphones_base",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261214092254\\earphone_work\\raw\\headphones_base\\20261214_095507_607_gX_headphones_base_generated.png"
+      ],
+      "cost_detail": "5.5 输入0.0积分(0张) + 输出4.6积分(2K) = 4.6积分",
+      "elapsed_s": 19.7
+    },
+    {
+      "name": "glasses_base",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261214092254\\earphone_work\\raw\\glasses_base\\20261214_095510_871_Yg_glasses_base_generated.png"
+      ],
+      "cost_detail": "5.5 输入0.0积分(0张) + 输出4.6积分(2K) = 4.6积分",
+      "elapsed_s": 24.5
+    },
+    {
+      "name": "headphones_dark",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261214092254\\earphone_work\\raw\\headphones_dark\\20261214_095511_834_vo_headphones_dark_generated.png"
+      ],
+      "cost_detail": "5.5 输入0.0积分(0张) + 输出4.6积分(2K) = 4.6积分",
+      "elapsed_s": 20.1
+    }
+  ]
+}
