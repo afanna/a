@@ -1,0 +1,49 @@
+{
+  "max_parallel": 4,
+  "jobs": [
+    {
+      "name": "tws_dark",
+      "prompt": "把参考图1改成同一构图的深色版：保持白色真无线耳机与开盖充电盒完全相同的形状、大小、位置、角度和朝向，绝不移动或缩放主体。背景由日系海岸改为低饱和的夜色海岸，深石墨蓝到雾蓝的渐变天空，远处海面只剩柔和的月光微亮，草地压暗为深草绿。产品材质保持奶白纸感，轮廓由细微的冷银高光勾出，阴影加深但仍能看清盒盖、耳塞与柄部的结构。整体安静、克制、不刺眼，适合夜间使用。不出现任何文字、数字、水印、电量图标或界面元素。",
+      "model": "Flash",
+      "size": "2K",
+      "images": [
+        "D:/小艺Work工作空间/20261214091208/summer_tram/assets/earphone_style/tws_base.png"
+      ],
+      "output_dir": "assets/raw/earphone_dark",
+      "watermark": false
+    },
+    {
+      "name": "neckband_dark",
+      "prompt": "把参考图1改成同一构图的深色版：保持白色颈戴式耳机完全相同的形状、大小、位置、角度和朝向，绝不移动或缩放主体。背景由日系海岸改为低饱和的夜色海岸，深石墨蓝到雾蓝的渐变天空，远处海面只剩柔和的月光微亮，草地压暗为深草绿。产品材质保持奶白纸感，轮廓由细微的冷银高光勾出，阴影加深但仍能看清项圈、耳塞与磁吸结构。整体安静、克制、不刺眼，适合夜间使用。不出现任何文字、数字、水印、电量图标或界面元素。",
+      "model": "Flash",
+      "size": "2K",
+      "images": [
+        "D:/小艺Work工作空间/20261214091208/summer_tram/assets/earphone_style/neckband_base.png"
+      ],
+      "output_dir": "assets/raw/earphone_dark",
+      "watermark": false
+    },
+    {
+      "name": "glasses_dark",
+      "prompt": "把参考图1改成同一构图的深色版：保持白色智能眼镜完全相同的形状、大小、位置、角度和朝向，绝不移动或缩放主体。背景由日系海岸改为低饱和的夜色海岸，深石墨蓝到雾蓝的渐变天空，远处海面只剩柔和的月光微亮，草地压暗为深草绿。产品材质保持奶白纸感，镜框轮廓由细微的冷银高光勾出，镜片保留极淡的雾蓝反光，阴影加深但仍能看清镜框与镜腿结构。整体安静、克制、不刺眼，适合夜间使用。不出现任何文字、数字、水印、电量图标或界面元素。",
+      "model": "Flash",
+      "size": "2K",
+      "images": [
+        "D:/小艺Work工作空间/20261214091208/summer_tram/assets/earphone_style/glasses_base.png"
+      ],
+      "output_dir": "assets/raw/earphone_dark",
+      "watermark": false
+    },
+    {
+      "name": "headphones_dark",
+      "prompt": "把参考图1改成同一构图的深色版：保持白色头戴式耳机完全相同的形状、大小、位置、角度和朝向，绝不移动或缩放主体。背景由日系海岸改为低饱和的夜色海岸，深石墨蓝到雾蓝的渐变天空，远处海面只剩柔和的月光微亮，草地压暗为深草绿。产品材质保持奶白纸感，头梁与耳罩轮廓由细微的冷银高光勾出，阴影加深但仍能看清耳罩的哑光曲面。整体安静、克制、不刺眼，适合夜间使用。不出现任何文字、数字、水印、电量图标或界面元素。",
+      "model": "Flash",
+      "size": "2K",
+      "images": [
+        "D:/小艺Work工作空间/20261214091208/summer_tram/assets/earphone_style/headphones_base.png"
+      ],
+      "output_dir": "assets/raw/earphone_dark",
+      "watermark": false
+    }
+  ]
+}

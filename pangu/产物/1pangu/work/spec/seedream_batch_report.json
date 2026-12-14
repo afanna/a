@@ -1,0 +1,15 @@
+{
+  "wall_s": 13.8,
+  "max_parallel": 1,
+  "results": [
+    {
+      "name": "charging",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261213221346\\assets\\raw\\charging\\charging\\20261214_091253_534_kP_charging_generated.jpg"
+      ],
+      "cost_detail": "5.0 Flash 1张 × 2.5积分/张 = 2.5积分",
+      "elapsed_s": 13.8
+    }
+  ]
+}

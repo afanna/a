@@ -1,0 +1,227 @@
+{
+  "nodeName": "Lockscreen",
+  "attributes": {
+    "screenWidth": "1080",
+    "frameRate": "60",
+    "vibrate": "false"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "lock_bg_base",
+        "x": "0",
+        "y": "0",
+        "w": "#screen_width",
+        "h": "#screen_height",
+        "src": "lock_wallpaper_0.jpg",
+        "scaleType": "center_crop",
+        "isBackground": "true"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "oniric_beam_visible",
+        "x": "0",
+        "y": "0",
+        "w": "#screen_width",
+        "h": "#screen_height",
+        "src": "tyndall_sweep.png",
+        "scaleType": "fill",
+        "alpha": "165"
+      },
+      "childNodes": [
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "626",
+                "y": "0",
+                "time": "1400"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "-626",
+                "y": "0",
+                "time": "4200"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "0",
+                "time": "5600"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "oniric_beam_carrier",
+        "x": "0",
+        "y": "0",
+        "w": "#screen_width",
+        "h": "#screen_height",
+        "src": "beam_sweep_mask.png",
+        "scaleType": "fill"
+      },
+      "childNodes": [
+        {
+          "nodeName": "Mask",
+          "attributes": {
+            "name": "oniric_glare_mask",
+            "x": "0",
+            "y": "0",
+            "width": "#screen_width",
+            "height": "#screen_height",
+            "src": "oniric_glare.png",
+            "align": "absolute",
+            "hybridMode": "oriIn"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "626",
+                "y": "0",
+                "time": "1400"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "-626",
+                "y": "0",
+                "time": "4200"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "0",
+                "time": "5600"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "layout_clock_hour1",
+        "x": "473",
+        "y": "243",
+        "width": "139",
+        "height": "204",
+        "scaleType": "fill",
+        "srcid": "#system.time.hour1",
+        "src": "clock_art_af5f2b1be514238f_139x204/digit.png"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "layout_clock_hour2",
+        "x": "622",
+        "y": "243",
+        "width": "139",
+        "height": "204",
+        "scaleType": "fill",
+        "srcid": "#system.time.hour2",
+        "src": "clock_art_af5f2b1be514238f_139x204/digit.png"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "layout_clock_min1",
+        "x": "473",
+        "y": "457",
+        "width": "139",
+        "height": "204",
+        "scaleType": "fill",
+        "srcid": "#system.time.min1",
+        "src": "clock_art_af5f2b1be514238f_139x204/digit.png"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "layout_clock_min2",
+        "x": "622",
+        "y": "457",
+        "width": "139",
+        "height": "204",
+        "scaleType": "fill",
+        "srcid": "#system.time.min2",
+        "src": "clock_art_af5f2b1be514238f_139x204/digit.png"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "name": "clock_date",
+        "x": "617",
+        "y": "684",
+        "size": "29",
+        "align": "center",
+        "color": "#161A21",
+        "width": "279",
+        "format": "MM/dd  EEEE"
+      },
+      "childNodes": []
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "icon_mask": {
+    "size": {
+      "width": 374,
+      "height": 374
+    },
+    "location": {
+      "x": 69,
+      "y": 69
+    }
+  },
+  "icon_engine_dna": {
+    "renderer": "mobile-icons",
+    "contract": "mobile-icons/1",
+    "mode": "ai_material",
+    "publication_id": "icons-8477e5445d0b577a0718c03e",
+    "manifest_hash": "8477e5445d0b577a0718c03e9bbcdaea59c98d026c109b1140570666354d7059",
+    "anchor": "com.huawei.hmos.settings/background.png",
+    "profile_snapshot": {
+      "id": "huawei_icon93_2026",
+      "version": "2026-12-03.2",
+      "rules": {
+        "static_size_px": [
+          256,
+          256
+        ],
+        "foreground_formats": [
+          "png"
+        ],
+        "background_formats": [
+          "png"
+        ],
+        "background_fully_transparent_allowed": true,
+        "min_main_visual_bbox_px": [
+          108,
+          108
+        ],
+        "fallback_size_px": [
+          512,
+          512
+        ],
+        "fallback_min_mask_bbox_px": [
+          216,
+          216
+        ],
+        "frameless_bounds_mode": "longest_edge",
+        "frameless_min_visible_area_ratio": 0.002
+      }
+    },
+    "technical_status": "passed",
+    "visual_status": "pending",
+    "mainline_config_digest": "a4ee760e45959ce744ed0b36c521cc8fc3a5a809423403030fd271410fb4c429",
+    "entry_id": "other_icons",
+    "artwork": "layered"
+  }
+}

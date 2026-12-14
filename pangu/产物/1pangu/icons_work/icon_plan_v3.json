@@ -1,0 +1,87 @@
+{
+ "schema_version": 3,
+ "icon_mode": "standard",
+ "target_profile": "huawei_icon93_2026",
+ "plan": {
+  "plan_version": 1,
+  "selections": {
+   "subject_series": "classic",
+   "materials": {
+    "default": "materials.satin",
+    "subject": "materials.satin"
+   },
+   "plate": "bases.squircle",
+   "frame": "bases.squircle",
+   "decoration": "decorations.none",
+   "mask": "masks.squircle",
+   "effects": {
+    "lighting": "effects.lighting.soft",
+    "shadow": "effects.shadow.soft",
+    "glow": "effects.glow.none"
+   }
+  },
+  "layers": {
+   "plate": true,
+   "frame": false,
+   "decoration": false,
+   "glow": false
+  },
+  "adjustments": {
+   "materials": {
+    "subject": {
+     "description": "柔和缎面、低对比柔光，偏日系清新质感",
+     "texture_strength": 0.55
+    }
+   },
+   "colors": {
+    "palette": {
+     "plate": "#2A3A50",
+     "body": "#F2F6FB",
+     "accent": "#A8C0D8"
+    }
+   },
+   "plate": {
+    "variant": "dark",
+    "inset": 0.05,
+    "radius": 0.27
+   }
+  },
+  "user_overrides": {
+   "selections": {
+    "subject_series": "classic",
+    "plate": "bases.squircle",
+    "frame": "bases.squircle"
+   },
+   "layers": {
+    "plate": true,
+    "frame": false,
+    "decoration": false,
+    "glow": false
+   },
+   "adjustments": {
+    "colors": {
+     "palette": {
+      "body": "#FAFAFB",
+      "secondary": "#B27900",
+      "accent": "#B27900"
+     }
+    }
+   }
+  },
+  "visual_suggestions": [
+   "matte_soft_plate"
+  ],
+  "reason": "日系清新风格：保留经典应用轮廓与品牌识别色，使用柔和缎面与低对比柔光，薄透底板呼应雾蓝奶白色调。"
+ },
+ "context": {
+  "art_direction": "日系清新风格应用图标：柔和缎面底板、低对比柔光、雾蓝与奶白点缀，保留各应用原有识别色与关键部件。"
+ },
+ "applications": {
+  "extra": [],
+  "overrides": {}
+ },
+ "other_icons": {
+  "enabled": true,
+  "mask_scale": 0.72
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "model_id": "seedream-5.0-flash",
+  "input_sig": "5fa850b46d55f2dac42513da59481ea6457e70d27f026f43b5d256b8a441291b",
+  "cache_key": "93f1c42f94878f59e71b3e498d451b28fbebd08ac5ee680c5ae8d030c9a36d62",
+  "mainline_role_hint": {
+    "schema_version": 1,
+    "contract": "ai-material/4",
+    "role": "decoration_carrier",
+    "craft": {
+      "preset": "ink",
+      "description": "温润米白纸张底，可见极细纸纹与轻微纤维，边缘略柔，无高光反射"
+    },
+    "input_sig": "5fa850b46d55f2dac42513da59481ea6457e70d27f026f43b5d256b8a441291b",
+    "cache_key": "93f1c42f94878f59e71b3e498d451b28fbebd08ac5ee680c5ae8d030c9a36d62",
+    "digest": "10aa931c3155151dc9f8873e041d4743c55e83f33e610af3abfecff74235211e"
+  }
+}

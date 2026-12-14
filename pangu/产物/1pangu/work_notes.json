@@ -1,0 +1,38 @@
+{
+ "deviceProfile": "phone",
+ "moduleScope": {
+  "selected": [
+   "lock",
+   "home",
+   "icons",
+   "aod",
+   "skin",
+   "control-center",
+   "playback",
+   "notifications",
+   "volume",
+   "charging",
+   "earphone"
+  ],
+  "skipped": [
+   "fa",
+   "long_take"
+  ],
+  "pending": []
+ },
+ "theme": {
+  "name": "海边电车",
+  "style": "日系清新车厢看海",
+  "specVersion": "7.0",
+  "apiVersion": 5
+ },
+ "notes": {
+  "lock": "depth_clock 模式，单图兜底 onnx_birefnet 抠像，glass 质感 condensed 时钟",
+  "home": "静态壁纸 home/base/resources/home_wallpaper_0.jpg",
+  "icons": "ai_material 图集，93 入口，7 原生品牌保留",
+  "aod": "digitalClock 640x744 黑底静图（无动帧）",
+  "charging": "soft_breathe + turbo 两套，scene 背景",
+  "earphone": "四类耳机弹窗 1440x1792 base/dark",
+  "control_center": "按配色卡 accent 生成 light/dark 两套"
+ }
+}

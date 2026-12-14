@@ -1,0 +1,10 @@
+{
+  "preset": "static",
+  "form": "home",
+  "device_profile": "phone",
+  "script": "D:\\小艺Work工作空间\\20261213221346\\theme\\home\\base\\script.json",
+  "land_script": null,
+  "manifest": "D:\\小艺Work工作空间\\20261213221346\\theme\\home\\manifest.json",
+  "downgraded": false,
+  "cover": "D:\\小艺Work工作空间\\20261213221346\\theme\\preview\\base\\cover.jpg"
+}

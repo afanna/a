@@ -1,0 +1,92 @@
+{
+  "schema_version": 3,
+  "icon_mode": "standard",
+  "target_profile": "huawei_icon93_2026",
+  "plan": {
+    "plan_version": 1,
+    "selections": {
+      "subject_series": "classic",
+      "materials": {
+        "default": "materials.paper",
+        "subject": "materials.paper"
+      },
+      "plate": "bases.squircle",
+      "frame": "bases.squircle",
+      "decoration": "decorations.none",
+      "mask": "masks.plate_window",
+      "effects": {
+        "lighting": "effects.lighting.soft",
+        "shadow": "effects.shadow.soft",
+        "glow": "effects.glow.none"
+      }
+    },
+    "layers": {
+      "plate": true,
+      "frame": false,
+      "decoration": false,
+      "glow": false
+    },
+    "adjustments": {
+      "materials": {
+        "subject": {
+          "description": "平涂纸感图形，深灰绿单色描形，浅草绿与雾蓝作局部点缀，干净通透",
+          "texture_strength": 0.4
+        },
+        "plate": {
+          "description": "柔和的浅灰绿纸感超椭圆底板，带极轻磨砂与细腻纤维纹理，比壁纸略深以显出轮廓，边缘有一圈更亮的细描边",
+          "texture_strength": 0.4
+        }
+      },
+      "colors": {
+        "palette": {
+          "plate": "#C9D4CC",
+          "body": "#C9D4CC",
+          "secondary": "#EAF0E6",
+          "accent": "#A5A77B",
+          "ink": "#3E4436"
+        }
+      },
+      "plate": {
+        "enabled": true,
+        "variant": "light",
+        "color": "#C9D4CC",
+        "opacity": 0.92,
+        "border": {
+          "enabled": true,
+          "width_ratio": 0.006,
+          "color": "#F7F4F0",
+          "opacity": 0.85
+        },
+        "radius": 0.42
+      }
+    },
+    "user_overrides": {
+      "selections": {
+        "subject_series": "classic"
+      },
+      "layers": {
+        "glow": false
+      },
+      "adjustments": {
+        "colors": {
+          "brand_retention": 0.6
+        }
+      }
+    },
+    "visual_suggestions": [
+      "sculpted_plate"
+    ],
+    "reason": "沿用主题的奶白与浅草绿低饱和色盘，纸感主体配奶白半透明底板，呼应日系清新胶片质感；不使用发光与装饰，保持通透干净。"
+  },
+  "context": {
+    "art_direction": "日系清新夏日海边电车主题：淡雾蓝、奶白、浅草绿的低饱和配色，哑光纸感与淡水彩过渡，干净轻盈的线条，柔和左上柔光，无强烈投影与发光，图标整体通透克制。"
+  },
+  "applications": {
+    "extra": [],
+    "overrides": {}
+  },
+  "other_icons": {
+    "enabled": true,
+    "mask_scale": 0.72
+  }
+}

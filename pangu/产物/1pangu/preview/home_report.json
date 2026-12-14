@@ -1,0 +1,44 @@
+{
+  "script": "D:\\小艺Work工作空间\\20261213221346\\theme\\home\\base\\script.json",
+  "form": "Wallpaper",
+  "canvas": {
+    "width": 1080,
+    "height": 2340
+  },
+  "elements": 1,
+  "element_types": {
+    "image": 1
+  },
+  "animations": 0,
+  "infinite_animations": [],
+  "duration_ms": 2000,
+  "finite_duration_ms": 0,
+  "loop_duration_ms": 0,
+  "lockscreen_datetime": {
+    "required": false,
+    "date": false,
+    "time": false,
+    "ok": true
+  },
+  "preview_data": {
+    "defaults": [],
+    "overrides": [],
+    "unavailable": []
+  },
+  "issues": {
+    "unsupported_nodes": [],
+    "unresolved_expressions": [],
+    "missing_resources": [],
+    "clip_ignored": [],
+    "animation_warnings": [],
+    "lockscreen_datetime": []
+  },
+  "notes": [],
+  "approximated_nodes": [],
+  "coverage": 1.0,
+  "strict_ok": true,
+  "warnings": [],
+  "preview_font": "C:/Windows/Fonts/HarmonyOS_Sans_SC.ttf",
+  "video_playback": [],
+  "video_dynamic_verified": false
+}

@@ -1,0 +1,27 @@
+{
+  "jobs": [
+    {
+      "name": "lock_bg",
+      "command": ["C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/skill-deps/py-venv/Scripts/python.exe",
+        "C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/xiaoyiwork/agent/workspace/skills/harmonyos-theme-lockscreen-win/scripts/generate_image_guard.py",
+        "--generator-script", "C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/xiaoyiwork/agent/workspace/skills/seedream-image-gen-win/scripts/generate_seedream.py",
+        "--device-profile", "phone", "--wallpaper-role", "lockscreen", "--clock-tone", "dark",
+        "--allow-pad", "--fit-target", "--strict-aspect",
+        "--prompt", "Empty clean background scene only: 日系清新风格，从电车车厢内望向窗外的大海，前景只保留极淡虚化的车窗边框与窗台轮廓，窗外是雾蓝色的海平线、浅草绿的海堤、奶白色的天空，低对比柔光、空气感雾蒙蒙，细胶片颗粒质感，暖黄色柔和侧逆光从右上方斜射，画面中部大片柔焦天空留白供时钟排版，竖幅电影感构图，无人物无文字无时钟无水印",
+        "--output-path", "assets/raw/lock_bg", "--extra-arg=--size", "--extra-arg=2K", "--extra-arg=--no-watermark"],
+      "cwd": "D:/小艺Work工作空间/20261213221346",
+      "depends_on": []
+    },
+    {
+      "name": "lock_subject",
+      "command": ["C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/skill-deps/py-venv/Scripts/python.exe",
+        "C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/xiaoyiwork/agent/workspace/skills/harmonyos-theme-lockscreen-win/scripts/generate_image_guard.py",
+        "--generator-script", "C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/xiaoyiwork/agent/workspace/skills/seedream-image-gen-win/scripts/generate_seedream.py",
+        "--device-profile", "phone", "--asset-kind", "foreground", "--allow-pad", "--strict-aspect",
+        "--prompt", "Standalone foreground hero subject only: 日系清新风格的电车车厢窗景，一块圆角矩形车窗框与浅米色窗台，窗中嵌着雾蓝色海天与浅草绿海堤的观景画面，边缘是简洁的白色窗框线条，暖黄柔光从右上方掠射，纯平浅灰摄影棚无缝背景，无地面投影无倒影，边缘干净利落，电影感材质细节，无文字无时钟无水印",
+        "--output-path", "assets/raw/lock_subject", "--extra-arg=--size", "--extra-arg=2K", "--extra-arg=--no-watermark"],
+      "cwd": "D:/小艺Work工作空间/20261213221346",
+      "depends_on": []
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "nodeName": "Lockscreen",
+  "attributes": {
+    "screenWidth": "1080",
+    "frameRate": "60",
+    "vibrate": "false"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "video_first_frame",
+        "x": "0",
+        "y": "0",
+        "w": "#screen_width",
+        "h": "#screen_height",
+        "scaleType": "center_crop",
+        "isBackground": "true",
+        "src": "lock_first_frame.jpg",
+        "visibility": "ne(#bg_vid.state,3)"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Video",
+      "attributes": {
+        "name": "bg_vid",
+        "x": "0",
+        "y": "0",
+        "w": "#screen_width",
+        "h": "#screen_height",
+        "src": "lock_loop.mp4",
+        "defaultBitmap": "lock_first_frame.jpg",
+        "play": "true",
+        "sound": "0.0",
+        "looping": "true",
+        "scaleType": "center_crop",
+        "isBackground": "true"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "lock_top_scrim",
+        "x": "0",
+        "y": "0",
+        "w": "#screen_width",
+        "h": "#screen_height",
+        "scaleType": "fill",
+        "src": "lock_top_scrim.png"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Group",
+      "attributes": {
+        "name": "lock_entry_clock"
+      },
+      "childNodes": [
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "layout_clock_hour1",
+            "x": "84",
+            "y": "321",
+            "width": "203",
+            "height": "408",
+            "scaleType": "fill",
+            "srcid": "#system.time.hour1",
+            "src": "clock_art_ae260e4fbbeb2b21_203x408/digit.png"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "layout_clock_hour2",
+            "x": "297",
+            "y": "321",
+            "width": "203",
+            "height": "408",
+            "scaleType": "fill",
+            "srcid": "#system.time.hour2",
+            "src": "clock_art_ae260e4fbbeb2b21_203x408/digit.png"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "layout_clock_min1",
+            "x": "579",
+            "y": "321",
+            "width": "203",
+            "height": "408",
+            "scaleType": "fill",
+            "srcid": "#system.time.min1",
+            "src": "clock_art_ae260e4fbbeb2b21_203x408/digit.png"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "layout_clock_min2",
+            "x": "792",
+            "y": "321",
+            "width": "203",
+            "height": "408",
+            "scaleType": "fill",
+            "srcid": "#system.time.min2",
+            "src": "clock_art_ae260e4fbbeb2b21_203x408/digit.png"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Circle",
+          "attributes": {
+            "x": "539",
+            "y": "464",
+            "r": "20",
+            "fillColor": "#2A3340"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Circle",
+          "attributes": {
+            "x": "539",
+            "y": "586",
+            "r": "20",
+            "fillColor": "#2A3340"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "DateTime",
+          "attributes": {
+            "name": "clock_date",
+            "x": "539",
+            "y": "248",
+            "size": "40",
+            "align": "center",
+            "color": "#2A3340",
+            "width": "405",
+            "format": "MM/dd  EEEE"
+          },
+          "childNodes": []
+        }
+      ]
+    }
+  ]
+}

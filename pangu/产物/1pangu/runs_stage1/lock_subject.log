@@ -1,0 +1,4 @@
+GUARD_PROFILE id=phone min=1440x3120
+GUARD_WALLPAPER_PAD_TOLERANCE 壁纸、参考图或景深主体开启 --allow-pad，尺寸容差为 12%
+RUN C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\skill-deps\py-venv\Scripts\python.exe C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\seedream-image-gen-win\scripts\generate_seedream.py --prompt Standalone foreground hero subject only: 日系清新风格的电车车厢窗景，一块圆角矩形车窗框与浅米色窗台，窗中嵌着雾蓝色海天与浅草绿海堤的观景画面，边缘是简洁的白色窗框线条，暖黄柔光从右上方掠射，纯平浅灰摄影棚无缝背景，无地面投影无倒影，边缘干净利落，电影感材质细节，无文字无时钟无水印 --output-path assets\raw\lock_subject --size 2K --no-watermark
+GUARD_FAIL 生成器未成功产出图片：Generating image... | Prompt: Standalone foreground hero sub... | ⚙️  生成时间可能较长，请耐心等待... | ❌ Error: HTTP 502: {"error":{"message":"upstream connect failed: Client network socket disconnected before secure TLS connection was established"}}

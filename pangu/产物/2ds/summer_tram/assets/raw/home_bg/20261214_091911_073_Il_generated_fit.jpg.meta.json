@@ -1,0 +1,127 @@
+{
+  "status": "ok",
+  "image": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\assets\\raw\\home_bg\\20261214_091911_073_Il_generated_fit.jpg",
+  "raw_image": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\assets\\raw\\home_bg\\20261214_091911_073_Il_generated.jpg",
+  "asset_kind": "wallpaper",
+  "device_profile": "phone",
+  "draft": false,
+  "width": 1440,
+  "height": 3120,
+  "min_width": 1440,
+  "min_height": 3120,
+  "short_edge_tolerance": 0.12,
+  "shortfall_ratio": 0.0,
+  "allow_pad": true,
+  "fitted": {
+    "from_size": [
+      1584,
+      2816
+    ],
+    "source_aspect": {
+      "aspect_ratio": 0.5625,
+      "expected_orientation": "portrait",
+      "require_portrait": true,
+      "require_landscape": false,
+      "orientation_ok": true,
+      "crop_checked": true,
+      "crop_loss_ratio": 0.1795,
+      "max_crop_loss": 0.35,
+      "crop_ok": true,
+      "strict_aspect": true,
+      "ok": true
+    },
+    "to_size": [
+      1440,
+      3120
+    ],
+    "source_image": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\assets\\raw\\home_bg\\20261214_091911_073_Il_generated.jpg",
+    "output": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\assets\\raw\\home_bg\\20261214_091911_073_Il_generated_fit.jpg"
+  },
+  "aspect_ratio": 0.4615,
+  "expected_orientation": "portrait",
+  "orientation_ok": true,
+  "crop_loss_ratio": 0.0,
+  "aspect": {
+    "aspect_ratio": 0.4615,
+    "expected_orientation": "portrait",
+    "require_portrait": true,
+    "require_landscape": false,
+    "orientation_ok": true,
+    "crop_checked": true,
+    "crop_loss_ratio": 0.0,
+    "max_crop_loss": 0.35,
+    "crop_ok": true,
+    "strict_aspect": true,
+    "ok": true
+  },
+  "fake_ui_check": null,
+  "prompt_raw": "延续参考图同一片夏日海岸的配色与光线，重新构图为开阔无遮挡的纯海景：画面下方三分之一是浅草绿的青草坡，草叶被暖阳晒得发亮，草坡自然向右下倾斜；中间是浅雾蓝色的大海，海面平静泛着细碎波光；画面上方是晒得发白的浅蓝色天空，几团柔软蓬松的白云低低停在海平线上方，海天交界有一条极细的奶白色光带。彻底去掉车窗窗框、车顶阴影和所有电线杆、电线，没有任何遮挡物。整体配色雾蓝、奶白、浅草绿，右上角有温柔暖黄色斜射阳光与轻微漏光，胶片拍摄的夏日午后质感，极细颗粒，清透安静留白充足，上部天空区域干净平整便于放置图标，写实日系摄影，不使用任何文字、水印、时钟或界面元素",
+  "prompt_final": "延续参考图同一片夏日海岸的配色与光线，重新构图为开阔无遮挡的纯海景：画面下方三分之一是浅草绿的青草坡，草叶被暖阳晒得发亮，草坡自然向右下倾斜；中间是浅雾蓝色的大海，海面平静泛着细碎波光；画面上方是晒得发白的浅蓝色天空，几团柔软蓬松的白云低低停在海平线上方，海天交界有一条极细的奶白色光带。彻底去掉车窗窗框、车顶阴影和所有电线杆、电线，没有任何遮挡物。整体配色雾蓝、奶白、浅草绿，右上角有温柔暖黄色斜射阳光与轻微漏光，胶片拍摄的夏日午后质感，极细颗粒，清透安静留白充足，上部天空区域干净平整便于放置图标，写实日系摄影，不使用任何文字、水印、时钟或界面元素。竖幅修长手机桌面壁纸构图。严格保持参考图核心主体的外貌造型、比例与原始画风一致，自然延展重排为目标画幅构图并协调融合环境光影。地平线平直稳定，自然地貌与云水形态协调，空气透视与光线方向统一，地景自然延展无突兀断层。画面干净通透，无文字、数字、界面图标或水印。",
+  "prompt_meta": {
+    "role": "home",
+    "device_profile": "phone",
+    "orientation": "portrait",
+    "has_ref_image": true,
+    "ref_image_count": 1,
+    "ref_mode": "preserve",
+    "ref_mode_source": "explicit",
+    "matched_ref_keywords": [],
+    "domain": "natural_environment",
+    "domain_source": "explicit",
+    "matched_domain_keywords": [],
+    "has_portrait_subject": false,
+    "is_multi_portrait": false,
+    "style": "inherit_reference",
+    "detected_style": "photorealistic",
+    "style_source": "inherit_reference",
+    "matched_style_keywords": [],
+    "clock_tone": "n/a",
+    "home_layout": "top_icons",
+    "text_mode": false,
+    "quoted_texts": [],
+    "unquoted_texts": [],
+    "char_count": 406,
+    "skipped_clauses": [
+      "framing_hint:handled_by_ref_preserve",
+      "safe_zone:user_specified"
+    ],
+    "warnings": []
+  },
+  "auto_aspect_retry": false,
+  "auto_aspect_retry_prompt": null,
+  "ref_check": {
+    "ok": true,
+    "source_path": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\assets\\raw\\lock_bg\\20261214_091824_563_Xp_generated_fit.jpg",
+    "used_path": "C:\\Users\\afan\\AppData\\Local\\Temp\\worktheme_ref_cache\\_ref_norm_507a60433b53_2048.png",
+    "orig_format": "JPEG",
+    "width": 945,
+    "height": 2048,
+    "normalized": true,
+    "reason": null,
+    "detail": "已从 JPEG/RGB 规范化为 RGB PNG",
+    "fallback_to_text": false,
+    "count": 1,
+    "valid_count": 1,
+    "used_paths": [
+      "C:\\Users\\afan\\AppData\\Local\\Temp\\worktheme_ref_cache\\_ref_norm_507a60433b53_2048.png"
+    ]
+  },
+  "ref_checks": [
+    {
+      "ok": true,
+      "source_path": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\assets\\raw\\lock_bg\\20261214_091824_563_Xp_generated_fit.jpg",
+      "used_path": "C:\\Users\\afan\\AppData\\Local\\Temp\\worktheme_ref_cache\\_ref_norm_507a60433b53_2048.png",
+      "orig_format": "JPEG",
+      "width": 945,
+      "height": 2048,
+      "normalized": true,
+      "reason": null,
+      "detail": "已从 JPEG/RGB 规范化为 RGB PNG",
+      "fallback_to_text": false
+    }
+  ],
+  "watermark": null,
+  "theme_palette": null,
+  "sha256": "39e2c675a91fe6ed8e5a1a1ebfd96c64ddc0338bc15defeda94e09bd078112c2",
+  "generated_at": "2026-12-14T09:19:11"
+}

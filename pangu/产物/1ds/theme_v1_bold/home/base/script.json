@@ -1,0 +1,155 @@
+{
+  "nodeName": "Wallpaper",
+  "attributes": {
+    "screenWidth": "1080"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "home_bg_base",
+        "x": "0",
+        "y": "0",
+        "w": "#screen_width",
+        "h": "#screen_height",
+        "src": "home_wallpaper_0.jpg",
+        "scaleType": "center_crop",
+        "isBackground": "true"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "oniric_beam_visible",
+        "x": "0",
+        "y": "0",
+        "w": "#screen_width",
+        "h": "#screen_height",
+        "src": "tyndall_sweep.png",
+        "scaleType": "fill",
+        "alpha": "125"
+      },
+      "childNodes": [
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "626",
+                "y": "0",
+                "time": "1400"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "-626",
+                "y": "0",
+                "time": "4200"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "0",
+                "time": "5600"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "oniric_beam_carrier",
+        "x": "0",
+        "y": "0",
+        "w": "#screen_width",
+        "h": "#screen_height",
+        "src": "beam_sweep_mask.png",
+        "scaleType": "fill"
+      },
+      "childNodes": [
+        {
+          "nodeName": "Mask",
+          "attributes": {
+            "name": "oniric_glare_mask",
+            "x": "0",
+            "y": "0",
+            "width": "#screen_width",
+            "height": "#screen_height",
+            "src": "oniric_glare.png",
+            "align": "absolute",
+            "hybridMode": "oriIn"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "PositionAnimation",
+          "attributes": {
+            "delay": "0",
+            "repeat": "0"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "0",
+                "time": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "626",
+                "y": "0",
+                "time": "1400"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "-626",
+                "y": "0",
+                "time": "4200"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Position",
+              "attributes": {
+                "x": "0",
+                "y": "0",
+                "time": "5600"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

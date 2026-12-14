@@ -1,0 +1,61 @@
+{
+  "spec_sha256": "a8442b600061f2930bc62b2f50f3ea758381333156d24a19493da2caa718612e",
+  "static_source": "D:/小艺Work工作空间/20261214091208/summer_tram/theme/assets/aod_shared_fc5e965991021793.png",
+  "static_source_sha256": "fc5e9659910217931d1909ca3248546fb5fc661fff70a1d9cff8a28bfffb91ec",
+  "layer_sources": {},
+  "declared_frames": 28,
+  "resource_canvas_px": [
+    810,
+    744
+  ],
+  "curve": "smooth",
+  "still_canvas_px": [
+    1080,
+    744
+  ],
+  "still_center_offset_px": [
+    135,
+    0
+  ],
+  "visible_change_frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "first_and_last_equal_independent_still_rgba": true,
+  "main_track_source": "selected_still_pixels",
+  "relight_source": null,
+  "small_black_preview": {
+    "screen_width_px": 220,
+    "material_size_px": [
+      169,
+      116
+    ],
+    "peak_changed_pixels_at_rgb_delta_8": 871,
+    "frames_with_rgb_delta_8": 22
+  },
+  "provenance_scope": "input bytes and author-declared layer names; source genealogy and device playback need review"
+}

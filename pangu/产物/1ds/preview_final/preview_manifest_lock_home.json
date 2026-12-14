@@ -1,0 +1,88 @@
+{
+  "src": "D:\\小艺Work工作空间\\20261214090742\\build\\theme_preview",
+  "out_dir": "D:\\小艺Work工作空间\\20261214090742\\preview_final",
+  "profile": "phone",
+  "width": 540,
+  "height": 1170,
+  "land_width": null,
+  "land_height": null,
+  "fast": true,
+  "review": true,
+  "review_width": 540,
+  "forms": [
+    {
+      "form": "lock",
+      "script": "D:\\小艺Work工作空间\\20261214090742\\build\\theme_preview\\lock\\base\\script.json",
+      "returncode": 0,
+      "files": {
+        "static": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\lock.png",
+        "layout_png": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\lock_layout.png",
+        "layout_json": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\lock_layout.json",
+        "report": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\lock_report.json",
+        "review": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\lock_review.jpg",
+        "review_sheet": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\lock_review_sheet.jpg",
+        "frame_000": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\lock_000.png",
+        "frame_050": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\lock_050.png",
+        "frame_100": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\lock_100.png"
+      },
+      "lint": {
+        "script": "D:\\小艺Work工作空间\\20261214090742\\build\\theme_preview\\lock\\base\\script.json",
+        "fail": 0,
+        "warn": 2,
+        "findings": [
+          {
+            "level": "WARN",
+            "rule": "R10",
+            "path": "root.childNodes[1].childNodes[0]",
+            "target": "oniric_beam_visible",
+            "message": "repeat=0 是无限循环；若这是持续氛围动画，请在 animation_intents.json 声明 loop"
+          },
+          {
+            "level": "WARN",
+            "rule": "R10",
+            "path": "root.childNodes[2].childNodes[1]",
+            "target": "oniric_beam_carrier",
+            "message": "repeat=0 是无限循环；若这是持续氛围动画，请在 animation_intents.json 声明 loop"
+          }
+        ]
+      }
+    },
+    {
+      "form": "home",
+      "script": "D:\\小艺Work工作空间\\20261214090742\\build\\theme_preview\\home\\base\\script.json",
+      "returncode": 0,
+      "files": {
+        "static": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\home.png",
+        "layout_png": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\home_layout.png",
+        "layout_json": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\home_layout.json",
+        "report": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\home_report.json",
+        "review": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\home_review.jpg",
+        "review_sheet": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\home_review_sheet.jpg",
+        "frame_000": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\home_000.png",
+        "frame_050": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\home_050.png",
+        "frame_100": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\home_100.png"
+      },
+      "lint": {
+        "script": "D:\\小艺Work工作空间\\20261214090742\\build\\theme_preview\\home\\base\\script.json",
+        "fail": 0,
+        "warn": 2,
+        "findings": [
+          {
+            "level": "WARN",
+            "rule": "R10",
+            "path": "root.childNodes[1].childNodes[0]",
+            "target": "oniric_beam_visible",
+            "message": "repeat=0 是无限循环；若这是持续氛围动画，请在 animation_intents.json 声明 loop"
+          },
+          {
+            "level": "WARN",
+            "rule": "R10",
+            "path": "root.childNodes[2].childNodes[1]",
+            "target": "oniric_beam_carrier",
+            "message": "repeat=0 是无限循环；若这是持续氛围动画，请在 animation_intents.json 声明 loop"
+          }
+        ]
+      }
+    }
+  ]
+}

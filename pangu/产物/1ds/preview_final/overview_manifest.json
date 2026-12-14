@@ -1,0 +1,37 @@
+{
+  "sheet": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\overview.png",
+  "review_sheet": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\overview_review.jpg",
+  "recommended_reads": [
+    "D:\\小艺Work工作空间\\20261214090742\\preview_final\\overview_review.jpg"
+  ],
+  "read_budget": 1,
+  "source_images": [
+    {
+      "path": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\lock.png",
+      "label": "动态锁屏",
+      "width": 540,
+      "height": 1170
+    },
+    {
+      "path": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\desktop.png",
+      "label": "桌面与图标",
+      "width": 540,
+      "height": 1170
+    },
+    {
+      "path": "D:\\小艺Work工作空间\\20261214090742\\preview_final\\aod.png",
+      "label": "熄屏显示",
+      "width": 540,
+      "height": 1170
+    }
+  ],
+  "cell_size": [
+    360,
+    640
+  ],
+  "review_cell_size": [
+    320,
+    700
+  ],
+  "note": "最终确认只读 recommended_reads 中的总图"
+}

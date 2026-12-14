@@ -1,0 +1,86 @@
+{
+  "width": 1080,
+  "height": 2340,
+  "elements": [
+    {
+      "name": "lock_bg_base",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        1080,
+        2340
+      ]
+    },
+    {
+      "name": "oniric_beam_visible",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        1080,
+        2340
+      ]
+    },
+    {
+      "name": "oniric_beam_carrier",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        1080,
+        2340
+      ]
+    },
+    {
+      "name": "layout_clock_hour1",
+      "type": "image",
+      "box": [
+        473,
+        243,
+        612,
+        447
+      ]
+    },
+    {
+      "name": "layout_clock_hour2",
+      "type": "image",
+      "box": [
+        622,
+        243,
+        761,
+        447
+      ]
+    },
+    {
+      "name": "layout_clock_min1",
+      "type": "image",
+      "box": [
+        473,
+        457,
+        612,
+        661
+      ]
+    },
+    {
+      "name": "layout_clock_min2",
+      "type": "image",
+      "box": [
+        622,
+        457,
+        761,
+        661
+      ]
+    },
+    {
+      "name": "clock_date",
+      "type": "datetime",
+      "box": [
+        526,
+        684,
+        708,
+        712
+      ]
+    }
+  ]
+}

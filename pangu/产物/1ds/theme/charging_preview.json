@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "detail": "preview/base/detail/detail_10.jpg",
+  "sha256": {
+    "skin/com.huawei.hmos.charging/base/script.json": "3b42889f97706047d99c049bc0c64eb2c8e6fd9c02612b6380d57d733664ef7f",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/default.gif": "a5bd23afc10c26071852f08596565bc843bfdc9f55898f842bf0b38a6104edae",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/ic_charge_quick.png": "83f716b491e50219e21470f90b62a28ec8ffc6ea5e045b961de9b8fa9690efe9",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/ic_charge_quick_wireless.png": "d8de1fbfb7214613d1e6ee71fbdbe95a4d66f30c605178f1e69a79707eee61e3",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/ic_charge_standard.png": "b19713a2156682fb77f1b9910d3b76fb440d037eb2369d8893aafb9629d20059",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/ic_charge_standard_wireless.png": "ec43aca7bddf549ca35862653f3d741d7a9c7b5f90ca5d68207f57a2f3c37135",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/ic_charge_super_v.png": "2eac0b9339d18163007c9edf29d46719e0815454ea6891b55c023075beae43e7",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/ic_charge_super_wireless.png": "9e7becf36a0f3e2e7f59f83ae7ca86da64832abeddd215e2acc5baf503139113",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/power_border.png": "9ec82ba55ebb2afa8c37e1a1a205b2d6ab67383a0dcb5c34a27f0413c7ad9c0f",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/power_pulse.gif": "e4cbd7bde89b3c261882a7b2611acd1b5d2f3d9af2e7e181566f594d92ec0b0e",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/scrim.png": "c93d48e5aa2352df83523b6e146f09bc63d1bd0eaaa177e1bbcb193237feca5c",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/turbo.gif": "bb1d873e9681f07d9195c97e189854bcb762091135a01dc80e9284db00f6c476",
+    "preview/base/detail/detail_10.jpg": "c9fd574a2fad26812819ff611e8d944ffc17ad2fc7a3f60ee42dd2663474b82f"
+  },
+  "backdrop_sha256": {
+    "lock/base/resources/beam_sweep_mask.png": "a67b3878794ca01a8120dc514b700d5a5fe22c522bb5a0db7b72d13f9a553e06",
+    "lock/base/resources/lock_wallpaper_0.jpg": "ccf45fb448cbc6304b649f050774a0114937221870efa0285115ba3d996d8188",
+    "lock/base/resources/oniric_glare.png": "e975020dacdd56fd52762eab4a4677aff4223703dd0719a80351a7c937800c29",
+    "lock/base/resources/tyndall_sweep.png": "da02c39c3e37dc743b4a839142946f51251c8504085d8fc4e279e9026a2be154",
+    "lock/base/script.json": "064df675ebfe765fe15f936305ae054e32fd9dc7496f40e7ded52f86d1d5fcca",
+    "home/base/resources/beam_sweep_mask.png": "a67b3878794ca01a8120dc514b700d5a5fe22c522bb5a0db7b72d13f9a553e06",
+    "home/base/resources/home_wallpaper_0.jpg": "109f903cac8ec3c0b3f7e8c5c8e36476835089ebb1731660c8341a628a5dc9ee",
+    "home/base/resources/oniric_glare.png": "332be6f47d3ff52eaee9a95e06ae1bae0310055b283d1831093f604d141b8b5a",
+    "home/base/resources/tyndall_sweep.png": "275c45ee7cfca957574f3d3cd25a32f0a0f5172c19ad389549bc2d1e3a7caae8",
+    "home/base/script.json": "510bd6015e08ef254126fb80ae10bf5248eaa2611ec564a6dd487ddbfb1742e2"
+  }
+}

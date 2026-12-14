@@ -1,0 +1,96 @@
+{
+  "width": 1080,
+  "height": 2340,
+  "elements": [
+    {
+      "name": "bg_clean",
+      "type": "image",
+      "box": [
+        -65,
+        -129,
+        1145,
+        2469
+      ]
+    },
+    {
+      "name": "layout_clock_hour1",
+      "type": "image",
+      "box": [
+        84,
+        321,
+        287,
+        729
+      ]
+    },
+    {
+      "name": "layout_clock_hour2",
+      "type": "image",
+      "box": [
+        297,
+        321,
+        500,
+        729
+      ]
+    },
+    {
+      "name": "layout_clock_min1",
+      "type": "image",
+      "box": [
+        579,
+        321,
+        782,
+        729
+      ]
+    },
+    {
+      "name": "layout_clock_min2",
+      "type": "image",
+      "box": [
+        792,
+        321,
+        995,
+        729
+      ]
+    },
+    {
+      "name": "Circle_6",
+      "type": "circle",
+      "box": [
+        519,
+        444,
+        559,
+        484
+      ]
+    },
+    {
+      "name": "Circle_7",
+      "type": "circle",
+      "box": [
+        519,
+        566,
+        559,
+        606
+      ]
+    },
+    {
+      "name": "fg_subject",
+      "type": "image",
+      "box": [
+        -43,
+        -35,
+        1123,
+        2492
+      ]
+    },
+    {
+      "name": "clock_date",
+      "type": "datetime",
+      "box": [
+        409,
+        243,
+        669,
+        282
+      ]
+    }
+  ]
+}

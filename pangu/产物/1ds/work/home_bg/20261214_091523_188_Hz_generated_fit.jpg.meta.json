@@ -1,0 +1,117 @@
+{
+  "status": "ok",
+  "image": "D:\\小艺Work工作空间\\20261214090742\\work\\home_bg\\20261214_091523_188_Hz_generated_fit.jpg",
+  "raw_image": "D:\\小艺Work工作空间\\20261214090742\\work\\home_bg\\20261214_091523_188_Hz_generated.jpg",
+  "asset_kind": "wallpaper",
+  "device_profile": "phone",
+  "draft": false,
+  "width": 1440,
+  "height": 3120,
+  "min_width": 1440,
+  "min_height": 3120,
+  "short_edge_tolerance": 0.12,
+  "shortfall_ratio": 0.0,
+  "allow_pad": true,
+  "fitted": {
+    "from_size": [
+      1584,
+      2816
+    ],
+    "source_aspect": {
+      "aspect_ratio": 0.5625,
+      "expected_orientation": "portrait",
+      "require_portrait": true,
+      "require_landscape": false,
+      "orientation_ok": true,
+      "crop_checked": true,
+      "crop_loss_ratio": 0.1795,
+      "max_crop_loss": 0.35,
+      "crop_ok": true,
+      "strict_aspect": true,
+      "ok": true
+    },
+    "to_size": [
+      1440,
+      3120
+    ],
+    "source_image": "D:\\小艺Work工作空间\\20261214090742\\work\\home_bg\\20261214_091523_188_Hz_generated.jpg",
+    "output": "D:\\小艺Work工作空间\\20261214090742\\work\\home_bg\\20261214_091523_188_Hz_generated_fit.jpg"
+  },
+  "aspect_ratio": 0.4615,
+  "expected_orientation": "portrait",
+  "orientation_ok": true,
+  "crop_loss_ratio": 0.0,
+  "aspect": {
+    "aspect_ratio": 0.4615,
+    "expected_orientation": "portrait",
+    "require_portrait": true,
+    "require_landscape": false,
+    "orientation_ok": true,
+    "crop_checked": true,
+    "crop_loss_ratio": 0.0,
+    "max_crop_loss": 0.35,
+    "crop_ok": true,
+    "strict_aspect": true,
+    "ok": true
+  },
+  "fake_ui_check": null,
+  "prompt_raw": "大面积安静留白的日系清新海景：淡雾蓝的海平线与奶白色云朵天空占据画面上部三分之二，海面细碎波光，画面右下角一片虚化的浅草绿亚麻窗帘与奶白色座椅靠背边缘作前景，暖黄午后阳光柔和漫射，低饱和胶片颗粒，通透清淡，极简干净",
+  "prompt_final": "大面积安静留白的日系清新海景：淡雾蓝的海平线与奶白色云朵天空占据画面上部三分之二，海面细碎波光，画面右下角一片虚化的浅草绿亚麻窗帘与奶白色座椅靠背边缘作前景，暖黄午后阳光柔和漫射，低饱和胶片颗粒，通透清淡，极简干净。竖幅修长手机桌面壁纸构图。前景柔焦框景或纵深引导线构图，前中远景层次通透。地平线平直稳定，自然地貌与云水形态协调，空气透视与光线方向统一，地景自然延展无突兀断层。主体自然舒展置于中上部黄金构图位置，底部约25%-30%为柔和低对比留白或自然景深虚化区以衬托底部图标，不过度压缩主体比例。极简高级设计美学，低饱和莫兰迪协调色系，细腻哑光或半透明磨砂玻璃柔和漫射光影，留白舒朗克制干净。画面干净通透，无文字、数字、界面图标或水印。",
+  "prompt_meta": {
+    "role": "home",
+    "device_profile": "phone",
+    "orientation": "portrait",
+    "has_ref_image": false,
+    "ref_image_count": 0,
+    "ref_mode": "none",
+    "ref_mode_source": "none",
+    "matched_ref_keywords": [],
+    "domain": "natural_environment",
+    "domain_source": "auto",
+    "matched_domain_keywords": [
+      "海景"
+    ],
+    "has_portrait_subject": false,
+    "is_multi_portrait": false,
+    "style": "minimal_morandi",
+    "detected_style": "minimal_morandi",
+    "style_source": "auto",
+    "matched_style_keywords": [
+      "低饱和",
+      "极简"
+    ],
+    "clock_tone": "n/a",
+    "home_layout": "bottom_icons",
+    "text_mode": false,
+    "quoted_texts": [],
+    "unquoted_texts": [],
+    "char_count": 321,
+    "skipped_clauses": [],
+    "warnings": []
+  },
+  "auto_aspect_retry": false,
+  "auto_aspect_retry_prompt": null,
+  "ref_check": null,
+  "ref_checks": [],
+  "watermark": null,
+  "theme_palette": {
+    "path": "D:\\小艺Work工作空间\\20261214090742\\theme_palette.json",
+    "style_id": "minimal_morandi",
+    "clock": {
+      "time_color": "#0A0605",
+      "date_color": "#190900",
+      "polarity": "dark",
+      "contrast_p10": 4.24,
+      "contrast_mean": 12.34,
+      "low3_ratio": 0.0,
+      "date_contrast_p10": 4.09
+    },
+    "scrim_applied": true,
+    "scrim_alpha": 0.32,
+    "raw_backup": "D:\\小艺Work工作空间\\20261214090742\\work\\lock_bg\\20261214_091445_930_tx_generated_fit_noscrim.jpg",
+    "icon_mode": "duotone",
+    "icon_primary": "#382B1C"
+  },
+  "sha256": "b3fa618da87725328e6ddb251529ec6f7ba28b047c572172aabfe3637454fbb1",
+  "generated_at": "2026-12-14T09:15:23"
+}

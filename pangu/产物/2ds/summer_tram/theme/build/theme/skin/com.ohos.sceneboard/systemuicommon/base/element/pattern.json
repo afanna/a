@@ -1,0 +1,72 @@
+{
+    "color": [
+        {
+            "name": "Control_center_icon_on_bg_color",
+            "value": "#FF6A879C"
+        },
+        {
+            "name": "Control_center_icon_on_color",
+            "value": "#FF111111"
+        },
+        {
+            "name": "Control_center_icon_default_color",
+            "value": "#FF111111"
+        },
+        {
+            "name": "Control_center_wifiBlue_icon_on_bg_color",
+            "value": "#FF6A879C"
+        },
+        {
+            "name": "Control_center_wifiBlue_icon_default_bg_color",
+            "value": "#FF6A879C"
+        },
+        {
+            "name": "Control_center_long_button_font_on_color",
+            "value": "#FF111111"
+        },
+        {
+            "name": "Control_center_long_button_font_default_color",
+            "value": "#B3111111"
+        },
+        {
+            "name": "Control_center_light_color",
+            "value": "#33FFFFFF"
+        },
+        {
+            "name": "Control_center_brightness_block_color",
+            "value": "#FF6A879C"
+        },
+        {
+            "name": "Control_center_icon_on_bg_color_dark",
+            "value": "#FF7FA3BC"
+        },
+        {
+            "name": "Control_center_icon_on_color_dark",
+            "value": "#FF111111"
+        },
+        {
+            "name": "Control_center_icon_default_color_dark",
+            "value": "#FFFFFFFF"
+        },
+        {
+            "name": "Control_center_wifiBlue_icon_on_bg_color_dark",
+            "value": "#FF7FA3BC"
+        },
+        {
+            "name": "Control_center_wifiBlue_icon_default_bg_color_dark",
+            "value": "#FF61798B"
+        },
+        {
+            "name": "Control_center_long_button_font_on_color_dark",
+            "value": "#FFFFFFFF"
+        },
+        {
+            "name": "Control_center_long_button_font_default_color_dark",
+            "value": "#B3FFFFFF"
+        },
+        {
+            "name": "Control_center_brightness_block_color_dark",
+            "value": "#FF7FA3BC"
+        }
+    ]
+}

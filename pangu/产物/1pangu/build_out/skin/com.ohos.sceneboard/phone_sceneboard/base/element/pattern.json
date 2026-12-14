@@ -1,0 +1,44 @@
+{
+    "color": [
+        {
+            "name": "volume_channel_icon_color",
+            "value": "#FFFFFFFF"
+        },
+        {
+            "name": "volume_content_font_color",
+            "value": "#B3000000"
+        },
+        {
+            "name": "volume_title_font_color",
+            "value": "#E6000000"
+        },
+        {
+            "name": "volume_panel_background_color",
+            "value": "#E6FFFFFF"
+        },
+        {
+            "name": "volume_popup_more_button_color",
+            "value": "#FF8B5E00"
+        },
+        {
+            "name": "volume_panel_progress_color",
+            "value": "#CC4E3500"
+        },
+        {
+            "name": "volume_side_progress_color",
+            "value": "#CCB27900"
+        },
+        {
+            "name": "volume_panel_bottom_color",
+            "value": "#40000000"
+        },
+        {
+            "name": "volume_side_bottom_default",
+            "value": "#40000000"
+        },
+        {
+            "name": "back_plane_bg_color",
+            "value": "#66F8F9FB"
+        }
+    ]
+}

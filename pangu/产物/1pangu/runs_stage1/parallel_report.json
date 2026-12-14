@@ -1,0 +1,88 @@
+{
+  "spec": "D:\\小艺Work工作空间\\20261213221346\\jobs_stage1.json",
+  "out_dir": "D:\\小艺Work工作空间\\20261213221346\\runs_stage1",
+  "max_parallel": 2,
+  "duration_s": 11.16,
+  "cache_file": "D:\\小艺Work工作空间\\20261213221346\\.parallel_cache.json",
+  "cache_hits": 0,
+  "reuse_enabled": true,
+  "retry_failed_from": null,
+  "skipped_success": [],
+  "ok": false,
+  "jobs": [
+    {
+      "name": "lock_bg",
+      "status": "failed",
+      "returncode": 1,
+      "duration_s": 11.15,
+      "log": "D:\\小艺Work工作空间\\20261213221346\\runs_stage1\\lock_bg.log",
+      "command": [
+        "C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/skill-deps/py-venv/Scripts/python.exe",
+        "C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/xiaoyiwork/agent/workspace/skills/harmonyos-theme-lockscreen-win/scripts/generate_image_guard.py",
+        "--generator-script",
+        "C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/xiaoyiwork/agent/workspace/skills/seedream-image-gen-win/scripts/generate_seedream.py",
+        "--device-profile",
+        "phone",
+        "--wallpaper-role",
+        "lockscreen",
+        "--clock-tone",
+        "dark",
+        "--allow-pad",
+        "--fit-target",
+        "--strict-aspect",
+        "--prompt",
+        "Empty clean background scene only: 日系清新风格，从电车车厢内望向窗外的大海，前景只保留极淡虚化的车窗边框与窗台轮廓，窗外是雾蓝色的海平线、浅草绿的海堤、奶白色的天空，低对比柔光、空气感雾蒙蒙，细胶片颗粒质感，暖黄色柔和侧逆光从右上方斜射，画面中部大片柔焦天空留白供时钟排版，竖幅电影感构图，无人物无文字无时钟无水印",
+        "--output-path",
+        "assets/raw/lock_bg",
+        "--extra-arg=--size",
+        "--extra-arg=2K",
+        "--extra-arg=--no-watermark"
+      ],
+      "cwd": "D:\\小艺Work工作空间\\20261213221346",
+      "dependencies": [],
+      "tail": [
+        "GUARD_PROFILE id=phone min=1440x3120",
+        "PROMPT_ENHANCED profile=phone(portrait) role=lockscreen ref_mode=none has_ref=False(n=0) domain=hard_surface style=film_vintage clock_tone=dark home_layout=n/a chars=299",
+        "GUARD_WALLPAPER_PAD_TOLERANCE 壁纸、参考图或景深主体开启 --allow-pad，尺寸容差为 12%",
+        "RUN C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\skill-deps\\py-venv\\Scripts\\python.exe C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\skills\\seedream-image-gen-win\\scripts\\generate_seedream.py --prompt Empty clean background scene only: 日系清新风格，从电车车厢内望向窗外的大海，前景只保留极淡虚化的车窗边框与窗台轮廓，窗外是雾蓝色的海平线、浅草绿的海堤、奶白色的天空，低对比柔光、空气感雾蒙蒙，细胶片颗粒质感，暖黄色柔和侧逆光从右上方斜射，画面中部大片柔焦天空留白供时钟排版，竖幅电影感构图，无人物无文字无时钟无水印。画面上方自然留出舒展呼吸空间，光影柔和连贯且不顶头裁切。底部自然延展无大片纯黑死角。35mm电影胶片摄影风格，细腻自然的胶片颗粒与柔和暗部宽容度，高光暖橙暗部微蓝的侧逆光氛围与真实色彩过渡。无手机边框、界面图标。顶部背景纯净无界面叠加与浮动数字。 --output-path assets\\raw\\lock_bg --size 2K --no-watermark",
+        "GUARD_FAIL 生成器未成功产出图片：Generating image... | Prompt: Empty clean background scene o... | ⚙️  生成时间可能较长，请耐心等待... | ❌ Error: HTTP 502: {\"error\":{\"message\":\"upstream connect failed: Client network socket disconnected before secure TLS connection was established\"}}"
+      ],
+      "cache_hit": false
+    },
+    {
+      "name": "lock_subject",
+      "status": "failed",
+      "returncode": 1,
+      "duration_s": 11.15,
+      "log": "D:\\小艺Work工作空间\\20261213221346\\runs_stage1\\lock_subject.log",
+      "command": [
+        "C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/skill-deps/py-venv/Scripts/python.exe",
+        "C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/xiaoyiwork/agent/workspace/skills/harmonyos-theme-lockscreen-win/scripts/generate_image_guard.py",
+        "--generator-script",
+        "C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/xiaoyiwork/agent/workspace/skills/seedream-image-gen-win/scripts/generate_seedream.py",
+        "--device-profile",
+        "phone",
+        "--asset-kind",
+        "foreground",
+        "--allow-pad",
+        "--strict-aspect",
+        "--prompt",
+        "Standalone foreground hero subject only: 日系清新风格的电车车厢窗景，一块圆角矩形车窗框与浅米色窗台，窗中嵌着雾蓝色海天与浅草绿海堤的观景画面，边缘是简洁的白色窗框线条，暖黄柔光从右上方掠射，纯平浅灰摄影棚无缝背景，无地面投影无倒影，边缘干净利落，电影感材质细节，无文字无时钟无水印",
+        "--output-path",
+        "assets/raw/lock_subject",
+        "--extra-arg=--size",
+        "--extra-arg=2K",
+        "--extra-arg=--no-watermark"
+      ],
+      "cwd": "D:\\小艺Work工作空间\\20261213221346",
+      "dependencies": [],
+      "tail": [
+        "GUARD_PROFILE id=phone min=1440x3120",
+        "GUARD_WALLPAPER_PAD_TOLERANCE 壁纸、参考图或景深主体开启 --allow-pad，尺寸容差为 12%",
+        "RUN C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\skill-deps\\py-venv\\Scripts\\python.exe C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\skills\\seedream-image-gen-win\\scripts\\generate_seedream.py --prompt Standalone foreground hero subject only: 日系清新风格的电车车厢窗景，一块圆角矩形车窗框与浅米色窗台，窗中嵌着雾蓝色海天与浅草绿海堤的观景画面，边缘是简洁的白色窗框线条，暖黄柔光从右上方掠射，纯平浅灰摄影棚无缝背景，无地面投影无倒影，边缘干净利落，电影感材质细节，无文字无时钟无水印 --output-path assets\\raw\\lock_subject --size 2K --no-watermark",
+        "GUARD_FAIL 生成器未成功产出图片：Generating image... | Prompt: Standalone foreground hero sub... | ⚙️  生成时间可能较长，请耐心等待... | ❌ Error: HTTP 502: {\"error\":{\"message\":\"upstream connect failed: Client network socket disconnected before secure TLS connection was established\"}}"
+      ],
+      "cache_hit": false
+    }
+  ]
+}

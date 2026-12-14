@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "model_id": "seedream-5.0-flash",
+  "input_sig": "02a23b510119f55aa2d06b752ca94b1461be0070966f7820f1995eca3aac6ffd",
+  "cache_key": "dbb6bf8b88bc876b2bbbf1fff66333a8465aedc06dd65fcac57c5a952f5b65c2",
+  "mainline_role_hint": {
+    "schema_version": 1,
+    "contract": "ai-material/4",
+    "role": "decoration_carrier",
+    "craft": {
+      "preset": "ink",
+      "description": "Restrained ink and mineral pigment absorbed into handmade paper."
+    },
+    "input_sig": "02a23b510119f55aa2d06b752ca94b1461be0070966f7820f1995eca3aac6ffd",
+    "cache_key": "dbb6bf8b88bc876b2bbbf1fff66333a8465aedc06dd65fcac57c5a952f5b65c2",
+    "digest": "2ce2558eb7fbd571663e51025e41f0696ba2fa72143c77e095a42631f315f713"
+  }
+}

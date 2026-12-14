@@ -1,0 +1,170 @@
+{
+  "status": "ok",
+  "image": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\assets\\raw\\lock_bg\\20261214_091824_563_Xp_generated_fit.jpg",
+  "raw_image": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\assets\\raw\\lock_bg\\20261214_091824_563_Xp_generated.jpg",
+  "asset_kind": "wallpaper",
+  "device_profile": "phone",
+  "draft": false,
+  "width": 1440,
+  "height": 3120,
+  "min_width": 1440,
+  "min_height": 3120,
+  "short_edge_tolerance": 0.12,
+  "shortfall_ratio": 0.0,
+  "allow_pad": true,
+  "fitted": {
+    "from_size": [
+      1584,
+      2816
+    ],
+    "source_aspect": {
+      "aspect_ratio": 0.5625,
+      "expected_orientation": "portrait",
+      "require_portrait": true,
+      "require_landscape": false,
+      "orientation_ok": true,
+      "crop_checked": true,
+      "crop_loss_ratio": 0.1795,
+      "max_crop_loss": 0.35,
+      "crop_ok": true,
+      "strict_aspect": true,
+      "ok": true
+    },
+    "to_size": [
+      1440,
+      3120
+    ],
+    "source_image": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\assets\\raw\\lock_bg\\20261214_091824_563_Xp_generated.jpg",
+    "output": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\assets\\raw\\lock_bg\\20261214_091824_563_Xp_generated_fit.jpg"
+  },
+  "aspect_ratio": 0.4615,
+  "expected_orientation": "portrait",
+  "orientation_ok": true,
+  "crop_loss_ratio": 0.0,
+  "aspect": {
+    "aspect_ratio": 0.4615,
+    "expected_orientation": "portrait",
+    "require_portrait": true,
+    "require_landscape": false,
+    "orientation_ok": true,
+    "crop_checked": true,
+    "crop_loss_ratio": 0.0,
+    "max_crop_loss": 0.35,
+    "crop_ok": true,
+    "strict_aspect": true,
+    "ok": true
+  },
+  "fake_ui_check": {
+    "checked": true,
+    "suspected": false,
+    "text_rows": 0,
+    "max_run": 0,
+    "max_transitions": 2,
+    "margin_sharp_coverage": 0.0018,
+    "status_transitions": 0,
+    "status_icon_run": 0,
+    "status_mid_coverage": 0.0,
+    "reason": null
+  },
+  "prompt_raw": "从夏日电车车窗向外望去的水平视角，米白色窄窗棂只在画面左右边缘各露出一小条，上方一条极窄的车顶阴影，画面主体是窗外明亮开阔的海景：浅雾蓝色的海面一直铺到远处，海天交界处有一条细细的奶白色光带，天空是晒得发白的浅蓝，几团蓬松柔软的白云低低地停在海岸线上方；近处海岸线是浅草绿的青草坡，草叶被阳光晒得发亮，几根细瘦的旧木电线杆斜斜立在草坡上，电线在天空里划过极细的弧线。整体配色雾蓝、奶白、浅草绿，阳光是温柔的暖黄色，从画面右上方斜照进来，光线通透干净，胶片拍摄的夏日午后质感，有极细的颗粒感与轻微的漏光晕影，画面安静、清透、留白充足，写实日系摄影，柔焦背景，不使用任何文字、字幕、水印、时钟、日期或界面元素",
+  "prompt_final": "从夏日电车车窗向外望去的水平视角，米白色窄窗棂只在画面左右边缘各露出一小条，上方一条极窄的车顶阴影，画面主体是窗外明亮开阔的海景：浅雾蓝色的海面一直铺到远处，海天交界处有一条细细的奶白色光带，天空是晒得发白的浅蓝，几团蓬松柔软的白云低低地停在海岸线上方；近处海岸线是浅草绿的青草坡，草叶被阳光晒得发亮，几根细瘦的旧木电线杆斜斜立在草坡上，电线在天空里划过极细的弧线。整体配色雾蓝、奶白、浅草绿，阳光是温柔的暖黄色，从画面右上方斜照进来，光线通透干净，胶片拍摄的夏日午后质感，有极细的颗粒感与轻微的漏光晕影，画面安静、清透、留白充足，写实日系摄影，柔焦背景，不使用任何文字、字幕、水印、时钟、日期或界面元素。竖幅修长全屏背景构图。前景柔焦框景或纵深引导线构图，前中远景层次通透。地平线平直稳定，自然地貌与云水形态协调，空气透视与光线方向统一，地景自然延展无突兀断层。画面上方自然留出舒展呼吸空间，光影柔和连贯且不顶头裁切。底部自然延展无大片纯黑死角。专业写实摄影质感，自然光学镜头景深与锐利焦点，真实物理材质肌理与自然光影层次，杜绝过度磨皮与塑料感。画面纯净，无手机边框、界面图标、文字或水印。顶部背景纯净无界面叠加与浮动数字。",
+  "prompt_meta": {
+    "role": "lockscreen",
+    "device_profile": "phone",
+    "orientation": "portrait",
+    "has_ref_image": false,
+    "ref_image_count": 0,
+    "ref_mode": "none",
+    "ref_mode_source": "none",
+    "matched_ref_keywords": [],
+    "domain": "natural_environment",
+    "domain_source": "explicit",
+    "matched_domain_keywords": [],
+    "has_portrait_subject": false,
+    "is_multi_portrait": false,
+    "style": "photorealistic",
+    "detected_style": "photorealistic",
+    "style_source": "auto",
+    "matched_style_keywords": [
+      "写实",
+      "摄影"
+    ],
+    "clock_tone": "auto",
+    "home_layout": "n/a",
+    "text_mode": false,
+    "quoted_texts": [],
+    "unquoted_texts": [],
+    "char_count": 513,
+    "skipped_clauses": [],
+    "warnings": [
+      "检测到明亮/浅色背景词（白云）但显式传入了 clock_tone=light；已改为尊重场景自然明暗（由配色卡自动选锁屏字色），避免强行压黑顶部"
+    ]
+  },
+  "auto_aspect_retry": false,
+  "auto_aspect_retry_prompt": null,
+  "ref_check": null,
+  "ref_checks": [],
+  "watermark": null,
+  "theme_palette": {
+    "path": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\theme_palette.json",
+    "style_id": "photorealistic",
+    "clock": {
+      "time_color": "#353E47",
+      "date_color": "#493C00",
+      "polarity": "dark",
+      "contrast_p10": 8.02,
+      "contrast_mean": 8.87,
+      "low3_ratio": 0.0,
+      "date_contrast_p10": 8.03
+    },
+    "scrim_applied": false,
+    "scrim_alpha": 0.0,
+    "raw_backup": null,
+    "icon_mode": "semantic",
+    "icon_primary": "#4D5200"
+  },
+  "sha256": "507a60433b53387e934c260fddca90ca400d7cfb7ae1fa92b655543ee738f431",
+  "generated_at": "2026-12-14T09:18:25",
+  "attempts": [
+    {
+      "returncode": 0,
+      "duration_s": 13.63,
+      "output": "Generating image...\nPrompt: 从夏日电车车窗向外望去的水平视角，米白色窄窗棂只在画面左右边...\n⚙️  生成时间可能较长，请耐心等待...\n⏳ Waiting for image generation API to complete...\n✅ 1 image(s) generated in 12.8s\n📊 本次计费: 5.0 Flash 1张 × 2.5积分/张 = 2.5积分\n\nDownloading 1 image(s)...\n💾 Images Saved to: D:\\小艺Work工作空间\\20261214091208\\summer_tram\\assets\\raw\\lock_bg\\20261214_091824_563_Xp_generated.jpg\n",
+      "image": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\assets\\raw\\lock_bg\\20261214_091824_563_Xp_generated_fit.jpg",
+      "prompt_final": "从夏日电车车窗向外望去的水平视角，米白色窄窗棂只在画面左右边缘各露出一小条，上方一条极窄的车顶阴影，画面主体是窗外明亮开阔的海景：浅雾蓝色的海面一直铺到远处，海天交界处有一条细细的奶白色光带，天空是晒得发白的浅蓝，几团蓬松柔软的白云低低地停在海岸线上方；近处海岸线是浅草绿的青草坡，草叶被阳光晒得发亮，几根细瘦的旧木电线杆斜斜立在草坡上，电线在天空里划过极细的弧线。整体配色雾蓝、奶白、浅草绿，阳光是温柔的暖黄色，从画面右上方斜照进来，光线通透干净，胶片拍摄的夏日午后质感，有极细的颗粒感与轻微的漏光晕影，画面安静、清透、留白充足，写实日系摄影，柔焦背景，不使用任何文字、字幕、水印、时钟、日期或界面元素。竖幅修长全屏背景构图。前景柔焦框景或纵深引导线构图，前中远景层次通透。地平线平直稳定，自然地貌与云水形态协调，空气透视与光线方向统一，地景自然延展无突兀断层。画面上方自然留出舒展呼吸空间，光影柔和连贯且不顶头裁切。底部自然延展无大片纯黑死角。专业写实摄影质感，自然光学镜头景深与锐利焦点，真实物理材质肌理与自然光影层次，杜绝过度磨皮与塑料感。画面纯净，无手机边框、界面图标、文字或水印。顶部背景纯净无界面叠加与浮动数字。",
+      "prompt_meta": {
+        "role": "lockscreen",
+        "device_profile": "phone",
+        "orientation": "portrait",
+        "has_ref_image": false,
+        "ref_image_count": 0,
+        "ref_mode": "none",
+        "ref_mode_source": "none",
+        "matched_ref_keywords": [],
+        "domain": "natural_environment",
+        "domain_source": "explicit",
+        "matched_domain_keywords": [],
+        "has_portrait_subject": false,
+        "is_multi_portrait": false,
+        "style": "photorealistic",
+        "detected_style": "photorealistic",
+        "style_source": "auto",
+        "matched_style_keywords": [
+          "写实",
+          "摄影"
+        ],
+        "clock_tone": "auto",
+        "home_layout": "n/a",
+        "text_mode": false,
+        "quoted_texts": [],
+        "unquoted_texts": [],
+        "char_count": 513,
+        "skipped_clauses": [],
+        "warnings": [
+          "检测到明亮/浅色背景词（白云）但显式传入了 clock_tone=light；已改为尊重场景自然明暗（由配色卡自动选锁屏字色），避免强行压黑顶部"
+        ]
+      }
+    }
+  ],
+  "meta": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\assets\\raw\\lock_bg\\20261214_091824_563_Xp_generated_fit.jpg.meta.json"
+}

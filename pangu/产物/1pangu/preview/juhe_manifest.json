@@ -1,0 +1,37 @@
+{
+  "sheet": "D:\\小艺Work工作空间\\20261213221346\\preview\\juhe.png",
+  "review_sheet": "D:\\小艺Work工作空间\\20261213221346\\preview\\juhe_review.jpg",
+  "recommended_reads": [
+    "D:\\小艺Work工作空间\\20261213221346\\preview\\juhe_review.jpg"
+  ],
+  "read_budget": 1,
+  "source_images": [
+    {
+      "path": "D:\\小艺Work工作空间\\20261213221346\\preview\\lock.png",
+      "label": "锁屏",
+      "width": 540,
+      "height": 1170
+    },
+    {
+      "path": "D:\\小艺Work工作空间\\20261213221346\\preview\\home.png",
+      "label": "桌面壁纸",
+      "width": 540,
+      "height": 1170
+    },
+    {
+      "path": "D:\\小艺Work工作空间\\20261213221346\\preview_work\\charging_v2.png",
+      "label": "桌面效果",
+      "width": 1088,
+      "height": 1210
+    }
+  ],
+  "cell_size": [
+    360,
+    640
+  ],
+  "review_cell_size": [
+    320,
+    700
+  ],
+  "note": "最终确认只读 recommended_reads 中的总图"
+}

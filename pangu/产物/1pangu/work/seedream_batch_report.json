@@ -1,0 +1,78 @@
+{
+  "wall_s": 30.5,
+  "max_parallel": 4,
+  "results": [
+    {
+      "name": "neckband_base",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261213221346\\assets\\earphone_style\\neckband_base\\20261214_090948_060_AL_neckband_base_generated.jpg"
+      ],
+      "cost_detail": "5.0 Flash 1张 × 2.5积分/张 = 2.5积分",
+      "elapsed_s": 13.8
+    },
+    {
+      "name": "neckband_dark",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261213221346\\assets\\earphone_style\\neckband_dark\\20261214_090949_115_zn_neckband_dark_generated.jpg"
+      ],
+      "cost_detail": "5.0 Flash 1张 × 2.5积分/张 = 2.5积分",
+      "elapsed_s": 14.9
+    },
+    {
+      "name": "tws_dark",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261213221346\\assets\\earphone_style\\tws_dark\\20261214_090950_217_dU_tws_dark_generated.jpg"
+      ],
+      "cost_detail": "5.0 Flash 1张 × 2.5积分/张 = 2.5积分",
+      "elapsed_s": 16.0
+    },
+    {
+      "name": "tws_base",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261213221346\\assets\\earphone_style\\tws_base\\20261214_090951_332_l9_tws_base_generated.jpg"
+      ],
+      "cost_detail": "5.0 Flash 1张 × 2.5积分/张 = 2.5积分",
+      "elapsed_s": 17.1
+    },
+    {
+      "name": "glasses_base",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261213221346\\assets\\earphone_style\\glasses_base\\20261214_090959_999_8H_glasses_base_generated.jpg"
+      ],
+      "cost_detail": "5.0 Flash 1张 × 2.5积分/张 = 2.5积分",
+      "elapsed_s": 11.9
+    },
+    {
+      "name": "glasses_dark",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261213221346\\assets\\earphone_style\\glasses_dark\\20261214_091001_719_Wn_glasses_dark_generated.jpg"
+      ],
+      "cost_detail": "5.0 Flash 1张 × 2.5积分/张 = 2.5积分",
+      "elapsed_s": 12.6
+    },
+    {
+      "name": "headphones_base",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261213221346\\assets\\earphone_style\\headphones_base\\20261214_091003_515_ir_headphones_base_generated.jpg"
+      ],
+      "cost_detail": "5.0 Flash 1张 × 2.5积分/张 = 2.5积分",
+      "elapsed_s": 13.3
+    },
+    {
+      "name": "headphones_dark",
+      "ok": true,
+      "images": [
+        "D:\\小艺Work工作空间\\20261213221346\\assets\\earphone_style\\headphones_dark\\20261214_091004_752_m4_headphones_dark_generated.jpg"
+      ],
+      "cost_detail": "5.0 Flash 1张 × 2.5积分/张 = 2.5积分",
+      "elapsed_s": 13.4
+    }
+  ]
+}

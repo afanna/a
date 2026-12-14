@@ -1,0 +1,95 @@
+{
+  "schema_version": 3,
+  "icon_mode": "standard",
+  "target_profile": "huawei_icon93_2026",
+  "plan": {
+    "plan_version": 1,
+    "selections": {
+      "subject_series": "ink",
+      "materials": {
+        "default": "materials.paper",
+        "subject": "materials.paper"
+      },
+      "plate": "bases.soft_square",
+      "frame": "bases.soft_square",
+      "decoration": "decorations.rim",
+      "mask": "masks.squircle",
+      "effects": {
+        "lighting": "effects.lighting.soft",
+        "shadow": "effects.shadow.soft",
+        "glow": "effects.glow.none"
+      }
+    },
+    "layers": {
+      "plate": true,
+      "frame": false,
+      "decoration": true,
+      "glow": false
+    },
+    "adjustments": {
+      "materials": {
+        "subject": {
+          "description": "手绘细线条勾勒，线条略不均匀有笔触，内部大面积留白，只上极淡的雾蓝、奶白、浅草绿三色薄涂，纸纤维质感清晰",
+          "texture_strength": 0.9
+        },
+        "default": {
+          "description": "温润米白纸张底，可见极细纸纹与轻微纤维，边缘略柔，无高光反射",
+          "texture_strength": 0.8
+        }
+      },
+      "colors": {
+        "palette": {
+          "plate": "#F6F4EE",
+          "body": "#8FB3C9",
+          "secondary": "#DDE9EE",
+          "accent": "#B7D3A8",
+          "ink": "#5B7285"
+        }
+      },
+      "plate": {
+        "color": "#F7F5EF",
+        "variant": "light",
+        "opacity": 0.96,
+        "radius": 0.24
+      },
+      "subject": {
+        "render": "line",
+        "scale": 0.8
+      },
+      "line": {
+        "enabled": true,
+        "width_ratio": 0.022,
+        "color": "#5B7285",
+        "secondary_color": "#8FB3C9"
+      }
+    },
+    "user_overrides": {
+      "selections": {
+        "subject_series": "ink"
+      },
+      "layers": {
+        "glow": false
+      },
+      "adjustments": {
+        "colors": {
+          "brand_retention": 0.45
+        }
+      }
+    },
+    "visual_suggestions": [
+      "sculpted_plate"
+    ],
+    "reason": "用户要求手绘线条加纸张质感、统一淡色，同时保留相机/电话/相册等原本可辨认轮廓；因此选择手绘纸感系列配纸张材质、米白柔方底板，关闭发光避免破坏清透感，品牌色仅温和协调。"
+  },
+  "context": {
+    "art_direction": "日系夏日电车窗外的清透淡色：雾蓝、奶白、浅草绿，手绘细线加纸张纤维质感，安静克制。"
+  },
+  "applications": {
+    "extra": [],
+    "overrides": {}
+  },
+  "other_icons": {
+    "enabled": true,
+    "mask_scale": 0.72
+  }
+}

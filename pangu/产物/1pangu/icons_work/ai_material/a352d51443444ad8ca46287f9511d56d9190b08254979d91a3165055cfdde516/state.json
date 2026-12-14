@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "epoch": 1,
+  "attempts": [
+    {
+      "epoch": 1,
+      "attempt": 0,
+      "category": "succeeded",
+      "error": null,
+      "candidate": {
+        "raw": "generated\\9c2169acfdc62c198559f86e23347aa36a49869eaf6b996a09cf1b5d021e53e3\\raw.image",
+        "sha256": "cc3d38c5f7f711f24fcd9caaa83e8dfeb958cab1c42919beda1499edbe9e62d2",
+        "request_key": "9c2169acfdc62c198559f86e23347aa36a49869eaf6b996a09cf1b5d021e53e3"
+      }
+    }
+  ],
+  "active": {
+    "raw": "generated\\9c2169acfdc62c198559f86e23347aa36a49869eaf6b996a09cf1b5d021e53e3\\raw.image",
+    "sha256": "cc3d38c5f7f711f24fcd9caaa83e8dfeb958cab1c42919beda1499edbe9e62d2",
+    "request_key": "9c2169acfdc62c198559f86e23347aa36a49869eaf6b996a09cf1b5d021e53e3"
+  }
+}

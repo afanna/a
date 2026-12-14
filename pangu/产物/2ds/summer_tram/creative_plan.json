@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "raw_query": "日系清新夏日电车主题：从车厢里往外看，窗框只在边缘露出一点，窗外浅蓝色海、晒得发白的云、沿海岸线的青草和几根电线杆。配色雾蓝奶白浅草绿，阳光暖黄，胶片颗粒感，清透安静。锁屏：近处草和电线杆轻轻向后掠过，远处海面和云慢慢移动，海面偶尔闪一下阳光；上方留干净天空放时间和日期，细白字。桌面壁纸延续同一片海，去掉窗框和电线杆，留更多浅蓝奶白空白。应用图标同一套淡色，手绘线条和纸张质感，保留相机电话相册原本轮廓。",
+  "subject_phrase": "日系清新夏日电车主题：从车厢里往外看 窗框只在边缘露出一点 窗外浅蓝色海、晒得发白的云、沿海岸线的青草和几根电线杆 配色雾蓝奶白浅草绿 阳光暖黄 胶片颗粒感 清透安静 锁屏：近处草和电线杆轻轻向后掠过 远处海面和云慢慢移动 海面偶尔闪一下阳光 上方留干净天空放时间和日期 细白字 桌面壁纸延续同一片海 去掉窗框和电线杆 留更多浅蓝奶白空白 应用图标同一套淡色 手绘线条和纸张质感 保留相机电话相册原本轮廓",
+  "query_specificity": "explicit_or_expert",
+  "archetype": "ink_landscape_water",
+  "archetype_label": "国风山水 / 水墨流动景深",
+  "matched_keywords": [
+    "海面",
+    "海岸"
+  ],
+  "creation_mode": "simple",
+  "ask_motion_card": false,
+  "hwt_needs_intent_disambiguation": false,
+  "exclusions": [],
+  "env_capabilities": {
+    "device_profile": "phone",
+    "spec_version": "7.0",
+    "api_version": 5,
+    "has_i2v": true,
+    "i2v_source": "sibling_skill:seedance-video-gen-win"
+  },
+  "lockscreen": {
+    "route": "video_or_ambient",
+    "primary_preset": "water_ripple",
+    "director_mode": null,
+    "composite": {
+      "route": "video_or_ambient",
+      "primary_preset": "water_ripple",
+      "oniric_glow": "amber_silk",
+      "glow_mode": "sweep",
+      "glow_target": "all",
+      "overlay_drop": "gold_foil",
+      "overlay_count": 10,
+      "pc_fallback_preset": "water_ripple"
+    },
+    "fallback_composite": {
+      "route": "video_or_ambient",
+      "primary_preset": "water_ripple",
+      "oniric_glow": "amber_silk",
+      "glow_mode": "sweep",
+      "glow_target": "all",
+      "overlay_drop": "gold_foil",
+      "overlay_count": 10,
+      "pc_fallback_preset": "water_ripple"
+    },
+    "visual_seed_prompt": "日系清新夏日电车主题：从车厢里往外看，窗框只在边缘露出一点，窗外浅蓝色海、晒得发白的云、沿海岸线的青草和几根电线杆。配色雾蓝奶白浅草绿，阳光暖黄，胶片颗粒感，清透安静。锁屏：近处草和电线杆轻轻向后掠过，远处海面和云慢慢移动，海面偶尔闪一下阳光；上方留干净天空放时间和日期，细白字。桌面壁纸延续同一片海，去掉窗框和电线杆，留更多浅蓝奶白空白。应用图标同一套淡色，手绘线条和纸张质感，保留相机电话相册原本轮廓。",
+    "downgraded_from_video": false,
+    "reason": "命中题材 ink_landscape_water，自动匹配高出片 5.0+ 景深/微动效复合配方"
+  },
+  "home": {
+    "strategy": "static_harmonized",
+    "motion_preset": "none",
+    "downgraded": false,
+    "downgrade_reason": null,
+    "visual_seed_prompt": "日系清新夏日电车主题：从车厢里往外看，窗框只在边缘露出一点，窗外浅蓝色海、晒得发白的云、沿海岸线的青草和几根电线杆。配色雾蓝奶白浅草绿，阳光暖黄，胶片颗粒感，清透安静。锁屏：近处草和电线杆轻轻向后掠过，远处海面和云慢慢移动，海面偶尔闪一下阳光；上方留干净天空放时间和日期，细白字。桌面壁纸延续同一片海，去掉窗框和电线杆，留更多浅蓝奶白空白。应用图标同一套淡色，手绘线条和纸张质感，保留相机电话相册原本轮廓。"
+  },
+  "icon_selection": {
+    "icon_mode": "standard",
+    "handler": "mobile_mainline",
+    "generation_route": "ai_material",
+    "source": "engine_default",
+    "enabled": true
+  },
+  "icon_theme_plan": {
+    "plan_version": 1,
+    "selections": {
+      "subject_series": "classic",
+      "materials": {
+        "default": "materials.satin"
+      },
+      "plate": "bases.squircle",
+      "frame": "bases.squircle",
+      "decoration": "decorations.none",
+      "mask": "masks.plate_window",
+      "effects": {
+        "lighting": "effects.lighting.soft",
+        "shadow": "effects.shadow.soft",
+        "glow": "effects.glow.none"
+      }
+    },
+    "layers": {
+      "plate": true,
+      "frame": false,
+      "decoration": false
+    },
+    "adjustments": {
+      "materials": {
+        "subject": {
+          "description": "青绿玉石微浮雕配水墨利落轮廓与细鎏金点缀"
+        },
+        "plate": {
+          "description": "温润宣纸纹理或深黛石纹圆角底板，留白舒展"
+        }
+      }
+    },
+    "user_overrides": {},
+    "visual_suggestions": [
+      "sculpted_plate"
+    ],
+    "reason": "新中式青绿玉石与水墨笔意结合，温润宣纸或深墨石圆角底板衬托精致印章/玉雕图形，局部点缀克制鎏金细线，典雅耐看。"
+  },
+  "icon_plan_source": "registered_asset_starting_plan",
+  "icon_context": {
+    "art_direction": "日系清新夏日电车主题：从车厢里往外看，窗框只在边缘露出一点，窗外浅蓝色海、晒得发白的云、沿海岸线的青草和几根电线杆。配色雾蓝奶白浅草绿，阳光暖黄，胶片颗粒感，清透安静。锁屏：近处草和电线杆轻轻向后掠过，远处海面和云慢慢移动，海面偶尔闪一下阳光；上方留干净天空放时间和日期，细白字。桌面壁纸延续同一片海，去掉窗框和电线杆，留更多浅蓝奶白空白。应用图标同一套淡色，手绘线条和纸张质感，保留相机电话相册原本轮廓。\n新中式青绿玉石与水墨笔意结合，温润宣纸或深墨石圆角底板衬托精致印章/玉雕图形，局部点缀克制鎏金细线，典雅耐看。"
+  },
+  "icon_suggestion": {
+    "authority": "visual_advice_only",
+    "style_id": "ink_jade_seal",
+    "icon_template": "sculpted_plate",
+    "glow_substyle": null,
+    "label": "精致质感底板卡片（宣纸青绿玉雕）",
+    "recommended_route": "ai_material",
+    "art_direction": "新中式青绿玉石与水墨笔意结合，温润宣纸或深墨石圆角底板衬托精致印章/玉雕图形，局部点缀克制鎏金细线，典雅耐看。",
+    "subject_material": "青绿玉石微浮雕配水墨利落轮廓与细鎏金点缀",
+    "plate_material": "温润宣纸纹理或深黛石纹圆角底板，留白舒展",
+    "lettering_app_graphical_overrides": {}
+  },
+  "user_facing_summary": "「日系清新夏日电车主题：从车厢里往外看 窗框只在边缘露出一点 窗外浅蓝色海、晒得发白的云、沿海岸线的青草和几根电线杆 配色雾蓝奶白浅草绿 阳光暖黄 胶片颗粒感 清透安静 锁屏：近处草和电线杆轻轻向后掠过 远处海面和云慢慢移动 海面偶尔闪一下阳光 上方留干净天空放时间和日期 细白字 桌面壁纸延续同一片海 去掉窗框和电线杆 留更多浅蓝奶白空白 应用图标同一套淡色 手绘线条和纸张质感 保留相机电话相册原本轮廓」的推荐方案为 局部水波微动 + 氛围光影锁屏（叠加 gold_foil 氛围层） + 低干扰柔和留白桌面（若配套图标，推荐「精致质感底板卡片（宣纸青绿玉雕）」风格）。",
+  "switch_offers": [
+    "换杂志景深压边时钟 + 丁达尔光影",
+    "升级云海/水面流动氛围视频",
+    "改为纯静态高清壁纸"
+  ],
+  "work_notes_patch": {
+    "deviceProfile": "phone",
+    "specVersion": "7.0",
+    "apiVersion": 5,
+    "creationMode": "simple",
+    "querySpecificity": "explicit_or_expert",
+    "directorArchetype": "ink_landscape_water",
+    "wallpaperMotionRoute": "video_or_ambient",
+    "motionPreset": "water_ripple",
+    "homeStrategy": "static_harmonized",
+    "recommendedIconStyle": "ink_jade_seal",
+    "recommendedIconTemplate": "sculpted_plate",
+    "recommendedGlowSubstyle": null,
+    "askMotionCard": false,
+    "scope": [
+      "lockscreen",
+      "wallpaper",
+      "icons"
+    ],
+    "iconMode": "standard",
+    "iconModeSource": "engine_default",
+    "iconRoute": "ai_material"
+  }
+}

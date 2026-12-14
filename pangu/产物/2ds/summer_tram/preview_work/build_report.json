@@ -1,0 +1,27 @@
+{
+  "src": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\theme",
+  "build_dir": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\theme\\build\\theme",
+  "out": "D:\\小艺Work工作空间\\20261214091208\\summer_tram\\theme\\build\\theme.hwt",
+  "forms": [
+    "lock",
+    "home",
+    "icons",
+    "skin",
+    "aod"
+  ],
+  "profile": "phone",
+  "pc_land_resources": [],
+  "copied_files": 277,
+  "aigc": {
+    "enabled": false
+  },
+  "gate": {
+    "skipped": true,
+    "returncode": 0
+  },
+  "pack": {
+    "skipped": true,
+    "returncode": 0
+  },
+  "duration_s": 1.56
+}
