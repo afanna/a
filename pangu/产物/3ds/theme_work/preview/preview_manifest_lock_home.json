@@ -1,0 +1,50 @@
+{
+  "src": "D:\\小艺Work工作空间\\20261214161149\\theme",
+  "out_dir": "D:\\小艺Work工作空间\\20261214161149\\theme_work\\preview",
+  "profile": "phone",
+  "width": 540,
+  "height": 1170,
+  "land_width": null,
+  "land_height": null,
+  "fast": true,
+  "review": true,
+  "review_width": 540,
+  "forms": [
+    {
+      "form": "lock",
+      "script": "D:\\小艺Work工作空间\\20261214161149\\theme\\lock\\base\\script.json",
+      "returncode": 0,
+      "files": {
+        "static": "D:\\小艺Work工作空间\\20261214161149\\theme_work\\preview\\lock.png",
+        "layout_png": "D:\\小艺Work工作空间\\20261214161149\\theme_work\\preview\\lock_layout.png",
+        "layout_json": "D:\\小艺Work工作空间\\20261214161149\\theme_work\\preview\\lock_layout.json",
+        "report": "D:\\小艺Work工作空间\\20261214161149\\theme_work\\preview\\lock_report.json",
+        "review": "D:\\小艺Work工作空间\\20261214161149\\theme_work\\preview\\lock_review.jpg"
+      },
+      "lint": {
+        "script": "D:\\小艺Work工作空间\\20261214161149\\theme\\lock\\base\\script.json",
+        "fail": 0,
+        "warn": 0,
+        "findings": []
+      }
+    },
+    {
+      "form": "home",
+      "script": "D:\\小艺Work工作空间\\20261214161149\\theme\\home\\base\\script.json",
+      "returncode": 0,
+      "files": {
+        "static": "D:\\小艺Work工作空间\\20261214161149\\theme_work\\preview\\home.png",
+        "layout_png": "D:\\小艺Work工作空间\\20261214161149\\theme_work\\preview\\home_layout.png",
+        "layout_json": "D:\\小艺Work工作空间\\20261214161149\\theme_work\\preview\\home_layout.json",
+        "report": "D:\\小艺Work工作空间\\20261214161149\\theme_work\\preview\\home_report.json",
+        "review": "D:\\小艺Work工作空间\\20261214161149\\theme_work\\preview\\home_review.jpg"
+      },
+      "lint": {
+        "script": "D:\\小艺Work工作空间\\20261214161149\\theme\\home\\base\\script.json",
+        "fail": 0,
+        "warn": 0,
+        "findings": []
+      }
+    }
+  ]
+}

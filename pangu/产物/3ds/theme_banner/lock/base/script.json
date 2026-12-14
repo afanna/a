@@ -1,0 +1,231 @@
+{
+  "nodeName": "Lockscreen",
+  "attributes": {
+    "screenWidth": "1080",
+    "frameRate": "60",
+    "vibrate": "false"
+  },
+  "childNodes": [
+    {
+      "nodeName": "VariableBinders",
+      "attributes": {},
+      "childNodes": [
+        {
+          "nodeName": "SensorBinder",
+          "attributes": {
+            "type": "gravity"
+          },
+          "childNodes": [
+            {
+              "nodeName": "Variable",
+              "attributes": {
+                "name": "x_gra",
+                "index": "0"
+              },
+              "childNodes": []
+            },
+            {
+              "nodeName": "Variable",
+              "attributes": {
+                "name": "y_gra",
+                "index": "1"
+              },
+              "childNodes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "bg_clean",
+        "x": "0-65-max(0-55,min(55,#x_gra*10))",
+        "y": "0-129+max(0-111,min(111,(#y_gra-7.5)*10))",
+        "w": "#screen_width+130",
+        "h": "#screen_height+258",
+        "src": "bg_clean.jpg",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "tyndall_mid",
+        "x": "0-220-max(0-120,min(120,#x_gra*24))",
+        "y": "0-281+max(0-85,min(85,(#y_gra-7.5)*18))",
+        "w": "#screen_width+440",
+        "h": "#screen_height+562",
+        "pivotX": "0",
+        "pivotY": "0",
+        "rotation": "max(0-6.5,min(6.5,#x_gra*1.4))",
+        "src": "tyndall_mid.png",
+        "scaleType": "fill"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "layout_clock_hour1",
+        "x": "71",
+        "y": "321",
+        "width": "203",
+        "height": "408",
+        "scaleType": "fill",
+        "srcid": "#system.time.hour1",
+        "src": "clock_art_ae260e4fbbeb2b21_203x408/digit.png"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "layout_clock_hour2",
+        "x": "284",
+        "y": "321",
+        "width": "203",
+        "height": "408",
+        "scaleType": "fill",
+        "srcid": "#system.time.hour2",
+        "src": "clock_art_ae260e4fbbeb2b21_203x408/digit.png"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "layout_clock_min1",
+        "x": "566",
+        "y": "321",
+        "width": "203",
+        "height": "408",
+        "scaleType": "fill",
+        "srcid": "#system.time.min1",
+        "src": "clock_art_ae260e4fbbeb2b21_203x408/digit.png"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "layout_clock_min2",
+        "x": "779",
+        "y": "321",
+        "width": "203",
+        "height": "408",
+        "scaleType": "fill",
+        "srcid": "#system.time.min2",
+        "src": "clock_art_ae260e4fbbeb2b21_203x408/digit.png"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Circle",
+      "attributes": {
+        "x": "526",
+        "y": "464",
+        "r": "20",
+        "fillColor": "#101017"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Circle",
+      "attributes": {
+        "x": "526",
+        "y": "586",
+        "r": "20",
+        "fillColor": "#101017"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "fg_subject",
+        "x": "0-43+max(0-36,min(36,#x_gra*8))",
+        "y": "0-35+max(0-30,min(30,(7.5-#y_gra)*6))",
+        "w": "#screen_width+86",
+        "h": "#screen_height+187",
+        "src": "fg_subject.png",
+        "scaleType": "center_crop"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "tyndall_fg",
+        "x": "0-220+max(0-175,min(175,#x_gra*36))",
+        "y": "0-281+max(0-110,min(110,(7.5-#y_gra)*22))",
+        "w": "#screen_width+440",
+        "h": "#screen_height+562",
+        "pivotX": "0",
+        "pivotY": "0",
+        "rotation": "max(0-8.0,min(8.0,(0-#x_gra)*1.7))",
+        "alpha": "125+max(0-45,min(45,#x_gra*12))",
+        "src": "tyndall_fg.png",
+        "scaleType": "fill"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "tyndall_sweep",
+        "x": "0-480+max(0-454,min(454,#x_gra*100))",
+        "y": "0",
+        "w": "#screen_width+960",
+        "h": "#screen_height",
+        "alpha": "170",
+        "src": "tyndall_sweep.png",
+        "scaleType": "fill"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "oniric_glare",
+        "x": "0-43+max(0-36,min(36,#x_gra*8))",
+        "y": "0-35+max(0-30,min(30,(7.5-#y_gra)*6))",
+        "w": "#screen_width+86",
+        "h": "#screen_height+187",
+        "src": "oniric_glare.png",
+        "scaleType": "center_crop"
+      },
+      "childNodes": [
+        {
+          "nodeName": "Mask",
+          "attributes": {
+            "name": "oniric_beam_mask",
+            "x": "0-480+max(0-454,min(454,#x_gra*100))",
+            "y": "0",
+            "width": "#screen_width+960",
+            "height": "#screen_height",
+            "src": "beam_sweep_mask.png",
+            "align": "absolute",
+            "hybridMode": "tgtIn"
+          },
+          "childNodes": []
+        }
+      ]
+    },
+    {
+      "nodeName": "DateTime",
+      "attributes": {
+        "name": "clock_date",
+        "x": "526",
+        "y": "248",
+        "size": "42",
+        "align": "center",
+        "color": "#161A21",
+        "width": "405",
+        "format": "MM/dd  EEEE"
+      },
+      "childNodes": []
+    }
+  ]
+}

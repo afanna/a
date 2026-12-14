@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "detail": "preview/base/detail/detail_10.jpg",
+  "sha256": {
+    "skin/com.huawei.hmos.charging/base/script.json": "eaabd2a610ae12e3d352c15705030731ca88a3b1b3593f0e7d119c29cf9136b8",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/default.gif": "bc483db41f7be89003876e6ea1d57a42d2b0ef5af6fa0a0c44f05851fb7e8dc6",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/ic_charge_quick.png": "83f716b491e50219e21470f90b62a28ec8ffc6ea5e045b961de9b8fa9690efe9",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/ic_charge_quick_wireless.png": "d8de1fbfb7214613d1e6ee71fbdbe95a4d66f30c605178f1e69a79707eee61e3",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/ic_charge_standard.png": "b19713a2156682fb77f1b9910d3b76fb440d037eb2369d8893aafb9629d20059",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/ic_charge_standard_wireless.png": "ec43aca7bddf549ca35862653f3d741d7a9c7b5f90ca5d68207f57a2f3c37135",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/ic_charge_super_v.png": "2eac0b9339d18163007c9edf29d46719e0815454ea6891b55c023075beae43e7",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/ic_charge_super_wireless.png": "9e7becf36a0f3e2e7f59f83ae7ca86da64832abeddd215e2acc5baf503139113",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/power_border.png": "1ee6f528a161dc232e8c058eacfb419f96df9f0aa38b12eb2a7d3453e478f018",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/power_pulse.gif": "a5094c28cfbcfb236f98ec11262c5b64bc54789999b49a6ebb6a198b44247fa5",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/scrim.png": "c93d48e5aa2352df83523b6e146f09bc63d1bd0eaaa177e1bbcb193237feca5c",
+    "skin/com.huawei.hmos.charging/base/resources/wt_phone_charging/turbo.gif": "fb60365e2f6f8a0cff8d089c9b37639175f802392dfdf1721a72a0c76890ca82",
+    "preview/base/detail/detail_10.jpg": "7ad8b10905add17e784ca8718777d241061b38b8e396af6dc7a39df39adcba81"
+  },
+  "backdrop_sha256": {
+    "lock/base/resources/lock_first_frame.jpg": "1255a54c5ec57db33d2b363a559befc3387db4963e232a169625e644b187759f",
+    "lock/base/resources/lock_loop.mp4": "8d83fca6cd40264bc4455af0c560b01815c04e7275f863903cda6e542ca5d68d",
+    "lock/base/resources/lock_top_scrim.png": "eda7439b0f3821f67d90145ef644eb5e68bd13219ffbeeb0c923d3b49a079e50",
+    "lock/base/resources/lock_wallpaper_0.jpg": "1255a54c5ec57db33d2b363a559befc3387db4963e232a169625e644b187759f",
+    "lock/base/script.json": "bb3e1b0bb2f2073ba9c8eb5088d202199eaa71fb8aada2826fb0e23853dc198b",
+    "home/base/resources/home_wallpaper_0.jpg": "dfc5bd7f2c99296cdc0334464873a437fc5da522b6c11cc63cb8b90144cde6bf",
+    "home/base/script.json": "b577f92d960bc5723f481faa00d0d109918597d25aa1e6fb07adc844cab65dc4"
+  }
+}

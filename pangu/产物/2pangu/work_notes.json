@@ -1,0 +1,31 @@
+{
+  "deviceProfile": "phone",
+  "deviceType": "普通直板手机",
+  "deviceTypeSource": "user",
+  "specVersion": "7.0",
+  "apiVersion": 5,
+  "themeName": "电车海风",
+  "creationMode": "simple",
+  "querySpecificity": "explicit",
+  "directorArchetype": "ink_landscape_water",
+  "wallpaperMotionRoute": "depth_parallax",
+  "motionPreset": "depth_clock",
+  "homeStrategy": "static_harmonized",
+  "iconMode": "standard",
+  "moduleScope": {
+    "selected": ["lock", "home", "icons", "control-center", "playback", "notifications", "volume", "charging", "aod", "earphone"],
+    "skipped": [],
+    "pending": []
+  },
+  "artDirection": {
+    "palette": ["雾蓝 #A8C6D8 / #7FA8C4", "奶白 #F6F1E4", "浅草绿 #B4CDA0", "暖黄阳光 #F2D9A8"],
+    "texture": "胶片颗粒、清透安静、低饱和、日系清新",
+    "lockscreen": "车厢内望海：窗框仅在四边露出，窗外浅蓝海面、晒白云、沿岸青草、几根电线杆，上方大片干净天空留给时间日期；近景缓掠、远景慢移、海面偶闪阳光",
+    "home": "同一片海，去掉窗框与电线杆，扩大浅蓝与奶白留白供图标排布",
+    "icons": "ink 手绘纸感系列 + materials.paper + bases.paper_square 底板，手绘细线条，保留相机/电话/相册等辨识轮廓",
+    "aod": "黑底独立透明配图：海平线、月亮与浪线的单主体短动作",
+    "earphone": "四类设备浅深色插画，沿用海风配色"
+  },
+  "overrideNote": "query_director 默认给出 water_ripple + gold_foil，用户明确要求的是窗框静止、近景后掠、远景慢移的分层视差，改为 depth_clock 景深路线，不使用箔片粒子",
+  "nextStep": "并行生成锁屏空景与近景主体，抠像合成后写 depth_clock DSL"
+}

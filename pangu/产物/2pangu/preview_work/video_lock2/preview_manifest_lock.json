@@ -1,0 +1,32 @@
+{
+  "src": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\theme-work-electric-sea\\theme",
+  "out_dir": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\theme-work-electric-sea\\preview_work\\video_lock2",
+  "profile": "phone",
+  "width": 540,
+  "height": 1170,
+  "land_width": null,
+  "land_height": null,
+  "fast": false,
+  "review": false,
+  "review_width": 0,
+  "forms": [
+    {
+      "form": "lock",
+      "script": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\theme-work-electric-sea\\theme\\lock\\base\\script.json",
+      "returncode": 0,
+      "files": {
+        "static": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\theme-work-electric-sea\\preview_work\\video_lock2\\lock.png",
+        "layout_png": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\theme-work-electric-sea\\preview_work\\video_lock2\\lock_layout.png",
+        "layout_json": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\theme-work-electric-sea\\preview_work\\video_lock2\\lock_layout.json",
+        "report": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\theme-work-electric-sea\\preview_work\\video_lock2\\lock_report.json",
+        "gif": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\theme-work-electric-sea\\preview_work\\video_lock2\\lock.gif"
+      },
+      "lint": {
+        "script": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\theme-work-electric-sea\\theme\\lock\\base\\script.json",
+        "fail": 0,
+        "warn": 0,
+        "findings": []
+      }
+    }
+  ]
+}

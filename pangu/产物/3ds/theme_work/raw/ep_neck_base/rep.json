@@ -1,0 +1,109 @@
+{
+  "status": "ok",
+  "image": "theme_work\\raw\\ep_neck_base\\20261214_171624_620_dE_generated_fit.jpg",
+  "raw_image": "theme_work\\raw\\ep_neck_base\\20261214_171624_620_dE_generated.jpg",
+  "asset_kind": "effect",
+  "device_profile": null,
+  "draft": false,
+  "width": 1440,
+  "height": 1792,
+  "min_width": 1440,
+  "min_height": 1792,
+  "short_edge_tolerance": 0.12,
+  "shortfall_ratio": 0.0,
+  "allow_pad": true,
+  "fitted": {
+    "from_size": [
+      1856,
+      2320
+    ],
+    "source_aspect": {
+      "aspect_ratio": 0.8,
+      "expected_orientation": "any",
+      "require_portrait": false,
+      "require_landscape": false,
+      "orientation_ok": true,
+      "crop_checked": true,
+      "crop_loss_ratio": 0.0044,
+      "max_crop_loss": 0.35,
+      "crop_ok": true,
+      "strict_aspect": false,
+      "ok": true
+    },
+    "to_size": [
+      1440,
+      1792
+    ],
+    "source_image": "theme_work\\raw\\ep_neck_base\\20261214_171624_620_dE_generated.jpg",
+    "output": "theme_work\\raw\\ep_neck_base\\20261214_171624_620_dE_generated_fit.jpg"
+  },
+  "aspect_ratio": 0.8036,
+  "expected_orientation": "any",
+  "orientation_ok": true,
+  "crop_loss_ratio": 0.0,
+  "aspect": {
+    "aspect_ratio": 0.8036,
+    "expected_orientation": "any",
+    "require_portrait": false,
+    "require_landscape": false,
+    "orientation_ok": true,
+    "crop_checked": true,
+    "crop_loss_ratio": 0.0,
+    "max_crop_loss": 0.35,
+    "crop_ok": true,
+    "strict_aspect": false,
+    "ok": true
+  },
+  "fake_ui_check": null,
+  "prompt_raw": "颈戴式蓝牙耳机产品插画：一个奶油白哑光颈戴项圈（半圆弧形，钴蓝色内衬），两端各连一根细线到两只白色入耳耳塞，自然垂放在台面上。画幅比例 4:5 的竖幅产品插画。奶油白磨砂台面与柔光棚拍背景。整组静物位于画面中部，上下各留约四分之一空白，任何物件都不被画面边缘裁切。柔和左侧来光，清晰柔和投影，材质干净细腻。色调严格为奶油白 #F5EEE3、钴蓝 #3548BA、橘 #EC771B、铬银。无文字、无logo、无水印。呼应装饰：左侧一个钴蓝色圆锥、右侧一个橘色小球与铬银色小锥，体量明显小于主产品。",
+  "prompt_final": "颈戴式蓝牙耳机产品插画：一个奶油白哑光颈戴项圈（半圆弧形，钴蓝色内衬），两端各连一根细线到两只白色入耳耳塞，自然垂放在台面上。画幅比例 4:5 的竖幅产品插画。奶油白磨砂台面与柔光棚拍背景。整组静物位于画面中部，上下各留约四分之一空白，任何物件都不被画面边缘裁切。柔和左侧来光，清晰柔和投影，材质干净细腻。色调严格为奶油白 #F5EEE3、钴蓝 #3548BA、橘 #EC771B、铬银。无文字、无logo、无水印。呼应装饰：左侧一个钴蓝色圆锥、右侧一个橘色小球与铬银色小锥，体量明显小于主产品。",
+  "prompt_meta": null,
+  "auto_aspect_retry": false,
+  "auto_aspect_retry_prompt": null,
+  "ref_check": {
+    "ok": true,
+    "source_path": "theme\\home\\base\\resources\\home_wallpaper_0.jpg",
+    "used_path": "C:\\Users\\afan\\AppData\\Local\\Temp\\worktheme_ref_cache\\_ref_norm_976ec462b5df_2048.png",
+    "orig_format": "JPEG",
+    "width": 945,
+    "height": 2048,
+    "normalized": true,
+    "reason": null,
+    "detail": "已从 JPEG/RGB 规范化为 RGB PNG",
+    "fallback_to_text": false,
+    "count": 1,
+    "valid_count": 1,
+    "used_paths": [
+      "C:\\Users\\afan\\AppData\\Local\\Temp\\worktheme_ref_cache\\_ref_norm_976ec462b5df_2048.png"
+    ]
+  },
+  "ref_checks": [
+    {
+      "ok": true,
+      "source_path": "theme\\home\\base\\resources\\home_wallpaper_0.jpg",
+      "used_path": "C:\\Users\\afan\\AppData\\Local\\Temp\\worktheme_ref_cache\\_ref_norm_976ec462b5df_2048.png",
+      "orig_format": "JPEG",
+      "width": 945,
+      "height": 2048,
+      "normalized": true,
+      "reason": null,
+      "detail": "已从 JPEG/RGB 规范化为 RGB PNG",
+      "fallback_to_text": false
+    }
+  ],
+  "watermark": null,
+  "theme_palette": null,
+  "sha256": "27b9add9198fc9836616941604d5ad98d83036196ad791ca9a73d7928941496c",
+  "generated_at": "2026-12-14T17:16:24",
+  "attempts": [
+    {
+      "returncode": 0,
+      "duration_s": 14.55,
+      "output": "Generating image...\nPrompt: 颈戴式蓝牙耳机产品插画：一个奶油白哑光颈戴项圈（半圆弧形，钴...\n⚙️  生成时间可能较长，请耐心等待...\n⏳ Waiting for image generation API to complete...\n✅ 1 image(s) generated in 13.1s\n📊 本次计费: 5.0 Flash 1张 × 2.5积分/张 = 2.5积分\n\nDownloading 1 image(s)...\n💾 Images Saved to: theme_work\\raw\\ep_neck_base\\20261214_171624_620_dE_generated.jpg\n",
+      "image": "theme_work\\raw\\ep_neck_base\\20261214_171624_620_dE_generated_fit.jpg",
+      "prompt_final": "颈戴式蓝牙耳机产品插画：一个奶油白哑光颈戴项圈（半圆弧形，钴蓝色内衬），两端各连一根细线到两只白色入耳耳塞，自然垂放在台面上。画幅比例 4:5 的竖幅产品插画。奶油白磨砂台面与柔光棚拍背景。整组静物位于画面中部，上下各留约四分之一空白，任何物件都不被画面边缘裁切。柔和左侧来光，清晰柔和投影，材质干净细腻。色调严格为奶油白 #F5EEE3、钴蓝 #3548BA、橘 #EC771B、铬银。无文字、无logo、无水印。呼应装饰：左侧一个钴蓝色圆锥、右侧一个橘色小球与铬银色小锥，体量明显小于主产品。",
+      "prompt_meta": null
+    }
+  ],
+  "meta": "theme_work\\raw\\ep_neck_base\\20261214_171624_620_dE_generated_fit.jpg.meta.json"
+}

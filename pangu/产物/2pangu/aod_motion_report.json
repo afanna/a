@@ -1,0 +1,63 @@
+{
+  "spec_sha256": "7a5f6742d20873860d4badb51de8a22b0d0873720ae0772ca4e93d23ff7876ab",
+  "static_source": "theme/assets/aod_shared_b49880a68d496552.png",
+  "static_source_sha256": "b49880a68d4965525b086c18b947af2ff4e9fe6da7237a39b405cb4b830f361e",
+  "layer_sources": {},
+  "declared_frames": 30,
+  "resource_canvas_px": [
+    810,
+    744
+  ],
+  "curve": "smooth",
+  "still_canvas_px": [
+    1080,
+    744
+  ],
+  "still_center_offset_px": [
+    135,
+    0
+  ],
+  "visible_change_frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "first_and_last_equal_independent_still_rgba": true,
+  "main_track_source": "selected_still_pixels",
+  "relight_source": null,
+  "small_black_preview": {
+    "screen_width_px": 220,
+    "material_size_px": [
+      169,
+      116
+    ],
+    "peak_changed_pixels_at_rgb_delta_8": 574,
+    "frames_with_rgb_delta_8": 28
+  },
+  "provenance_scope": "input bytes and author-declared layer names; source genealogy and device playback need review"
+}

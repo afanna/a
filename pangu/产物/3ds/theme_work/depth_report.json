@@ -1,0 +1,141 @@
+{
+  "screen_width": 1080,
+  "screen_height": 2340,
+  "subject_top_ratio": 0.48,
+  "effective_top_v": 1177,
+  "time_y": 281,
+  "date_y": 215,
+  "time_size": 256,
+  "date_size": 44,
+  "time_color": "#FF221B17",
+  "date_color": "#EB2E241E",
+  "bg_luma": 209.3,
+  "depth_overlap": false,
+  "mode": "depth_clock",
+  "atmosphere": "tyndall",
+  "light_side": "left",
+  "light_rgb": [
+    255.0,
+    230.8,
+    189.3
+  ],
+  "source_pipeline": "dual_layer",
+  "key_mode_used": "onnx_birefnet",
+  "foreground_coverage": 0.2986,
+  "oniric_glow": {
+    "preset": "amber_silk",
+    "work_size": [
+      540,
+      1170
+    ],
+    "threshold": 0.567,
+    "specular_threshold": 0.898,
+    "peak_glow_linear": 0.516,
+    "active_coverage": 0.0447,
+    "glare_path": "D:\\小艺Work工作空间\\20261214161149\\theme\\lock\\base\\resources\\oniric_glare.png",
+    "glare_size": [
+      540,
+      1170
+    ],
+    "glare_bytes": 137144,
+    "beam_rgb": [
+      255,
+      232,
+      192
+    ],
+    "coord_mode": "fg_subject",
+    "beam_sweep": {
+      "mask_path": "D:\\小艺Work工作空间\\20261214161149\\theme\\lock\\base\\resources\\beam_sweep_mask.png",
+      "mask_size": [
+        640,
+        734
+      ],
+      "mask_bytes": 36038,
+      "side": "left",
+      "beam_path": "D:\\小艺Work工作空间\\20261214161149\\theme\\lock\\base\\resources\\tyndall_sweep.png",
+      "beam_bytes": 28181
+    }
+  },
+  "lock_layout": {
+    "date": "calendar",
+    "clock_source": "procedural",
+    "generator_calls": 0,
+    "information": {
+      "style": "minimal",
+      "weather": false,
+      "date_face": "system",
+      "weekday_face": "system",
+      "weekday_language": "system",
+      "weather_face": "condensed",
+      "date_glyphs": [],
+      "weekday_glyphs": [],
+      "temperature_glyphs": []
+    },
+    "weather": false,
+    "composition": "editorial",
+    "face": "hairline",
+    "material": "solid",
+    "id": "A",
+    "score": 0.0173,
+    "scenes": {
+      "clock_time": {
+        "ink": "#101C32",
+        "material": "solid"
+      }
+    },
+    "position": {
+      "name": "preset",
+      "offset": [
+        0,
+        0
+      ],
+      "uses_subject_mask": true,
+      "score": 0.0173,
+      "candidates": 7
+    },
+    "candidates": [
+      {
+        "clock_source": "procedural",
+        "composition": "editorial",
+        "face": "hairline",
+        "material": "solid",
+        "id": "A",
+        "score": 0.0173,
+        "scenes": {
+          "clock_time": {
+            "ink": "#101C32",
+            "material": "solid"
+          }
+        }
+      },
+      {
+        "clock_source": "procedural",
+        "composition": "compact",
+        "face": "palace",
+        "material": "solid",
+        "id": "B",
+        "score": 0.0635,
+        "scenes": {
+          "clock_time": {
+            "ink": "#50311E",
+            "material": "solid"
+          }
+        }
+      }
+    ]
+  },
+  "clock_face": {
+    "face": "hairline",
+    "scenes": [
+      "clock_time"
+    ]
+  },
+  "palette_out": "D:\\小艺Work工作空间\\20261214161149\\theme_palette.json",
+  "scaffold": {
+    "description": "D:\\小艺Work工作空间\\20261214161149\\theme\\description.json",
+    "i18n": "D:\\小艺Work工作空间\\20261214161149\\theme\\i18n\\zh.json",
+    "cover": "D:\\小艺Work工作空间\\20261214161149\\theme\\preview\\base\\cover.jpg",
+    "specVersion": "7.0",
+    "apiVersion": 5
+  }
+}

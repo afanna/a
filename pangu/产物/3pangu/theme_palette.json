@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "style_id": "natural_balanced",
+  "style_label": "中性真实光影基线（纯 OKLCH 动态）",
+  "style_anchor_applied": false,
+  "anchor_weight": 0.0,
+  "sources": {
+    "lock_base": "D:\\小艺Work工作空间\\20261214102457\\几何派对主题\\pkg\\lock\\base\\resources\\lock_wallpaper_0.jpg",
+    "home_base": "D:\\小艺Work工作空间\\20261214102457\\几何派对主题\\pkg\\home\\base\\resources\\home_wallpaper_0.jpg"
+  },
+  "overall_tone": "light",
+  "theme_colors": {
+    "ambient": "#E4DBD5",
+    "primary": "#274AAC",
+    "accent": "#274AAC"
+  },
+  "zones": {
+    "lock_clock": {
+      "box_ratio": [
+        0.1,
+        0.07,
+        0.9,
+        0.28
+      ],
+      "luma_mean": 0.8766,
+      "luma_p15": 0.8222,
+      "luma_p85": 0.9295,
+      "bg_tone": "light",
+      "needs_scrim": false,
+      "scrim_applied": false,
+      "scrim_alpha": 0.0,
+      "scrim_color": null,
+      "raw_backup": null
+    },
+    "home_icons": {
+      "box_ratio": [
+        0.06,
+        0.12,
+        0.94,
+        0.8
+      ],
+      "luma_mean": 0.5005,
+      "oklch_L_mean": 0.7551,
+      "bg_tone": "light",
+      "sampled_from": "D:\\小艺Work工作空间\\20261214102457\\几何派对主题\\pkg\\home\\base\\resources\\home_wallpaper_0.jpg"
+    }
+  },
+  "clock": {
+    "time_color": "#47383D",
+    "date_color": "#463842",
+    "polarity": "dark",
+    "contrast_p10": 9.09,
+    "contrast_mean": 9.75,
+    "low3_ratio": 0.0,
+    "date_contrast_p10": 9.08
+  },
+  "icons": {
+    "recommended_mode": "semantic",
+    "recommended": {
+      "mode": "semantic",
+      "primary": "#314A86",
+      "communication": "#005A54",
+      "productivity": "#314A86",
+      "media": "#7C3324",
+      "life": "#005570",
+      "system": "#613975"
+    },
+    "duotone": {
+      "mode": "duotone",
+      "primary": "#122864",
+      "plate": "#122864",
+      "body": "#ECF2FF",
+      "accent": "#9AB9FF"
+    },
+    "semantic": {
+      "mode": "semantic",
+      "primary": "#314A86",
+      "communication": "#005A54",
+      "productivity": "#314A86",
+      "media": "#7C3324",
+      "life": "#005570",
+      "system": "#613975"
+    }
+  },
+  "pc_icons": {
+    "plate_base_color": "#122864",
+    "glyph_ink": "#ECF2FF",
+    "glyph_ink_light": "#C5D1EC",
+    "accent": "#9AB9FF",
+    "primary": "#122864",
+    "secondary": "#354F8F",
+    "shadow_color": "#02071D",
+    "dark_ink": "#1F2329"
+  },
+  "effects": {
+    "tint": "#142243",
+    "highlight": "#9AB9FF"
+  },
+  "aod": {
+    "time_color": "#ECF2FF",
+    "accent": "#A9C3FF"
+  }
+}

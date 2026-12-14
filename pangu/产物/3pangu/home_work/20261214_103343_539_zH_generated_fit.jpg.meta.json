@@ -1,0 +1,134 @@
+{
+  "status": "ok",
+  "image": "D:\\小艺Work工作空间\\20261214102457\\几何派对主题\\home_work\\20261214_103343_539_zH_generated_fit.jpg",
+  "raw_image": "D:\\小艺Work工作空间\\20261214102457\\几何派对主题\\home_work\\20261214_103343_539_zH_generated.jpg",
+  "asset_kind": "wallpaper",
+  "device_profile": "phone",
+  "draft": false,
+  "width": 1440,
+  "height": 3120,
+  "min_width": 1440,
+  "min_height": 3120,
+  "short_edge_tolerance": 0.12,
+  "shortfall_ratio": 0.0,
+  "allow_pad": true,
+  "fitted": {
+    "from_size": [
+      1584,
+      2816
+    ],
+    "source_aspect": {
+      "aspect_ratio": 0.5625,
+      "expected_orientation": "portrait",
+      "require_portrait": true,
+      "require_landscape": false,
+      "orientation_ok": true,
+      "crop_checked": true,
+      "crop_loss_ratio": 0.1795,
+      "max_crop_loss": 0.35,
+      "crop_ok": true,
+      "strict_aspect": true,
+      "ok": true
+    },
+    "to_size": [
+      1440,
+      3120
+    ],
+    "source_image": "D:\\小艺Work工作空间\\20261214102457\\几何派对主题\\home_work\\20261214_103343_539_zH_generated.jpg",
+    "output": "D:\\小艺Work工作空间\\20261214102457\\几何派对主题\\home_work\\20261214_103343_539_zH_generated_fit.jpg"
+  },
+  "aspect_ratio": 0.4615,
+  "expected_orientation": "portrait",
+  "orientation_ok": true,
+  "crop_loss_ratio": 0.0,
+  "aspect": {
+    "aspect_ratio": 0.4615,
+    "expected_orientation": "portrait",
+    "require_portrait": true,
+    "require_landscape": false,
+    "orientation_ok": true,
+    "crop_checked": true,
+    "crop_loss_ratio": 0.0,
+    "max_crop_loss": 0.35,
+    "crop_ok": true,
+    "strict_aspect": true,
+    "ok": true
+  },
+  "fake_ui_check": null,
+  "prompt_raw": "以参考图的视觉花园与生活感为基底：画面为开阔长走廊的多层立体城市花园，近景是透视延伸的镜面浅池与低对比庭园，中景是文献式高低绿植池与白色现代几何立体雕塑，右侧立着带窗格的深蓝立体方盒建筑，远处橙白双色几何块体与橙白水磨石立面，蓝白橙三色点缀。写实摄影质感，浅景深、通透自然光、无向上仰拍。中上部约65%为柔和低对比安静留白以衬托桌面图标，视觉重点克制下沉至底部边缘。竖幅修长手机桌面壁纸构图。",
+  "prompt_final": "以参考图的视觉花园与生活感为基底：画面为开阔长走廊的多层立体城市花园，近景是透视延伸的镜面浅池与低对比庭园，中景是文献式高低绿植池与白色现代几何立体雕塑，右侧立着带窗格的深蓝立体方盒建筑，远处橙白双色几何块体与橙白水磨石立面，蓝白橙三色点缀。写实摄影质感，浅景深、通透自然光、无向上仰拍。中上部约65%为柔和低对比安静留白以衬托桌面图标，视觉重点克制下沉至底部边缘。竖幅修长手机桌面壁纸构图。仅提取参考图单一目标物体置入场景，去除纯色底板、展台、水印与标注文字。严格还原参考图物体的外观轮廓、标志造型、比例结构与主体配色特征。物体稳固融入目标场景且朝向与空间透视一致，受光色温、反射与接地阴影统一，无僵硬贴图感。工业与建筑几何结构严谨规整、对称准确，直线平直、曲面连贯，稳固贴合支撑面，透视灭点与行进方向统一。专业写实摄影质感，自然光学镜头景深与锐利焦点，真实物理材质肌理与自然光影层次，杜绝过度磨皮与塑料感。画面干净通透，无文字、数字、界面图标或水印。",
+  "prompt_meta": {
+    "role": "home",
+    "device_profile": "phone",
+    "orientation": "portrait",
+    "has_ref_image": true,
+    "ref_image_count": 1,
+    "ref_mode": "subject_ref",
+    "ref_mode_source": "explicit",
+    "matched_ref_keywords": [],
+    "domain": "hard_surface",
+    "domain_source": "auto",
+    "matched_domain_keywords": [
+      "建筑",
+      "城市"
+    ],
+    "has_portrait_subject": false,
+    "is_multi_portrait": false,
+    "style": "photorealistic",
+    "detected_style": "photorealistic",
+    "style_source": "auto",
+    "matched_style_keywords": [
+      "写实",
+      "摄影"
+    ],
+    "clock_tone": "n/a",
+    "home_layout": "top_icons",
+    "text_mode": false,
+    "quoted_texts": [],
+    "unquoted_texts": [],
+    "char_count": 427,
+    "skipped_clauses": [
+      "canvas:user_specified",
+      "framing_hint:handled_by_ref_subject_ref",
+      "safe_zone:user_specified"
+    ],
+    "warnings": []
+  },
+  "auto_aspect_retry": false,
+  "auto_aspect_retry_prompt": null,
+  "ref_check": {
+    "ok": true,
+    "source_path": "D:\\小艺Work工作空间\\20261214102457\\几何派对主题\\raw\\sucai.jpg",
+    "used_path": "D:\\小艺Work工作空间\\20261214102457\\几何派对主题\\raw\\sucai.jpg",
+    "orig_format": "JPEG",
+    "width": 960,
+    "height": 1920,
+    "normalized": false,
+    "reason": null,
+    "detail": "",
+    "fallback_to_text": false,
+    "count": 1,
+    "valid_count": 1,
+    "used_paths": [
+      "D:\\小艺Work工作空间\\20261214102457\\几何派对主题\\raw\\sucai.jpg"
+    ]
+  },
+  "ref_checks": [
+    {
+      "ok": true,
+      "source_path": "D:\\小艺Work工作空间\\20261214102457\\几何派对主题\\raw\\sucai.jpg",
+      "used_path": "D:\\小艺Work工作空间\\20261214102457\\几何派对主题\\raw\\sucai.jpg",
+      "orig_format": "JPEG",
+      "width": 960,
+      "height": 1920,
+      "normalized": false,
+      "reason": null,
+      "detail": "",
+      "fallback_to_text": false
+    }
+  ],
+  "watermark": null,
+  "theme_palette": null,
+  "sha256": "9018fae8bc19fbdbb817fd76fc84a3e5ec40475f80deba1ce8de51667be6db04",
+  "generated_at": "2026-12-14T10:33:43"
+}

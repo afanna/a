@@ -1,0 +1,70 @@
+{
+  "schema_version": 3,
+  "icon_mode": "standard",
+  "target_profile": "huawei_icon93_2026",
+  "plan": {
+    "plan_version": 1,
+    "selections": {
+      "subject_series": "toy",
+      "materials": {
+        "default": "materials.sculpted",
+        "subject": "materials.sculpted"
+      },
+      "plate": "bases.squircle",
+      "frame": "bases.squircle",
+      "decoration": "decorations.none",
+      "mask": "masks.squircle",
+      "effects": {
+        "lighting": "effects.lighting.soft",
+        "shadow": "effects.shadow.soft",
+        "glow": "effects.glow.none"
+      }
+    },
+    "layers": {
+      "plate": true,
+      "frame": false,
+      "decoration": false,
+      "glow": false
+    },
+    "adjustments": {
+      "materials": {
+        "subject": {
+          "description": "哑光软胶与缎面产品工艺，圆润几何体积，柔和高光，保留清楚的应用识别轮廓",
+          "texture_strength": 0.8
+        },
+        "plate": {
+          "description": "奶油白细腻哑光底板，极浅内阴影与柔和边缘高光",
+          "texture_strength": 0.55
+        }
+      },
+      "colors": {
+        "palette": {
+          "plate": "#FBF5EC",
+          "body": "#3548BA",
+          "secondary": "#5B6FD8",
+          "accent": "#EC771B",
+          "ink": "#1B2450"
+        }
+      }
+    },
+    "user_overrides": {
+      "selections": {
+        "subject_series": "toy"
+      },
+      "layers": {
+        "plate": true,
+        "glow": false,
+        "decoration": false
+      },
+      "adjustments": {
+        "colors": {
+          "brand_retention": 0.75
+        }
+      }
+    },
+    "visual_suggestions": [
+      "sculpted_plate"
+    ],
+    "reason": "沿用原图的奶油白底、钴蓝与橘色；几何静物题材用 toy 轮廓配 sculpted 缎面/软胶工艺，圆角方形奶油白底板保证浅色壁纸上的可读性。"
+  }
+}

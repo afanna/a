@@ -1,0 +1,18 @@
+{
+  "deviceProfile": "phone",
+  "deviceType": "普通直板",
+  "deviceTypeSource": "user",
+  "specVersion": "7.0",
+  "sourcePhoto": "D:/几何派对/sucai.jpg",
+  "visual": "奶油白背景 + 钴蓝几何三角/圆锥 + 橘色球 + 铬银锥，柔和棚拍光；保留原图主体与色调",
+  "moduleScope": {
+    "selected": ["lock", "home", "icons", "aod", "skin", "control-center", "playback", "notifications", "volume", "charging", "earphone"],
+    "skipped": [],
+    "pending": []
+  },
+  "wallpaperMotionRoute": "depth_clock",
+  "creationMode": "simple",
+  "homeStrategy": "static_simple",
+  "iconMode": "standard",
+  "next": "生成锁屏双层素材 → 合成景深锁屏 → 桌面静态壁纸 → 图标 → 配色模块 → AOD/充电/耳机 → 预览打包"
+}

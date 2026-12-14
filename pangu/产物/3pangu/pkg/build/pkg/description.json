@@ -1,0 +1,9 @@
+{
+  "id": "theme_pkg",
+  "origin": "online",
+  "title": "$t:common_description_title",
+  "description": "$t:common_description_description",
+  "specVersion": "7.0",
+  "version": 1,
+  "apiVersion": 5
+}

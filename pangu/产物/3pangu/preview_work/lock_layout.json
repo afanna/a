@@ -1,0 +1,86 @@
+{
+  "width": 1080,
+  "height": 2340,
+  "elements": [
+    {
+      "name": "bg_clean",
+      "type": "image",
+      "box": [
+        -65,
+        -129,
+        1145,
+        2469
+      ]
+    },
+    {
+      "name": "tyndall_mid",
+      "type": "image",
+      "box": [
+        -220,
+        -281,
+        1300,
+        2621
+      ]
+    },
+    {
+      "name": "clock_date",
+      "type": "datetime",
+      "box": [
+        374,
+        215,
+        706,
+        256
+      ]
+    },
+    {
+      "name": "clock_time",
+      "type": "datetime",
+      "box": [
+        215,
+        281,
+        864,
+        475
+      ]
+    },
+    {
+      "name": "fg_subject",
+      "type": "image",
+      "box": [
+        -43,
+        -35,
+        1123,
+        2492
+      ]
+    },
+    {
+      "name": "tyndall_fg",
+      "type": "image",
+      "box": [
+        -220,
+        -281,
+        1300,
+        2621
+      ]
+    },
+    {
+      "name": "tyndall_sweep",
+      "type": "image",
+      "box": [
+        -480,
+        0,
+        1560,
+        2340
+      ]
+    },
+    {
+      "name": "oniric_glare",
+      "type": "image",
+      "box": [
+        -43,
+        -35,
+        1123,
+        2492
+      ]
+    }
+  ]
+}

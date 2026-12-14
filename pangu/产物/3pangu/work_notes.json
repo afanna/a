@@ -1,0 +1,9 @@
+{
+  "deviceProfile": "phone",
+  "moduleScope": {
+    "selected": ["lock", "home", "icons", "aod", "control-center", "playback", "notifications", "volume", "charging"],
+    "skipped": ["earphone"],
+    "pending": []
+  },
+  "notes": "用户上传 sucai.jpg (960x1920) 作为主题素材，要求保留原图主体与色调；锁屏需景深、桌面简化。HarmonyOS 7.0 普通直板。"
+}

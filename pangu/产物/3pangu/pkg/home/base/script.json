@@ -1,0 +1,11 @@
+{
+  "nodeName": "Wallpaper",
+  "attributes": { "screenWidth": "1080" },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": { "name": "home_bg", "x": "0", "y": "0", "w": "#screen_width", "h": "#screen_height", "src": "home_wallpaper_0.jpg" },
+      "childNodes": []
+    }
+  ]
+}

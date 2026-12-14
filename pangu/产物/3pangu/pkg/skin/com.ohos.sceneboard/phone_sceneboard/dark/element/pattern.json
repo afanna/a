@@ -1,0 +1,68 @@
+{
+    "color": [
+        {
+            "name": "ntf_blur_style_bg",
+            "value": "#DD26272D"
+        },
+        {
+            "name": "ntf_phone_common_font_color",
+            "value": "#FFFFFFFF"
+        },
+        {
+            "name": "ntf_center_title_font_color",
+            "value": "#FFFFFFFF"
+        },
+        {
+            "name": "ntf_extra_content_color",
+            "value": "#FFFFFFFF"
+        },
+        {
+            "name": "ntf_extra_content_image_color",
+            "value": "#FFFFFFFF"
+        },
+        {
+            "name": "ntf_extra_button_color",
+            "value": "#66000000"
+        },
+        {
+            "name": "ntf_phone_all_clear_bg_color",
+            "value": "#FF274AAC"
+        },
+        {
+            "name": "p-skin-voice-background",
+            "value": "#202124E6"
+        },
+        {
+            "name": "p-skin-voice-common-icon-background",
+            "value": "#000000FF"
+        },
+        {
+            "name": "p-skin-voice-common-iconText-background",
+            "value": "#FFFFFFB3"
+        },
+        {
+            "name": "p-skin-voice-panel-highlighting-background",
+            "value": "#C7D0E9E6"
+        },
+        {
+            "name": "p-skin-voice-panel-bottom-background",
+            "value": "#FFFFFF40"
+        },
+        {
+            "name": "p-skin-voice-panel-setting-background",
+            "value": "#8D9FD3FF"
+        },
+        {
+            "name": "p-skin-voice-panel-title-background",
+            "value": "#FFFFFFE6"
+        },
+        {
+            "name": "p-skin-voice-side-bottom-background",
+            "value": "#FFFFFF40"
+        },
+        {
+            "name": "p-skin-voice-side-highlighting-background",
+            "value": "#274AACE6"
+        }
+    ]
+}

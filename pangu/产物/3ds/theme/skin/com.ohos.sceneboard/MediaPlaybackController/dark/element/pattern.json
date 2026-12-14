@@ -1,0 +1,96 @@
+{
+    "color": [
+        {
+            "name": "media_control_center_icon_primary",
+            "value": "#FFFFFFFF"
+        },
+        {
+            "name": "media_control_center_icon_disable",
+            "value": "#52FFFFFF"
+        },
+        {
+            "name": "media_control_center_component_normal",
+            "value": "#22FFFFFF"
+        },
+        {
+            "name": "media_control_center_switch_full",
+            "value": "#FFFFFFFF"
+        },
+        {
+            "name": "media_control_center_switch_active_bgc",
+            "value": "#FFEC771B"
+        },
+        {
+            "name": "media_control_center_switch_active_full",
+            "value": "#FF111111"
+        },
+        {
+            "name": "media_control_center_text_primary",
+            "value": "#FFFFFFFF"
+        },
+        {
+            "name": "media_control_center_text_secondary",
+            "value": "#B3FFFFFF"
+        },
+        {
+            "name": "media_control_center_default_img_bgc",
+            "value": "#22FFFFFF"
+        },
+        {
+            "name": "media_control_center_default_img_bgc_disable",
+            "value": "#B3FFFFFF"
+        },
+        {
+            "name": "media_control_card_bgc",
+            "value": "#DD26272D"
+        },
+        {
+            "name": "media_control_text_primary",
+            "value": "#FFFFFFFF"
+        },
+        {
+            "name": "media_control_text_secondary",
+            "value": "#B3FFFFFF"
+        },
+        {
+            "name": "media_control_slider_primary",
+            "value": "#FFEC771B"
+        },
+        {
+            "name": "media_control_component_normal",
+            "value": "#38FFFFFF"
+        },
+        {
+            "name": "media_control_switch_full",
+            "value": "#FFFFFFFF"
+        },
+        {
+            "name": "media_control_icon_primary",
+            "value": "#FFFFFFFF"
+        },
+        {
+            "name": "media_control_icon_disable",
+            "value": "#55FFFFFF"
+        },
+        {
+            "name": "media_control_default_img_bgc",
+            "value": "#22FFFFFF"
+        },
+        {
+            "name": "media_control_text_primary_activated",
+            "value": "#FFF29E5D"
+        },
+        {
+            "name": "media_control_switch_active_bgc",
+            "value": "#FFEC771B"
+        },
+        {
+            "name": "media_control_switch_active_full",
+            "value": "#FF111111"
+        },
+        {
+            "name": "media_control_Loading_progress",
+            "value": "#B3FFFFFF"
+        }
+    ]
+}

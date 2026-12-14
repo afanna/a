@@ -1,0 +1,714 @@
+{
+  "pixels": [
+    "a9b27c4e45730508e683fdfa5dc127d6c6741dcdc77f8827ba3851f0616aae06",
+    "a8831844f72e01e23bfed1528146d4ca01422f37444a4cb2425ea768274e07af"
+  ],
+  "audit": {
+    "schema_version": 1,
+    "generation_route": "ai_material",
+    "series_id": "ink",
+    "series_version": "2.0.0",
+    "series_status": "active",
+    "target_profile": "huawei_icon93_2026",
+    "renderer": {
+      "name": "resvg_py",
+      "available": true,
+      "version": "0.5.0",
+      "resvg_version": "0.48.1"
+    },
+    "palette": {
+      "plate": "#212f3d",
+      "body": "#d1aef5",
+      "secondary": "#76d2a5",
+      "accent": "#c8ca62",
+      "ink": "#31a86b"
+    },
+    "assets": [
+      {
+        "id": "subjects.ink.photos",
+        "kind": "subject",
+        "status": "active",
+        "sha256": "cb69c3e21b155b2f6a63ff8cba8b0dbe1a7594d195ca682b5d905b5f434e126e",
+        "source_status": "not_required",
+        "recipe_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "id": "bases.paper_square",
+        "kind": "base",
+        "status": "active",
+        "sha256": "e892e17df25ceb53abf9b9b43e4a852d54a0d18cf178003d4ae1f502bf8d6e52",
+        "source_status": "available",
+        "recipe_sha256": "31bcafa38d132a26ea86f280d373491080f0b2fc1ecf191a4bbcecfb6ef655d7"
+      },
+      {
+        "id": "materials.paper",
+        "kind": "material",
+        "status": "active",
+        "sha256": "88f11534ec88945737cc3f933426f985727f5c736752091e35bf631e61aa91d9",
+        "source_status": "available",
+        "recipe_sha256": "463130dabd41eefab214c4ccd09f0c60063eac908b672b6158f61f61c99d6844"
+      }
+    ],
+    "visual_status": "pending",
+    "structural_passed": true,
+    "material_application": "independent_resolved_layers",
+    "subject_paint": "ordered_svg",
+    "shadow_owner": "none",
+    "mainline": true,
+    "mainline_config_digest": "33906870d5d799b51d0a458c0af48d4b52202445bd7461521f7bfb2302b7770d",
+    "effective_design_digest": "0ad9ac0620d5bc7cfd091ef2ec2b7aeb63b2d4fe1002af329b85fb9cfead0721",
+    "layer_ownership": {
+      "subject": {
+        "source": "ai_surface",
+        "visible": true,
+        "geometry": "authored_svg_safe_regions",
+        "geometry_mask": "authored_svg_safe_regions",
+        "ai_role": "subject_surface",
+        "slots": [
+          0,
+          1
+        ],
+        "slot_index_base": 0,
+        "local_recipe": {
+          "kind": "paper",
+          "bevel": 0.0,
+          "roughness": 0.08,
+          "texture": "paper",
+          "light_direction": [
+            -0.37139068,
+            -0.92847669
+          ],
+          "contour_mode": "flat",
+          "contour_strength": 0.0,
+          "specular_strength": 0.0,
+          "texture_scale": 1.0
+        },
+        "local_recipe_asset": "materials.paper",
+        "lighting": "ai_baked",
+        "variant": null,
+        "texture_strength": 0.9,
+        "texture_scale": 1.0,
+        "strength": 0.9,
+        "local_recipe_usage": "contour_only",
+        "texture_scale_applies": "surface_sampling",
+        "surface_lighting": "ai",
+        "contour_lighting": "none",
+        "contour_strength": 0.0,
+        "light_direction": [
+          -0.37139068,
+          -0.92847669
+        ],
+        "cast_shadow": "none",
+        "cast_shadow_opacity": 0.0,
+        "contact_shadow_strength": 0.0,
+        "material_eligible": true,
+        "eligible_pixel_count": 5196,
+        "display_geometry": {
+          "bbox": [
+            44,
+            46,
+            210,
+            206
+          ],
+          "visible_area_ratio": 0.18927001953125,
+          "alpha_coverage": 0.17649476294424019,
+          "threshold_alpha": 16
+        }
+      },
+      "plate": {
+        "source": "ai_designed_plate",
+        "visible": true,
+        "geometry": "structural_plate_alpha",
+        "geometry_mask": "structural_plate_alpha",
+        "ai_role": "designed_plate",
+        "slots": [
+          5
+        ],
+        "slot_index_base": 0,
+        "local_recipe": {
+          "kind": "paper",
+          "bevel": 0.0,
+          "roughness": 0.08,
+          "texture": "paper",
+          "light_direction": [
+            -0.37139068,
+            -0.92847669
+          ],
+          "contour_mode": "flat",
+          "contour_strength": 0.0,
+          "specular_strength": 0.0,
+          "texture_scale": 1.0
+        },
+        "local_recipe_asset": "materials.paper",
+        "lighting": "ai_baked",
+        "variant": "dark",
+        "texture_strength": 0.85,
+        "texture_scale": 1.0,
+        "strength": 0.85,
+        "local_recipe_usage": "inactive_with_ai_artwork",
+        "texture_scale_applies": "local_recipe_only",
+        "template": {
+          "shape": "authored",
+          "inset": 0.05,
+          "radius": 0.0,
+          "asset_id": "bases.paper_square",
+          "sha256": "e892e17df25ceb53abf9b9b43e4a852d54a0d18cf178003d4ae1f502bf8d6e52",
+          "layout": "fit"
+        },
+        "template_match": true,
+        "glass": {
+          "enabled": false,
+          "center_alpha": 0.24,
+          "edge_alpha": 0.42,
+          "rim_opacity": 0.92
+        },
+        "border": {
+          "enabled": false,
+          "width_ratio": 0.012,
+          "color": "#e8f3ff",
+          "opacity": 1.0
+        },
+        "opacity": 1.0,
+        "material_eligible": true,
+        "eligible_pixel_count": 48917
+      },
+      "frame": {
+        "source": "none",
+        "visible": false,
+        "geometry": "independent_frame_ring_minus_protected_alpha",
+        "geometry_mask": "independent_frame_ring_minus_protected_alpha",
+        "ai_role": null,
+        "slots": [],
+        "slot_index_base": 0,
+        "local_recipe": {
+          "kind": "paper",
+          "bevel": 0.0,
+          "roughness": 0.08,
+          "texture": "paper",
+          "light_direction": [
+            -0.37139068,
+            -0.92847669
+          ],
+          "contour_mode": "flat",
+          "contour_strength": 0.0,
+          "specular_strength": 0.0,
+          "texture_scale": 1.0
+        },
+        "local_recipe_asset": "materials.paper",
+        "lighting": "none",
+        "variant": "dark",
+        "texture_strength": 0.85,
+        "texture_scale": 1.0,
+        "strength": 0.0,
+        "local_recipe_usage": "inactive_hidden",
+        "texture_scale_applies": "local_recipe",
+        "width_ratio": 0.014,
+        "opacity": 1.0,
+        "material_eligible": false,
+        "eligible_pixel_count": 0
+      },
+      "decoration": {
+        "source": "none",
+        "visible": false,
+        "geometry": "registered_perimeter_positions_minus_identity",
+        "geometry_mask": "registered_perimeter_positions_minus_identity",
+        "ai_role": null,
+        "slots": [],
+        "slot_index_base": 0,
+        "local_recipe": {
+          "kind": "paper",
+          "bevel": 0.0,
+          "roughness": 0.08,
+          "texture": "paper",
+          "light_direction": [
+            -0.37139068,
+            -0.92847669
+          ],
+          "contour_mode": "flat",
+          "contour_strength": 0.0,
+          "specular_strength": 0.0,
+          "texture_scale": 1.0
+        },
+        "local_recipe_asset": "materials.paper",
+        "lighting": "none",
+        "variant": "dark",
+        "texture_strength": 0.85,
+        "texture_scale": 1.0,
+        "strength": 0.0,
+        "local_recipe_usage": "inactive_hidden",
+        "texture_scale_applies": "local_recipe",
+        "mask": "perimeter_and_identity_exclusion",
+        "opacity": 1.0,
+        "positions": [
+          "top_left",
+          "top_right",
+          "bottom_left",
+          "bottom_right"
+        ],
+        "attach_to": "plate",
+        "material_eligible": false,
+        "eligible_pixel_count": 0
+      }
+    },
+    "material_source": "ai_atlas",
+    "atlas_layers": {
+      "contract": "ai-material/4",
+      "template": {
+        "shape": "authored",
+        "inset": 0.05,
+        "radius": 0.0,
+        "asset_id": "bases.paper_square",
+        "sha256": "e892e17df25ceb53abf9b9b43e4a852d54a0d18cf178003d4ae1f502bf8d6e52",
+        "layout": "fit"
+      },
+      "guide_revision": "plate-template/1",
+      "plate_slot_check": {
+        "raw_dark_luminance": 0.058,
+        "raw_light_luminance": 0.728,
+        "swapped": false
+      },
+      "slots": [
+        {
+          "slot": 0,
+          "name": "warm",
+          "role": "subject_surface",
+          "anchor_color": "#d39960",
+          "recolor": "identity_to_theme",
+          "sampling": "surface_density",
+          "lighting": "ai_face_program_contour"
+        },
+        {
+          "slot": 1,
+          "name": "green",
+          "role": "subject_surface",
+          "anchor_color": "#8fca8b",
+          "recolor": "identity_to_theme",
+          "sampling": "surface_density",
+          "lighting": "ai_face_program_contour"
+        },
+        {
+          "slot": 2,
+          "name": "blue",
+          "role": "subject_surface",
+          "anchor_color": "#639cc7",
+          "recolor": "identity_to_theme",
+          "sampling": "surface_density",
+          "lighting": "ai_face_program_contour"
+        },
+        {
+          "slot": 3,
+          "name": "violet",
+          "role": "subject_surface",
+          "anchor_color": "#b082b5",
+          "recolor": "identity_to_theme",
+          "sampling": "surface_density",
+          "lighting": "ai_face_program_contour"
+        },
+        {
+          "slot": 4,
+          "name": "neutral",
+          "role": "subject_surface",
+          "anchor_color": "#e8f3ff",
+          "recolor": "identity_to_theme",
+          "sampling": "surface_density",
+          "lighting": "ai_face_program_contour"
+        },
+        {
+          "slot": 5,
+          "name": "dark_plate",
+          "role": "designed_plate",
+          "anchor_color": "#212f3d",
+          "recolor": "preserve_rgb",
+          "sampling": "template_fixed",
+          "lighting": "ai_baked"
+        },
+        {
+          "slot": 6,
+          "name": "light_plate",
+          "role": "designed_plate",
+          "anchor_color": "#c9ddf0",
+          "recolor": "preserve_rgb",
+          "sampling": "template_fixed",
+          "lighting": "ai_baked"
+        },
+        {
+          "slot": 7,
+          "name": "dark_decoration",
+          "role": "decoration_carrier",
+          "anchor_color": "#212f3d",
+          "recolor": "preserve_rgb",
+          "sampling": "template_fixed",
+          "lighting": "ai_baked"
+        },
+        {
+          "slot": 8,
+          "name": "light_decoration",
+          "role": "decoration_carrier",
+          "anchor_color": "#c9ddf0",
+          "recolor": "preserve_rgb",
+          "sampling": "template_fixed",
+          "lighting": "ai_baked"
+        }
+      ]
+    },
+    "texture_sha256": "f0341f4f56d1bae669a0f984b5f63f9dd6bbf7661463fa0e50e335dcbede1b76",
+    "effective_material_recipe": {
+      "subject": {
+        "kind": "paper",
+        "bevel": 0.0,
+        "roughness": 0.08,
+        "texture": "paper",
+        "light_direction": [
+          -0.37139068,
+          -0.92847669
+        ],
+        "contour_mode": "flat",
+        "contour_strength": 0.0,
+        "specular_strength": 0.0,
+        "texture_scale": 1.0
+      },
+      "plate": {
+        "kind": "paper",
+        "bevel": 0.0,
+        "roughness": 0.08,
+        "texture": "paper",
+        "light_direction": [
+          -0.37139068,
+          -0.92847669
+        ],
+        "contour_mode": "flat",
+        "contour_strength": 0.0,
+        "specular_strength": 0.0,
+        "texture_scale": 1.0
+      },
+      "frame": {
+        "kind": "paper",
+        "bevel": 0.0,
+        "roughness": 0.08,
+        "texture": "paper",
+        "light_direction": [
+          -0.37139068,
+          -0.92847669
+        ],
+        "contour_mode": "flat",
+        "contour_strength": 0.0,
+        "specular_strength": 0.0,
+        "texture_scale": 1.0
+      },
+      "decoration": {
+        "kind": "paper",
+        "bevel": 0.0,
+        "roughness": 0.08,
+        "texture": "paper",
+        "light_direction": [
+          -0.37139068,
+          -0.92847669
+        ],
+        "contour_mode": "flat",
+        "contour_strength": 0.0,
+        "specular_strength": 0.0,
+        "texture_scale": 1.0
+      }
+    },
+    "effective_design": {
+      "subject": {
+        "series_id": "ink",
+        "source_strategy": "auto",
+        "render": "filled",
+        "scale": 0.84,
+        "offset": [
+          0,
+          0
+        ],
+        "preserve_aspect": true,
+        "opacity": 1.0,
+        "series_version": "2.0.0",
+        "asset": "subjects.ink.photos"
+      },
+      "line": {
+        "enabled": false,
+        "width_ratio": 0.0125,
+        "color": "#e8f3ff",
+        "secondary_color": "#9bca8b",
+        "opacity": 1.0
+      },
+      "outline": {
+        "enabled": false,
+        "width_ratio": 0.008,
+        "color": "#333f48",
+        "opacity": 1.0
+      },
+      "plate": {
+        "enabled": true,
+        "shape": "authored",
+        "inset": 0.05,
+        "radius": 0.23,
+        "color": "#212f3d",
+        "opacity": 1.0,
+        "variant": "auto",
+        "border": {
+          "enabled": false,
+          "width_ratio": 0.012,
+          "color": "#e8f3ff",
+          "opacity": 1.0
+        },
+        "glass": {
+          "enabled": false,
+          "center_alpha": 0.24,
+          "edge_alpha": 0.42,
+          "rim_opacity": 0.92
+        },
+        "asset": "bases.paper_square"
+      },
+      "frame": {
+        "enabled": false,
+        "shape": "authored",
+        "inset": 0.05,
+        "radius": 0.23,
+        "width_ratio": 0.014,
+        "color": "#e8f3ff",
+        "opacity": 1.0,
+        "asset": "bases.paper_square"
+      },
+      "materials": {
+        "default": {
+          "preset": "ink",
+          "description": "奶白纸张底板，边缘略有手撕/纸纹感",
+          "local_recipe": "materials.paper",
+          "ai_enabled": true,
+          "texture_strength": 0.85,
+          "texture_scale": 1.0
+        },
+        "subject": {
+          "preset": "ink",
+          "description": "淡彩手绘线条、纸张纤维质感，线条略带抖动，保留应用主体识别轮廓",
+          "local_recipe": "materials.paper",
+          "ai_enabled": true,
+          "texture_strength": 0.9,
+          "texture_scale": 1.0
+        },
+        "plate": {
+          "preset": "ink",
+          "description": "奶白纸张底板，边缘略有手撕/纸纹感",
+          "local_recipe": "materials.paper",
+          "ai_enabled": true,
+          "texture_strength": 0.85,
+          "texture_scale": 1.0
+        },
+        "frame": {
+          "preset": "ink",
+          "description": "奶白纸张底板，边缘略有手撕/纸纹感",
+          "local_recipe": "materials.paper",
+          "ai_enabled": true,
+          "texture_strength": 0.85,
+          "texture_scale": 1.0
+        },
+        "decoration": {
+          "preset": "ink",
+          "description": "奶白纸张底板，边缘略有手撕/纸纹感",
+          "local_recipe": "materials.paper",
+          "ai_enabled": true,
+          "texture_strength": 0.85,
+          "texture_scale": 1.0
+        }
+      },
+      "colors": {
+        "palette": {
+          "plate": "#212f3d",
+          "body": "#e8f3ff",
+          "secondary": "#b4cda0",
+          "accent": "#9bca8b",
+          "ink": "#333f48"
+        },
+        "brand_retention": 0.45,
+        "preserve_identity_regions": true,
+        "protected_roles": [
+          "ink"
+        ],
+        "native_treatment": "auto"
+      },
+      "lighting": {
+        "direction": [
+          -0.37139068,
+          -0.92847669
+        ],
+        "volume_mode": "flat",
+        "volume_strength": 0.0,
+        "bevel_strength": 0.0,
+        "specular_strength": 0.0
+      },
+      "shadow": {
+        "cast": {
+          "enabled": false,
+          "strength": 0.0,
+          "color": "#20242d",
+          "blur_ratio": 0.025,
+          "offset_ratio": [
+            0.0055708602,
+            0.013927150349999999
+          ],
+          "opacity": 0.0
+        },
+        "contact": {
+          "enabled": false,
+          "strength": 0.0,
+          "opacity": 0.0
+        }
+      },
+      "glow": {
+        "enabled": false,
+        "target": "subject",
+        "color": "#4ef2ff",
+        "strength": 0.0,
+        "inner_ratio": 0.006,
+        "outer_ratio": 0.035,
+        "preset": "neon_tube"
+      },
+      "decoration": {
+        "enabled": false,
+        "asset": "decorations.none",
+        "attach_to": "plate",
+        "positions": [
+          "top_left",
+          "top_right",
+          "bottom_left",
+          "bottom_right"
+        ],
+        "peripheral_ratio": 0.18,
+        "strength": 0.65,
+        "opacity": 1.0,
+        "protect_center": true,
+        "protect_padding_ratio": 0.02
+      },
+      "theme_style": "auto",
+      "references": [],
+      "art_direction": "日系清新淡彩手绘，纸张质感底板，细线条勾勒，低饱和雾蓝与浅草绿、暖黄点缀，保留相机电话相册等常用图标轮廓",
+      "seed": 0,
+      "wallpaper": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\theme-work-electric-sea\\assets\\raw\\20261211_174006_227_Yt_generated_fit.png"
+    },
+    "plate_opacity": 1.0,
+    "theme_style": "auto",
+    "color_policy": "resolved_numeric_retention",
+    "name": "photos",
+    "subject_asset": "subjects.ink.photos",
+    "subject_geometry": {
+      "bbox": [
+        44,
+        46,
+        210,
+        206
+      ],
+      "centroid": [
+        128.07389158386235,
+        138.43332280056038
+      ],
+      "alpha_coverage": 0.17649476294424019
+    },
+    "subject_display_geometry": {
+      "bbox": [
+        44,
+        46,
+        210,
+        206
+      ],
+      "visible_area_ratio": 0.18927001953125,
+      "alpha_coverage": 0.17649476294424019,
+      "threshold_alpha": 16
+    },
+    "optical_scale": 0.84,
+    "optical_offset": [
+      0,
+      0
+    ],
+    "base_geometry": {
+      "shape": "authored",
+      "inset": 0.05,
+      "radius": 0.0,
+      "asset_id": "bases.paper_square",
+      "sha256": "e892e17df25ceb53abf9b9b43e4a852d54a0d18cf178003d4ae1f502bf8d6e52",
+      "layout": "fit"
+    },
+    "plate_variant": "dark",
+    "subject_validation": {
+      "path": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\skills\\harmonyos-theme-lockscreen-win\\icon-library\\subjects\\ink\\photos.svg",
+      "view_box": [
+        0.0,
+        0.0,
+        100.0,
+        100.0
+      ],
+      "color_roles": [
+        "accent",
+        "body",
+        "secondary"
+      ],
+      "features": [
+        "circle",
+        "path",
+        "svg"
+      ],
+      "element_count": 5,
+      "ids": [
+        "ink-photos-accent-2",
+        "ink-photos-body-0",
+        "ink-photos-body-3",
+        "ink-photos-secondary-1",
+        "subject-ink-photos"
+      ],
+      "local_images": [],
+      "sha256": "cb69c3e21b155b2f6a63ff8cba8b0dbe1a7594d195ca682b5d905b5f434e126e"
+    },
+    "render_strategy": "material_regions",
+    "artwork": "layered",
+    "paint_order": [
+      "plate",
+      "decoration",
+      "subject_shadow",
+      "subject_outline",
+      "subject",
+      "independent_frame"
+    ],
+    "identity_signature": "9a84125081c6ab2b3f4883ccd05af3bac34b5ad6616d6d4d36f17f608c22b9fd",
+    "color_retention": 0.45,
+    "outline": {
+      "enabled": false,
+      "width_ratio": 0.008,
+      "color": "#333f48",
+      "opacity": 1.0
+    },
+    "glow": {
+      "enabled": false,
+      "target": "subject",
+      "color": "#4ef2ff",
+      "strength": 0.0,
+      "inner_ratio": 0.006,
+      "outer_ratio": 0.035,
+      "preset": "neon_tube"
+    },
+    "line": {
+      "enabled": false,
+      "width_ratio": 0.0125,
+      "color": "#e8f3ff",
+      "secondary_color": "#9bca8b",
+      "opacity": 1.0
+    },
+    "effective_shadow_recipe": {
+      "cast": {
+        "enabled": false,
+        "strength": 0.0,
+        "color": "#20242d",
+        "blur_ratio": 0.025,
+        "offset_ratio": [
+          0.0055708602,
+          0.013927150349999999
+        ],
+        "opacity": 0.0
+      },
+      "contact": {
+        "enabled": false,
+        "strength": 0.0,
+        "opacity": 0.0
+      }
+    }
+  }
+}

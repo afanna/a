@@ -1,0 +1,12 @@
+并发视频生成：1 条，并行 1
+📤 上传本地文件: C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/xiaoyiwork/agent/workspace/theme-work-electric-sea/assets/video_out/first.jpg
+✅ 文件上传成功: https://nsp-hag-dist2dtemp-test.obs.cn-north-4.myhuaweicloud.com/osms/9/4/0e3c82c32314487a8647733a0edaacf8/cbe724530a634bcbaca74ee7668c5ede.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=HPUALPCN3U1MBFODJBBV%2F20261211%2Fcn-north-4%2Fs3%2Faws4_request&X-Amz-Date=20261211T105626Z&X-Amz-Expires=7200&X-Amz-SignedHeaders=host&X-Amz-Signature=9722eefa924b1b86e2672e892f71516da3eeafed099740e672955b2dbdb77a75
+✅ 任务创建成功，任务ID: cgt-20261211185627-kdahc
+[lock_rebuild] 任务已创建 cgt-20261211185627-kdahc (6.2s)
+开始等待生成, 现在开始计时, 超时时间1500秒
+✅ 任务完成，视频URL: https://ark-acg-cn-beijing.tos-cn-beijing.volces.com/doubao-seedance-2-5/2102224878/Video/chadk-72658111216202-tgc_1d93d1ca5281caffff00000000000000000000258295689697120/cgt-20261211185627-kdahc.mp4?X-Tos-Algorithm=TOS4-HMAC-SHA256&X-Tos-Credential=AKLTZGQwYjUxYjFiMTY3NGUxNzk3OTU5YTY2YjBjMjJiYTI%2F20261211%2Fcn-beijing%2Ftos%2Frequest&X-Tos-Date=20261211T105853Z&X-Tos-Expires=86400&X-Tos-Max-Requests=100&X-Tos-Signature=05068afff03d8360ea42ac84f1d1c012ad8855ce6e559bc3420bdf6dd39447bf&X-Tos-SignedHeaders=host
+✅ 视频已保存
+[lock_rebuild] OK 156.5s C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\theme-work-electric-sea\assets\video_out\lock_rebuild.mp4
+
+完成 1/1，总墙钟 156.5s
+报告 C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\theme-work-electric-sea\assets\video_out\video_batch_report.json

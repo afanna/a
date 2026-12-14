@@ -1,0 +1,7 @@
+REF_IMAGE_OK source=theme\home\base\resources\home_wallpaper_0.jpg used=C:\Users\afan\AppData\Local\Temp\worktheme_ref_cache\_ref_norm_976ec462b5df_2048.png size=945x2048 normalized=True
+GUARD_WALLPAPER_PAD_TOLERANCE 壁纸、参考图或景深主体开启 --allow-pad，尺寸容差为 12%
+RUN C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/skill-deps/py-venv/Scripts/python.exe C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\seedream-image-gen-win\scripts\generate_seedream.py --prompt 头戴式耳机产品插画：一款奶油白哑光头戴耳机，钴蓝色耳罩内衬与头梁内侧，蛋白皮耳垫，斜放在台面上。画幅比例 4:5 的竖幅产品插画。奶油白磨砂台面与柔光棚拍背景。整组静物位于画面中部，上下各留约四分之一空白，任何物件都不被画面边缘裁切。柔和左侧来光，清晰柔和投影，材质干净细腻。色调严格为奶油白 #F5EEE3、钴蓝 #3548BA、橘 #EC771B、铬银。无文字、无logo、无水印。呼应装饰：左侧一个钴蓝色圆锥、右侧一个橘色小球与铬银色小锥，体量明显小于主产品。 --output-path theme_work\raw\ep_head_base --size 2K --no-watermark --image C:\Users\afan\AppData\Local\Temp\worktheme_ref_cache\_ref_norm_976ec462b5df_2048.png
+GUARD_FIT_TARGET theme_work\raw\ep_head_base\20261214_171623_687_bF_generated.jpg (1856x2320) -> theme_work\raw\ep_head_base\20261214_171623_687_bF_generated_fit.jpg (1440x1792)
+GUARD_META theme_work\raw\ep_head_base\20261214_171623_687_bF_generated_fit.jpg.meta.json
+GUARD_REPORT theme_work\raw\ep_head_base\rep.json
+GUARD_OK image=theme_work\raw\ep_head_base\20261214_171623_687_bF_generated_fit.jpg actual=1440x1792 min=1440x1792 shortfall=0.00% crop_loss=0.0%

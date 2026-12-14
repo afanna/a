@@ -1,0 +1,18 @@
+{
+  "fail": 0,
+  "warn": 0,
+  "scripts": [
+    {
+      "script": "D:\\小艺Work工作空间\\20261214102457\\几何派对主题\\pkg\\lock\\base\\script.json",
+      "fail": 0,
+      "warn": 0,
+      "findings": []
+    },
+    {
+      "script": "D:\\小艺Work工作空间\\20261214102457\\几何派对主题\\pkg\\home\\base\\script.json",
+      "fail": 0,
+      "warn": 0,
+      "findings": []
+    }
+  ]
+}

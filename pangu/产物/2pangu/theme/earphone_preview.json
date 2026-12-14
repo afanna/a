@@ -1,0 +1,21 @@
+{
+  "device_profile": "phone",
+  "inputs": {
+    "home/base/resources/home_wallpaper_0.jpg": "dfc5bd7f2c99296cdc0334464873a437fc5da522b6c11cc63cb8b90144cde6bf",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/base/element/config.json": "d40eea3f36185c687b72addcd8cd7c44282ee8452759a803dcf561a35eaa62ac",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/base/media/wt_earphone_background.png": "e9642948d801b5012db2813e15d4d85f3128c2104eea14b7ada087ec27fc0d1b",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/dark/element/config.json": "1214a65471daaa7459ff7aad1abfc5a35904f7836163dcd3e6f6e013b6cac37f",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/dark/media/wt_earphone_glasses.png": "8bfd0571e01a5703efccf4d04bc9a491636f4d7a8d236d67f230b69faf833efb",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/dark/media/wt_earphone_headphones.png": "e69b1141597236bfde80a63e3c223a0c23dd666fa58474b6041eb7735627501f",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/dark/media/wt_earphone_neckband.png": "04babb3da1de1f4ddc11c0833bef0829c9561bfee9d6c11e719feeb8e95c0125",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/dark/media/wt_earphone_tws.png": "a04d87740beee326c8db3c973cb103ee3b85665674cb409890bb65db3b77d214"
+  },
+  "previews": {
+    "preview_work/earphone/glasses.jpg": "25c6c9d2449b3f1e83d972c6859aecc8bc9e9ff016d2644a9d5c3c34857e547b",
+    "preview_work/earphone/headphones.jpg": "008ab5edfeb183bd6899dc34be6d83e66a8cab310f529f0e40be64589ef7bb35",
+    "preview_work/earphone/neckband.jpg": "e4639b076a695889f2432c6cf323672c524fe5b6a3ff3d3cba218a0f1f3dab2f",
+    "preview_work/earphone/overview.png": "ea82db45b2ca0572e9bf640e251f81f41de581d724e952ab9ed6008b6a9c28e9",
+    "preview_work/earphone/tws.jpg": "cb850644ceb6dff045622c900b4da2d834bc27987593f6dfa5675ae698b875d2"
+  },
+  "schema": 1
+}

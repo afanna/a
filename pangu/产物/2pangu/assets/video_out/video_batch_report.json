@@ -1,0 +1,13 @@
+{
+  "wall_s": 156.5,
+  "max_parallel": 1,
+  "results": [
+    {
+      "name": "lock_rebuild",
+      "ok": true,
+      "task_id": "cgt-20261211185627-kdahc",
+      "video_path": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\theme-work-electric-sea\\assets\\video_out\\lock_rebuild.mp4",
+      "elapsed_s": 156.5
+    }
+  ]
+}

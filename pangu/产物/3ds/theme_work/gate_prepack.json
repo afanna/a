@@ -1,0 +1,13 @@
+{
+  "src": "theme",
+  "forms": [
+    "home",
+    "icons",
+    "lock",
+    "skin"
+  ],
+  "fail": 0,
+  "warn": 0,
+  "profile": "phone",
+  "findings": []
+}

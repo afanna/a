@@ -1,0 +1,326 @@
+{
+  "nodeName": "ChargingSkin",
+  "attributes": {
+    "version": "1",
+    "frameRate": "30",
+    "screenWidth": "1080"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Var",
+      "attributes": {
+        "name": "levelHundredths",
+        "expression": "round(#charge_level*100)"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Group",
+      "attributes": {
+        "visibility": "eq(#charge_anim,1)+eq(#turbo_anim,1)"
+      },
+      "childNodes": [
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "chargingScrim",
+            "x": "0",
+            "y": "0",
+            "w": "#screen_width",
+            "h": "#screen_height",
+            "scaleType": "fill",
+            "src": "wt_phone_charging/scrim.png"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "chargingInfoScrim",
+            "x": "0",
+            "y": "#screen_height*0.45-275",
+            "w": "#screen_width",
+            "h": "757",
+            "scaleType": "fill",
+            "src": "wt_phone_charging/scrim_info.png"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "chargingDefault",
+            "src": "wt_phone_charging/default.gif",
+            "loop": "false",
+            "x": "#screen_width*0.500000000",
+            "y": "#screen_height*0.450000000",
+            "w": "#screen_width*0.880000000",
+            "h": "#screen_width*0.880000000",
+            "scaleType": "fill",
+            "align": "center",
+            "alignV": "center",
+            "visibility": "ne(#turbo_status,2)*ne(#turbo_anim,1)"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "chargingTurbo",
+            "src": "wt_phone_charging/turbo.gif",
+            "loop": "false",
+            "x": "#screen_width*0.500000000",
+            "y": "#screen_height*0.450000000",
+            "w": "#screen_width*0.880000000",
+            "h": "#screen_width*0.880000000",
+            "scaleType": "fill",
+            "align": "center",
+            "alignV": "center",
+            "visibility": "eq(#turbo_status,2)+eq(#turbo_anim,1)"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "chargeIcon1",
+            "src": "wt_phone_charging/ic_charge_standard.png",
+            "w": "54",
+            "h": "54",
+            "x": "153",
+            "y": "#screen_height*0.45-140",
+            "align": "center",
+            "alignV": "center",
+            "visibility": "eq(#charge_mode_value,1)"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "chargeIcon2",
+            "src": "wt_phone_charging/ic_charge_quick.png",
+            "w": "54",
+            "h": "54",
+            "x": "153",
+            "y": "#screen_height*0.45-140",
+            "align": "center",
+            "alignV": "center",
+            "visibility": "eq(#charge_mode_value,2)"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "chargeIcon3",
+            "src": "wt_phone_charging/ic_charge_super_v.png",
+            "w": "54",
+            "h": "54",
+            "x": "153",
+            "y": "#screen_height*0.45-140",
+            "align": "center",
+            "alignV": "center",
+            "visibility": "eq(#charge_mode_value,3)"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "chargeIcon4",
+            "src": "wt_phone_charging/ic_charge_standard_wireless.png",
+            "w": "54",
+            "h": "54",
+            "x": "153",
+            "y": "#screen_height*0.45-140",
+            "align": "center",
+            "alignV": "center",
+            "visibility": "eq(#charge_mode_value,4)"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "chargeIcon5",
+            "src": "wt_phone_charging/ic_charge_quick_wireless.png",
+            "w": "54",
+            "h": "54",
+            "x": "153",
+            "y": "#screen_height*0.45-140",
+            "align": "center",
+            "alignV": "center",
+            "visibility": "eq(#charge_mode_value,5)"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "chargeIcon6",
+            "src": "wt_phone_charging/ic_charge_super_wireless.png",
+            "w": "54",
+            "h": "54",
+            "x": "153",
+            "y": "#screen_height*0.45-140",
+            "align": "center",
+            "alignV": "center",
+            "visibility": "eq(#charge_mode_value,6)"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Text",
+          "attributes": {
+            "name": "batteryLevel",
+            "x": "126",
+            "y": "#screen_height*0.45-53",
+            "align": "left",
+            "alignV": "center",
+            "size": "103",
+            "color": "#EEF1F8",
+            "format": "%d%%",
+            "paras": "int(#charge_level)",
+            "bold": "true",
+            "visibility": "ne(#charge_mode_value,3)*ne(#charge_mode_value,6)"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Text",
+          "attributes": {
+            "name": "superBatteryLevel",
+            "x": "126",
+            "y": "#screen_height*0.45-53",
+            "align": "left",
+            "alignV": "center",
+            "size": "103",
+            "color": "#EEF1F8",
+            "format": "%d.%d%d%%",
+            "bold": "true",
+            "paras": "int(#levelHundredths/100),int(#levelHundredths/10)%10,#levelHundredths%10",
+            "visibility": "(eq(#charge_mode_value,3)+eq(#charge_mode_value,6))"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Text",
+          "attributes": {
+            "name": "superTurbo",
+            "x": "130",
+            "y": "#screen_height*0.45+24",
+            "align": "left",
+            "alignV": "top",
+            "size": "32",
+            "color": "#DCE2F2",
+            "text": "#super_charge_turbo",
+            "visibility": "(eq(#charge_mode_value,3)+eq(#charge_mode_value,6))*eq(#turbo_status,2)",
+            "width": "475",
+            "textalign": "left",
+            "autoLineFeed": "true"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Text",
+          "attributes": {
+            "name": "superCharge",
+            "x": "130",
+            "y": "#screen_height*0.45+24",
+            "align": "left",
+            "alignV": "top",
+            "size": "32",
+            "color": "#DCE2F2",
+            "text": "#super_charge",
+            "visibility": "(eq(#charge_mode_value,3)+eq(#charge_mode_value,6))*ne(#turbo_status,2)",
+            "width": "475",
+            "textalign": "left",
+            "autoLineFeed": "true"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Text",
+          "attributes": {
+            "name": "chargingInfo",
+            "text": "#charge_info",
+            "x": "130",
+            "y": "#screen_height*0.45+195",
+            "width": "520",
+            "textalign": "left",
+            "autoLineFeed": "true",
+            "size": "25",
+            "color": "#DAE0F1",
+            "align": "left",
+            "alignV": "top"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Text",
+          "attributes": {
+            "name": "powerLabel",
+            "x": "234",
+            "y": "#screen_height*0.45+132",
+            "align": "center",
+            "alignV": "center",
+            "size": "28",
+            "color": "#FFFFFF",
+            "text": "#charge_max_power"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "powerBorder",
+            "src": "wt_phone_charging/power_border.png",
+            "x": "234",
+            "y": "#screen_height*0.45+132",
+            "align": "center",
+            "alignV": "center",
+            "w": "230",
+            "h": "72",
+            "visibility": "gt(#powerLabel.text_width,0)*ne(#charge_power_value,3)"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "powerBorderPulse",
+            "src": "wt_phone_charging/power_pulse.gif",
+            "loop": "false",
+            "x": "234",
+            "y": "#screen_height*0.45+132",
+            "align": "center",
+            "alignV": "center",
+            "w": "230",
+            "h": "72",
+            "visibility": "gt(#powerLabel.text_width,0)*eq(#charge_power_value,3)"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Text",
+          "attributes": {
+            "name": "turboHint",
+            "text": "#turbo_tips",
+            "x": "130",
+            "y": "#screen_height*0.45+289",
+            "width": "670",
+            "textalign": "left",
+            "autoLineFeed": "true",
+            "size": "24",
+            "color": "#DAE0F1",
+            "visibility": "eq(#turbo_status,1)",
+            "align": "left",
+            "alignV": "top"
+          },
+          "childNodes": []
+        }
+      ]
+    }
+  ]
+}

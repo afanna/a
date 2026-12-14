@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "style_id": "natural_balanced",
+  "style_label": "中性真实光影基线（纯 OKLCH 动态）",
+  "style_anchor_applied": false,
+  "anchor_weight": 0.0,
+  "sources": {
+    "lock_base": "D:\\小艺Work工作空间\\20261214161149\\theme\\lock\\base\\resources\\lock_wallpaper_0.jpg"
+  },
+  "overall_tone": "light",
+  "theme_colors": {
+    "ambient": "#F5EEE3",
+    "primary": "#3548BA",
+    "accent": "#EC771B"
+  },
+  "zones": {
+    "lock_clock": {
+      "box_ratio": [
+        0.1,
+        0.07,
+        0.9,
+        0.28
+      ],
+      "luma_mean": 0.6957,
+      "luma_p15": 0.6001,
+      "luma_p85": 0.8219,
+      "bg_tone": "light",
+      "needs_scrim": false,
+      "scrim_applied": false,
+      "scrim_alpha": 0.0,
+      "scrim_color": null,
+      "raw_backup": null
+    },
+    "home_icons": {
+      "box_ratio": [
+        0.06,
+        0.12,
+        0.94,
+        0.8
+      ],
+      "luma_mean": 0.5729,
+      "oklch_L_mean": 0.7837,
+      "bg_tone": "light",
+      "sampled_from": "D:\\小艺Work工作空间\\20261214161149\\theme\\lock\\base\\resources\\lock_wallpaper_0.jpg"
+    }
+  },
+  "clock": {
+    "time_color": "#443C30",
+    "date_color": "#463B2F",
+    "polarity": "dark",
+    "contrast_p10": 6.41,
+    "contrast_mean": 7.71,
+    "low3_ratio": 0.0,
+    "date_contrast_p10": 6.43
+  },
+  "icons": {
+    "recommended_mode": "semantic",
+    "recommended": {
+      "mode": "semantic",
+      "primary": "#384886",
+      "communication": "#005958",
+      "productivity": "#384886",
+      "media": "#7B351D",
+      "life": "#005474",
+      "system": "#653871"
+    },
+    "duotone": {
+      "mode": "duotone",
+      "primary": "#1A2664",
+      "plate": "#1A2664",
+      "body": "#EDF2FF",
+      "accent": "#FFA064"
+    },
+    "semantic": {
+      "mode": "semantic",
+      "primary": "#384886",
+      "communication": "#005958",
+      "productivity": "#384886",
+      "media": "#7B351D",
+      "life": "#005474",
+      "system": "#653871"
+    }
+  },
+  "pc_icons": {
+    "plate_base_color": "#1A2664",
+    "glyph_ink": "#EDF2FF",
+    "glyph_ink_light": "#C7D1ED",
+    "accent": "#FFA064",
+    "primary": "#1A2664",
+    "secondary": "#3C4D8F",
+    "shadow_color": "#04071D",
+    "dark_ink": "#1F2329"
+  },
+  "effects": {
+    "tint": "#182143",
+    "highlight": "#FFA064"
+  },
+  "aod": {
+    "time_color": "#EDF2FF",
+    "accent": "#FFAF7E"
+  }
+}

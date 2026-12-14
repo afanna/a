@@ -1,0 +1,26 @@
+{
+  "width": 1080,
+  "height": 2340,
+  "elements": [
+    {
+      "name": "bg_vid",
+      "type": "video",
+      "box": [
+        0,
+        0,
+        1080,
+        2340
+      ]
+    },
+    {
+      "name": "clock_date",
+      "type": "datetime",
+      "box": [
+        403,
+        430,
+        676,
+        471
+      ]
+    }
+  ]
+}
