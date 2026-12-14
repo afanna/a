@@ -1,0 +1,66 @@
+{
+  "width": 1080,
+  "height": 2340,
+  "elements": [
+    {
+      "name": "bg_vid",
+      "type": "video",
+      "box": [
+        0,
+        0,
+        1080,
+        2340
+      ]
+    },
+    {
+      "name": "layout_clock_hour1",
+      "type": "image",
+      "box": [
+        95,
+        312,
+        285,
+        588
+      ]
+    },
+    {
+      "name": "layout_clock_hour2",
+      "type": "image",
+      "box": [
+        295,
+        312,
+        485,
+        588
+      ]
+    },
+    {
+      "name": "layout_clock_min1",
+      "type": "image",
+      "box": [
+        524,
+        478,
+        600,
+        588
+      ]
+    },
+    {
+      "name": "layout_clock_min2",
+      "type": "image",
+      "box": [
+        610,
+        478,
+        686,
+        588
+      ]
+    },
+    {
+      "name": "clock_date",
+      "type": "datetime",
+      "box": [
+        277,
+        243,
+        503,
+        276
+      ]
+    }
+  ]
+}

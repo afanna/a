@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "raw_query": "深空中有一座青铜星门，飞船准备进入。星门脉冲变强时光晕外扩，青铜内缘的青蓝反光同步增强，随后一起回落。背光外环保持暗，时钟区亮度稳定。锁屏用动态图",
+  "subject_phrase": "深空中有一座青铜星门 飞船准备进入 星门脉冲变强时光晕外扩 青铜内缘的青蓝反光同步增强 随后一起回落 背光外环保持暗 时钟区亮度稳定 锁屏用动态图",
+  "query_specificity": "explicit_or_expert",
+  "archetype": "speed_cyber_action",
+  "archetype_label": "速度科幻 / 赛博赛车大片",
+  "matched_keywords": [
+    "飞船"
+  ],
+  "creation_mode": "simple",
+  "ask_motion_card": false,
+  "hwt_needs_intent_disambiguation": false,
+  "exclusions": [],
+  "env_capabilities": {
+    "device_profile": "phone",
+    "spec_version": "7.0",
+    "api_version": 5,
+    "has_i2v": true,
+    "i2v_source": "sibling_skill:seedance-video-gen-win"
+  },
+  "lockscreen": {
+    "route": "video_or_ambient",
+    "primary_preset": "video",
+    "director_mode": "cinematic_action",
+    "video_blueprint_id": "cyber_car_launch_v1",
+    "video_duration_sec": 12,
+    "video_prompt_draft": "深空中有一座青铜星门，飞船准备进入。星门脉冲变强时光晕外扩，青铜内缘的青蓝反光同步增强，随后一起回落。背光外环保持暗，时钟区亮度稳定。锁屏用动态图",
+    "fallback_composite": {
+      "route": "depth_dual_layer",
+      "primary_preset": "depth_clock",
+      "oniric_glow": "cyber_neon",
+      "glow_mode": "pulse",
+      "glow_target": "taillight",
+      "overlay_drop": "rain_streak",
+      "overlay_count": 20,
+      "pc_fallback_preset": "light_sweep"
+    },
+    "visual_seed_prompt": "深空中有一座青铜星门，飞船准备进入。星门脉冲变强时光晕外扩，青铜内缘的青蓝反光同步增强，随后一起回落。背光外环保持暗，时钟区亮度稳定。锁屏用动态图",
+    "pc_real_device_verify": false,
+    "reason": "命中大片题材 speed_cyber_action 且环境具备视频能力，自动启用后台分镜视频锁屏"
+  },
+  "home": {
+    "strategy": "static_harmonized",
+    "motion_preset": "none",
+    "downgraded": false,
+    "downgrade_reason": null,
+    "visual_seed_prompt": "深空中有一座青铜星门，飞船准备进入。星门脉冲变强时光晕外扩，青铜内缘的青蓝反光同步增强，随后一起回落。背光外环保持暗，时钟区亮度稳定。锁屏用动态图"
+  },
+  "icon_selection": {
+    "icon_mode": null,
+    "handler": null,
+    "generation_route": null,
+    "source": "scope",
+    "enabled": false
+  },
+  "icon_theme_plan": null,
+  "icon_plan_source": null,
+  "icon_context": null,
+  "icon_suggestion": {
+    "authority": "visual_advice_only",
+    "style_id": "neon_tube_frameless",
+    "icon_template": "floating_neon",
+    "glow_substyle": "hud_reticle",
+    "label": "无底板战术 HUD 屏显",
+    "recommended_route": null,
+    "art_direction": "雨夜霓虹灯管招牌风格，无圆角底板与外框：每个应用图形由细玻璃霓虹灯管弯折勾勒，暖橙主光管配青蓝辅助光管，内部空心不填色，管壁带玻璃高光与柔和辉光外溢在近黑背景上，小尺寸依然一眼可辨。",
+    "subject_material": "细玻璃霓虹灯管（暖橙主光管 + 青蓝点缀光管，管壁玻璃高光与真实辉光衰减，内部空心）",
+    "plate_material": "无底板：不使用圆角方形底板或边框容器，灯管直接悬浮于深黑背景上",
+    "lettering_app_graphical_overrides": {
+      "xiaohongshu": "Do NOT draw Chinese characters or plaque; render a clean bent-tube icon of an open small notebook with a heart emblem at the corner.",
+      "iqiyi": "Do NOT draw lettering or sign board; render one bold open neon play-triangle outline inside a thin circular neon ring.",
+      "traffic12123": "Do NOT draw digits or lettering; render a clean open neon outline of a steering wheel paired with a small card badge.",
+      "vipshop": "Do NOT draw Chinese characters; render a clean open neon outline of a shopping bag with a V-shaped handle."
+    }
+  },
+  "user_facing_summary": "「深空中有一座青铜星门 飞船准备进入 星门脉冲变强时光晕外扩 青铜内缘的青蓝反光同步增强 随后一起回落 背光外环保持暗 时钟区亮度稳定 锁屏用动态图」的推荐方案为 电影感分镜视频锁屏 + 低干扰柔和留白桌面（若配套图标，推荐「无底板战术 HUD 屏显」风格）。",
+  "switch_offers": [
+    "换零视频景深 + 车灯呼吸 + 细雨丝",
+    "换裸眼 3D 破框视差",
+    "改为纯静态高清壁纸"
+  ],
+  "work_notes_patch": {
+    "deviceProfile": "phone",
+    "specVersion": "7.0",
+    "apiVersion": 5,
+    "creationMode": "simple",
+    "querySpecificity": "explicit_or_expert",
+    "directorArchetype": "speed_cyber_action",
+    "wallpaperMotionRoute": "video_or_ambient",
+    "motionPreset": "video",
+    "homeStrategy": "static_harmonized",
+    "recommendedIconStyle": "neon_tube_frameless",
+    "recommendedIconTemplate": "floating_neon",
+    "recommendedGlowSubstyle": "hud_reticle",
+    "askMotionCard": false,
+    "scope": [
+      "lockscreen"
+    ]
+  }
+}

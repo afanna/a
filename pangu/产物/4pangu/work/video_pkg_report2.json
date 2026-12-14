@@ -1,0 +1,63 @@
+{
+  "reused_video": true,
+  "clock_face": {
+    "face": "condensed",
+    "scenes": [
+      "clock_time"
+    ]
+  },
+  "lock_layout": {
+    "date": "calendar",
+    "clock_source": "procedural",
+    "generator_calls": 0,
+    "information": {
+      "style": "editorial",
+      "weather": false,
+      "date_face": "system",
+      "weekday_face": "system",
+      "weekday_language": "system",
+      "weather_face": "palace",
+      "date_glyphs": [],
+      "weekday_glyphs": [],
+      "temperature_glyphs": []
+    },
+    "weather": false,
+    "composition": "editorial",
+    "face": "condensed",
+    "material": "solid",
+    "id": "A",
+    "score": 0.0049,
+    "scenes": {
+      "clock_time": {
+        "ink": "#EFF8FF",
+        "material": "solid"
+      }
+    },
+    "position": {
+      "name": "preset",
+      "offset": [
+        0,
+        0
+      ],
+      "uses_subject_mask": false,
+      "score": 0.0049,
+      "candidates": 7
+    },
+    "candidates": [
+      {
+        "clock_source": "procedural",
+        "composition": "editorial",
+        "face": "condensed",
+        "material": "solid",
+        "id": "A",
+        "score": 0.0049,
+        "scenes": {
+          "clock_time": {
+            "ink": "#EFF8FF",
+            "material": "solid"
+          }
+        }
+      }
+    ]
+  }
+}

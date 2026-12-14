@@ -1,0 +1,14 @@
+{
+  "preview": "D:\\小艺Work工作空间\\20261214145244\\preview\\aod_layout.png",
+  "manifest": "D:\\小艺Work工作空间\\20261214145244\\theme\\aod\\manifest.json",
+  "source": "digit_bg.png",
+  "source_size": [
+    313,
+    313
+  ],
+  "position": 0,
+  "layer_order": "clock-on-top",
+  "layout": "schematic",
+  "device_rendering": false,
+  "note": "系统时间仅为布局示意；不证明真实 AOD 的位置、字号、合成或整屏非黑像素比例达标。"
+}

@@ -1,0 +1,16 @@
+{
+  "width": 1080,
+  "height": 2340,
+  "elements": [
+    {
+      "name": "home_wallpaper",
+      "type": "image",
+      "box": [
+        0,
+        0,
+        1080,
+        2340
+      ]
+    }
+  ]
+}

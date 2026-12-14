@@ -1,0 +1,1303 @@
+{
+  "schema_version": 1,
+  "library_id": "harmonyos_icon_components",
+  "library_version": "2.6.0",
+  "series": [],
+  "assets": [
+    {
+      "id": "materials.flat",
+      "kind": "material",
+      "record": {
+        "id": "materials.flat",
+        "kind": "material",
+        "path": "materials/flat.json",
+        "sha256": "9f52470332195d74107e44822d71c06c55a9290f9edc65062db5fc465174c567",
+        "content_sha256": "fc7ff2396b09b39b8de07d46fafacf0a4c2de62e14b0a47af3ab0eb823251c0b",
+        "metadata_sha256": "a9f28d1b4d4356c548ae1252a30a5f6b1fc939b39e49c2acc00cd9dd9b482365",
+        "version": "2.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "4decef16ad20d2eb14601fb71b8f101ec03f878b1adca1cd45fc968aa56de435"
+      },
+      "defaults": {
+        "materials.default": {
+          "preset": "flat",
+          "description": "Clear planar pigment without raised contours or glossy highlights.",
+          "ai_enabled": false,
+          "texture_strength": 1.0,
+          "texture_scale": 1.0
+        },
+        "materials.subject": {
+          "preset": "flat",
+          "description": "Clear planar pigment without raised contours or glossy highlights.",
+          "ai_enabled": false,
+          "texture_strength": 1.0,
+          "texture_scale": 1.0
+        },
+        "materials.plate": {
+          "preset": "flat",
+          "description": "Clear planar pigment without raised contours or glossy highlights.",
+          "ai_enabled": false,
+          "texture_strength": 1.0,
+          "texture_scale": 1.0
+        },
+        "materials.frame": {
+          "preset": "flat",
+          "description": "Clear planar pigment without raised contours or glossy highlights.",
+          "ai_enabled": false,
+          "texture_strength": 1.0,
+          "texture_scale": 1.0
+        },
+        "materials.decoration": {
+          "preset": "flat",
+          "description": "Clear planar pigment without raised contours or glossy highlights.",
+          "ai_enabled": false,
+          "texture_strength": 1.0,
+          "texture_scale": 1.0
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "materials.default",
+          "materials.subject",
+          "materials.plate",
+          "materials.frame",
+          "materials.decoration"
+        ],
+        "planner_selectable": true,
+        "local_recipe_kind": "flat"
+      },
+      "limitations": []
+    },
+    {
+      "id": "materials.paper",
+      "kind": "material",
+      "record": {
+        "id": "materials.paper",
+        "kind": "material",
+        "path": "materials/paper.json",
+        "sha256": "88f11534ec88945737cc3f933426f985727f5c736752091e35bf631e61aa91d9",
+        "content_sha256": "995acadde1df0fc4f533ed6439c105463701bd9638d3af60dbe815cc498d07f8",
+        "metadata_sha256": "b422ecde86ce62c84f579d4becfe2c8036f1ca9db1fabc948da0164a563158e3",
+        "version": "2.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "5266638561c46ed09771f6b6baec55d890d008cede4a09cb9f864de8322f4a33"
+      },
+      "defaults": {
+        "materials.default": {
+          "preset": "ink",
+          "description": "Restrained ink and mineral pigment absorbed into handmade paper.",
+          "ai_enabled": true,
+          "texture_strength": 0.7,
+          "texture_scale": 1.0
+        },
+        "materials.subject": {
+          "preset": "ink",
+          "description": "Restrained ink and mineral pigment absorbed into handmade paper.",
+          "ai_enabled": true,
+          "texture_strength": 0.7,
+          "texture_scale": 1.0
+        },
+        "materials.plate": {
+          "preset": "ink",
+          "description": "Restrained ink and mineral pigment absorbed into handmade paper.",
+          "ai_enabled": true,
+          "texture_strength": 0.7,
+          "texture_scale": 1.0
+        },
+        "materials.frame": {
+          "preset": "ink",
+          "description": "Restrained ink and mineral pigment absorbed into handmade paper.",
+          "ai_enabled": true,
+          "texture_strength": 0.7,
+          "texture_scale": 1.0
+        },
+        "materials.decoration": {
+          "preset": "ink",
+          "description": "Restrained ink and mineral pigment absorbed into handmade paper.",
+          "ai_enabled": true,
+          "texture_strength": 0.7,
+          "texture_scale": 1.0
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "materials.default",
+          "materials.subject",
+          "materials.plate",
+          "materials.frame",
+          "materials.decoration"
+        ],
+        "planner_selectable": true,
+        "local_recipe_kind": "paper"
+      },
+      "limitations": []
+    },
+    {
+      "id": "materials.plush",
+      "kind": "material",
+      "record": {
+        "id": "materials.plush",
+        "kind": "material",
+        "path": "materials/plush.json",
+        "sha256": "96eb9f88660d4dde509f306498bc1ab349286a9cbd17b4311b4fbd3e0675235a",
+        "content_sha256": "44b14e4e61318752c28e52e8cf1f8429e8a6da882d420851aac23b06d6329e9e",
+        "metadata_sha256": "126dca4c7b2c65e58189ed1b42cef624dd127dc09799a9e49d6f81dcf43f4bc0",
+        "version": "2.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "6dd10e1c5473706db74bf9bed133b757e54f955ba3fd6fc312cbb48f60bdf097"
+      },
+      "defaults": {
+        "materials.default": {
+          "preset": "plush",
+          "description": "Dense soft plush fibers with clear application details and broad gentle lighting.",
+          "ai_enabled": true,
+          "texture_strength": 0.85,
+          "texture_scale": 1.0
+        },
+        "materials.subject": {
+          "preset": "plush",
+          "description": "Dense soft plush fibers with clear application details and broad gentle lighting.",
+          "ai_enabled": true,
+          "texture_strength": 0.85,
+          "texture_scale": 1.0
+        },
+        "materials.plate": {
+          "preset": "plush",
+          "description": "Dense soft plush fibers with clear application details and broad gentle lighting.",
+          "ai_enabled": true,
+          "texture_strength": 0.85,
+          "texture_scale": 1.0
+        },
+        "materials.frame": {
+          "preset": "plush",
+          "description": "Dense soft plush fibers with clear application details and broad gentle lighting.",
+          "ai_enabled": true,
+          "texture_strength": 0.85,
+          "texture_scale": 1.0
+        },
+        "materials.decoration": {
+          "preset": "plush",
+          "description": "Dense soft plush fibers with clear application details and broad gentle lighting.",
+          "ai_enabled": true,
+          "texture_strength": 0.85,
+          "texture_scale": 1.0
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "materials.default",
+          "materials.subject",
+          "materials.plate",
+          "materials.frame",
+          "materials.decoration"
+        ],
+        "planner_selectable": true,
+        "local_recipe_kind": "plush"
+      },
+      "limitations": []
+    },
+    {
+      "id": "materials.satin",
+      "kind": "material",
+      "record": {
+        "id": "materials.satin",
+        "kind": "material",
+        "path": "materials/satin.json",
+        "sha256": "d57326d17d5b0b58916ac3a66b3055662609f79f57b3be64805188ae61928d18",
+        "content_sha256": "ef1f19382f99d2c4658af56cd36cd730ae0f16e632f4c1261a32a93c676f6645",
+        "metadata_sha256": "bb0b78df106ce3ffd36ef3bf085c8798ecefae280b7d45cd48de0d05bc74013b",
+        "version": "2.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "848bfab12920028f628b143a001552dac51af9af3bd8413372905e37b2bae560"
+      },
+      "defaults": {
+        "materials.default": {
+          "preset": "soft",
+          "description": "Coherent restrained satin surface with legible application details.",
+          "ai_enabled": true,
+          "texture_strength": 1.0,
+          "texture_scale": 1.0
+        },
+        "materials.subject": {
+          "preset": "soft",
+          "description": "Coherent restrained satin surface with legible application details.",
+          "ai_enabled": true,
+          "texture_strength": 1.0,
+          "texture_scale": 1.0
+        },
+        "materials.plate": {
+          "preset": "soft",
+          "description": "Coherent restrained satin surface with legible application details.",
+          "ai_enabled": true,
+          "texture_strength": 1.0,
+          "texture_scale": 1.0
+        },
+        "materials.frame": {
+          "preset": "soft",
+          "description": "Coherent restrained satin surface with legible application details.",
+          "ai_enabled": true,
+          "texture_strength": 1.0,
+          "texture_scale": 1.0
+        },
+        "materials.decoration": {
+          "preset": "soft",
+          "description": "Coherent restrained satin surface with legible application details.",
+          "ai_enabled": true,
+          "texture_strength": 1.0,
+          "texture_scale": 1.0
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "materials.default",
+          "materials.subject",
+          "materials.plate",
+          "materials.frame",
+          "materials.decoration"
+        ],
+        "planner_selectable": true,
+        "local_recipe_kind": "satin"
+      },
+      "limitations": []
+    },
+    {
+      "id": "materials.sculpted",
+      "kind": "material",
+      "record": {
+        "id": "materials.sculpted",
+        "kind": "material",
+        "path": "materials/satin.json",
+        "sha256": "d57326d17d5b0b58916ac3a66b3055662609f79f57b3be64805188ae61928d18",
+        "content_sha256": "6dc75a862c72f342282360b237dde1980ebc7fd7abfea72c56c4ce3d58b41163",
+        "metadata_sha256": "a9fd531922d3dab805a6ff77416f4a8bce9bfb356f58999f6dd79bfd61feb95c",
+        "version": "1.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "b5535f79d3e4df94b58a28326134be5d780ac0bd4502b6ca45ee22e082ed6aef"
+      },
+      "defaults": {
+        "materials.default": {
+          "preset": "sculpted",
+          "description": "Refined ceramic or satin surface with soft studio reflections.",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "materials.subject": {
+          "preset": "sculpted",
+          "description": "Refined ceramic or satin surface with soft studio reflections.",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "materials.plate": {
+          "preset": "sculpted",
+          "description": "Refined ceramic or satin surface with soft studio reflections.",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "materials.frame": {
+          "preset": "sculpted",
+          "description": "Refined ceramic or satin surface with soft studio reflections.",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "materials.decoration": {
+          "preset": "sculpted",
+          "description": "Refined ceramic or satin surface with soft studio reflections.",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "materials.default",
+          "materials.subject",
+          "materials.plate",
+          "materials.frame",
+          "materials.decoration"
+        ],
+        "planner_selectable": true,
+        "local_recipe_kind": "satin"
+      },
+      "limitations": [
+        "本地使用现有 satin 配方近似所述表面；不提供新的几何或物理渲染能力。"
+      ]
+    },
+    {
+      "id": "materials.tech",
+      "kind": "material",
+      "record": {
+        "id": "materials.tech",
+        "kind": "material",
+        "path": "materials/satin.json",
+        "sha256": "d57326d17d5b0b58916ac3a66b3055662609f79f57b3be64805188ae61928d18",
+        "content_sha256": "6e327cd3307200fead0079a61df36c7708fd72eb92da99daf79b8ced0ca06168",
+        "metadata_sha256": "e93c7cae7386a2af954704ed6b7d99a286a9966747f7588553af74de7366cc82",
+        "version": "1.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "1d4df09cf9076d1940b606cd4de0d973a6f36cf4e45f814386ed347a03bd89c3"
+      },
+      "defaults": {
+        "materials.default": {
+          "preset": "tech",
+          "description": "Refined coated metal with controlled contemporary reflections.",
+          "ai_enabled": true,
+          "texture_strength": 0.75,
+          "texture_scale": 1.0
+        },
+        "materials.subject": {
+          "preset": "tech",
+          "description": "Refined coated metal with controlled contemporary reflections.",
+          "ai_enabled": true,
+          "texture_strength": 0.75,
+          "texture_scale": 1.0
+        },
+        "materials.plate": {
+          "preset": "tech",
+          "description": "Refined coated metal with controlled contemporary reflections.",
+          "ai_enabled": true,
+          "texture_strength": 0.75,
+          "texture_scale": 1.0
+        },
+        "materials.frame": {
+          "preset": "tech",
+          "description": "Refined coated metal with controlled contemporary reflections.",
+          "ai_enabled": true,
+          "texture_strength": 0.75,
+          "texture_scale": 1.0
+        },
+        "materials.decoration": {
+          "preset": "tech",
+          "description": "Refined coated metal with controlled contemporary reflections.",
+          "ai_enabled": true,
+          "texture_strength": 0.75,
+          "texture_scale": 1.0
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "materials.default",
+          "materials.subject",
+          "materials.plate",
+          "materials.frame",
+          "materials.decoration"
+        ],
+        "planner_selectable": true,
+        "local_recipe_kind": "satin"
+      },
+      "limitations": [
+        "本地使用现有 satin 配方近似所述表面；不提供新的几何或物理渲染能力。"
+      ]
+    },
+    {
+      "id": "materials.toy",
+      "kind": "material",
+      "record": {
+        "id": "materials.toy",
+        "kind": "material",
+        "path": "materials/satin.json",
+        "sha256": "d57326d17d5b0b58916ac3a66b3055662609f79f57b3be64805188ae61928d18",
+        "content_sha256": "6cb12df2ea180e20b5158d6339309e2b36a1f1a3c78097fefb93be0c44846f1e",
+        "metadata_sha256": "12541f2869d937025ce750663adbaae0f06e6b0b1ebd4ed73968558391f1cc50",
+        "version": "1.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "e37a9289736a94a429c37c15911f7507947734eafe7561736c342ad0bf0bd772"
+      },
+      "defaults": {
+        "materials.default": {
+          "preset": "toy",
+          "description": "Fine matte soft vinyl with rounded collectible parts and gentle broad highlights.",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "materials.subject": {
+          "preset": "toy",
+          "description": "Fine matte soft vinyl with rounded collectible parts and gentle broad highlights.",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "materials.plate": {
+          "preset": "toy",
+          "description": "Fine matte soft vinyl with rounded collectible parts and gentle broad highlights.",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "materials.frame": {
+          "preset": "toy",
+          "description": "Fine matte soft vinyl with rounded collectible parts and gentle broad highlights.",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "materials.decoration": {
+          "preset": "toy",
+          "description": "Fine matte soft vinyl with rounded collectible parts and gentle broad highlights.",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "materials.default",
+          "materials.subject",
+          "materials.plate",
+          "materials.frame",
+          "materials.decoration"
+        ],
+        "planner_selectable": true,
+        "local_recipe_kind": "satin"
+      },
+      "limitations": [
+        "本地使用现有 satin 配方近似所述表面；不提供新的几何或物理渲染能力。"
+      ]
+    }
+  ],
+  "parameter_schema": {
+    "subject": {
+      "source_strategy": {
+        "type": "enum",
+        "values": [
+          "auto",
+          "material_regions",
+          "native_full",
+          "native_foreground",
+          "native_layered"
+        ]
+      },
+      "render": {
+        "type": "enum",
+        "values": [
+          "filled",
+          "line"
+        ]
+      },
+      "scale": {
+        "type": "number",
+        "minimum": 0.5,
+        "maximum": 1.25
+      },
+      "offset": {
+        "type": "vector",
+        "minimum": -0.2,
+        "maximum": 0.2
+      },
+      "preserve_aspect": {
+        "type": "boolean"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "material": {
+      "description": {
+        "type": "text"
+      },
+      "ai_enabled": {
+        "type": "boolean"
+      },
+      "texture_strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "texture_scale": {
+        "type": "number",
+        "minimum": 0.5,
+        "maximum": 2
+      }
+    },
+    "plate": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "inset": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.4
+      },
+      "radius": {
+        "type": "number",
+        "minimum": 0.04,
+        "maximum": 0.5
+      },
+      "color": {
+        "type": "color"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "variant": {
+        "type": "enum",
+        "values": [
+          "auto",
+          "dark",
+          "light"
+        ]
+      },
+      "border": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "width_ratio": {
+          "type": "number",
+          "minimum": 0.0001,
+          "maximum": 0.1
+        },
+        "color": {
+          "type": "color"
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "glass": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "center_alpha": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "edge_alpha": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "rim_opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "frame": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "width_ratio": {
+        "type": "number",
+        "minimum": 0.0001,
+        "maximum": 0.1
+      },
+      "color": {
+        "type": "color"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "inset": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.4
+      },
+      "radius": {
+        "type": "number",
+        "minimum": 0.04,
+        "maximum": 0.5
+      }
+    },
+    "lighting": {
+      "direction": {
+        "type": "vector",
+        "minimum": -1000000,
+        "maximum": 1000000
+      },
+      "volume_mode": {
+        "type": "enum",
+        "values": [
+          "flat",
+          "soft",
+          "puff",
+          "chamfer",
+          "sculpted"
+        ]
+      },
+      "volume_strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "bevel_strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "specular_strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "shadow": {
+      "cast": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "color": {
+          "type": "color"
+        },
+        "blur_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.2
+        },
+        "offset_ratio": {
+          "type": "vector",
+          "minimum": -0.2,
+          "maximum": 0.2
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "contact": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "glow": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "target": {
+        "type": "enum",
+        "values": [
+          "subject",
+          "line",
+          "frame",
+          "plate"
+        ]
+      },
+      "color": {
+        "type": "color"
+      },
+      "strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "inner_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.1
+      },
+      "outer_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.2
+      }
+    },
+    "decoration": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "attach_to": {
+        "type": "enum",
+        "values": [
+          "plate",
+          "independent"
+        ]
+      },
+      "positions": {
+        "type": "list_enum",
+        "values": [
+          "top_left",
+          "top_right",
+          "bottom_left",
+          "bottom_right"
+        ]
+      },
+      "peripheral_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.5
+      },
+      "strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "protect_center": {
+        "type": "boolean"
+      },
+      "protect_padding_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.2
+      }
+    },
+    "mask": {
+      "mask_scale": {
+        "type": "number",
+        "minimum": 0.45,
+        "maximum": 0.9
+      },
+      "inherit_plate": {
+        "type": "boolean"
+      },
+      "inherit_frame": {
+        "type": "boolean"
+      },
+      "protect_center": {
+        "type": "boolean"
+      }
+    },
+    "application_subject": {
+      "source_strategy": {
+        "type": "enum",
+        "values": [
+          "auto",
+          "material_regions",
+          "native_full",
+          "native_foreground",
+          "native_layered"
+        ]
+      },
+      "scale": {
+        "type": "number",
+        "minimum": 0.5,
+        "maximum": 1.25
+      },
+      "offset": {
+        "type": "vector",
+        "minimum": -0.2,
+        "maximum": 0.2
+      },
+      "preserve_aspect": {
+        "type": "boolean"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    }
+  },
+  "adjustment_schema": {
+    "subject": {
+      "source_strategy": {
+        "type": "enum",
+        "values": [
+          "auto",
+          "material_regions",
+          "native_full",
+          "native_foreground",
+          "native_layered"
+        ]
+      },
+      "render": {
+        "type": "enum",
+        "values": [
+          "filled",
+          "line"
+        ]
+      },
+      "scale": {
+        "type": "number",
+        "minimum": 0.5,
+        "maximum": 1.25
+      },
+      "offset": {
+        "type": "vector",
+        "minimum": -0.2,
+        "maximum": 0.2
+      },
+      "preserve_aspect": {
+        "type": "boolean"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "line": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "width_ratio": {
+        "type": "number",
+        "minimum": 0.0001,
+        "maximum": 0.1
+      },
+      "color": {
+        "type": "color"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "secondary_color": {
+        "type": "color"
+      }
+    },
+    "outline": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "width_ratio": {
+        "type": "number",
+        "minimum": 0.0001,
+        "maximum": 0.1
+      },
+      "color": {
+        "type": "color"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "plate": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "inset": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.4
+      },
+      "radius": {
+        "type": "number",
+        "minimum": 0.04,
+        "maximum": 0.5
+      },
+      "color": {
+        "type": "color"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "variant": {
+        "type": "enum",
+        "values": [
+          "auto",
+          "dark",
+          "light"
+        ]
+      },
+      "border": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "width_ratio": {
+          "type": "number",
+          "minimum": 0.0001,
+          "maximum": 0.1
+        },
+        "color": {
+          "type": "color"
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "glass": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "center_alpha": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "edge_alpha": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "rim_opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "frame": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "width_ratio": {
+        "type": "number",
+        "minimum": 0.0001,
+        "maximum": 0.1
+      },
+      "color": {
+        "type": "color"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "inset": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.4
+      },
+      "radius": {
+        "type": "number",
+        "minimum": 0.04,
+        "maximum": 0.5
+      }
+    },
+    "materials": {
+      "default": {
+        "description": {
+          "type": "text"
+        },
+        "ai_enabled": {
+          "type": "boolean"
+        },
+        "texture_strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "texture_scale": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        }
+      },
+      "subject": {
+        "description": {
+          "type": "text"
+        },
+        "ai_enabled": {
+          "type": "boolean"
+        },
+        "texture_strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "texture_scale": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        }
+      },
+      "plate": {
+        "description": {
+          "type": "text"
+        },
+        "ai_enabled": {
+          "type": "boolean"
+        },
+        "texture_strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "texture_scale": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        }
+      },
+      "frame": {
+        "description": {
+          "type": "text"
+        },
+        "ai_enabled": {
+          "type": "boolean"
+        },
+        "texture_strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "texture_scale": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        }
+      },
+      "decoration": {
+        "description": {
+          "type": "text"
+        },
+        "ai_enabled": {
+          "type": "boolean"
+        },
+        "texture_strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "texture_scale": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        }
+      }
+    },
+    "colors": {
+      "palette": {
+        "plate": {
+          "type": "color"
+        },
+        "body": {
+          "type": "color"
+        },
+        "secondary": {
+          "type": "color"
+        },
+        "accent": {
+          "type": "color"
+        },
+        "ink": {
+          "type": "color"
+        }
+      },
+      "brand_retention": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "preserve_identity_regions": {
+        "type": "boolean"
+      },
+      "protected_roles": {
+        "type": "list_enum",
+        "values": [
+          "plate",
+          "body",
+          "secondary",
+          "accent",
+          "ink"
+        ]
+      },
+      "native_treatment": {
+        "type": "enum",
+        "values": [
+          "auto",
+          "preserve",
+          "harmonize"
+        ]
+      },
+      "native_backdrop_color": {
+        "type": "color"
+      }
+    },
+    "lighting": {
+      "direction": {
+        "type": "vector",
+        "minimum": -1000000,
+        "maximum": 1000000
+      },
+      "volume_mode": {
+        "type": "enum",
+        "values": [
+          "flat",
+          "soft",
+          "puff",
+          "chamfer",
+          "sculpted"
+        ]
+      },
+      "volume_strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "bevel_strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "specular_strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "shadow": {
+      "cast": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "color": {
+          "type": "color"
+        },
+        "blur_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.2
+        },
+        "offset_ratio": {
+          "type": "vector",
+          "minimum": -0.2,
+          "maximum": 0.2
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "contact": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "glow": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "target": {
+        "type": "enum",
+        "values": [
+          "subject",
+          "line",
+          "frame",
+          "plate"
+        ]
+      },
+      "color": {
+        "type": "color"
+      },
+      "strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "inner_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.1
+      },
+      "outer_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.2
+      }
+    },
+    "decoration": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "attach_to": {
+        "type": "enum",
+        "values": [
+          "plate",
+          "independent"
+        ]
+      },
+      "positions": {
+        "type": "list_enum",
+        "values": [
+          "top_left",
+          "top_right",
+          "bottom_left",
+          "bottom_right"
+        ]
+      },
+      "peripheral_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.5
+      },
+      "strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "protect_center": {
+        "type": "boolean"
+      },
+      "protect_padding_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.2
+      }
+    }
+  },
+  "selection_bound_parameters": {
+    "material": [
+      "preset"
+    ],
+    "glow": [
+      "preset"
+    ],
+    "plate": [
+      "shape"
+    ],
+    "frame": [
+      "shape"
+    ]
+  },
+  "rules": [
+    "Only exact registered IDs are selectable.",
+    "Defaults modify only their declared target; references are bound by the compiler.",
+    "Subject choices must match the application identity and selected series.",
+    "Legacy shadow recipe assets are inventory-only; select registered effect resources."
+  ]
+}

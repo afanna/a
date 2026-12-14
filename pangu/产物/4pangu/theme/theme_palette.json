@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "style_id": "natural_balanced",
+  "style_label": "中性真实光影基线（纯 OKLCH 动态）",
+  "style_anchor_applied": false,
+  "anchor_weight": 0.0,
+  "sources": {
+    "lock_base": "D:\\小艺Work工作空间\\20261214145244\\assets\\raw\\20261214_150842_641_XJ_generated_fit.jpg"
+  },
+  "overall_tone": "dark",
+  "theme_colors": {
+    "ambient": "#040509",
+    "primary": "#040509",
+    "accent": "#C16F10"
+  },
+  "zones": {
+    "lock_clock": {
+      "box_ratio": [
+        0.1,
+        0.07,
+        0.9,
+        0.28
+      ],
+      "luma_mean": 0.0009,
+      "luma_p15": 0.0005,
+      "luma_p85": 0.0013,
+      "bg_tone": "dark",
+      "needs_scrim": false,
+      "scrim_applied": false,
+      "scrim_alpha": 0.0,
+      "scrim_color": null,
+      "raw_backup": null
+    },
+    "home_icons": {
+      "box_ratio": [
+        0.06,
+        0.12,
+        0.94,
+        0.8
+      ],
+      "luma_mean": 0.0404,
+      "oklch_L_mean": 0.2583,
+      "bg_tone": "dark",
+      "sampled_from": "D:\\小艺Work工作空间\\20261214145244\\assets\\raw\\20261214_150842_641_XJ_generated_fit.jpg"
+    }
+  },
+  "clock": {
+    "time_color": "#C3CBD7",
+    "date_color": "#C4CADB",
+    "polarity": "light",
+    "contrast_p10": 12.47,
+    "contrast_mean": 12.61,
+    "low3_ratio": 0.0,
+    "date_contrast_p10": 12.45
+  },
+  "icons": {
+    "recommended_mode": "duotone",
+    "recommended": {
+      "mode": "duotone",
+      "primary": "#374160",
+      "plate": "#374160",
+      "body": "#EDF1FF",
+      "accent": "#FFBA7F"
+    },
+    "duotone": {
+      "mode": "duotone",
+      "primary": "#374160",
+      "plate": "#374160",
+      "body": "#EDF1FF",
+      "accent": "#FFBA7F"
+    },
+    "semantic": {
+      "mode": "semantic",
+      "primary": "#576283",
+      "communication": "#3A6D6C",
+      "productivity": "#576283",
+      "media": "#7F594C",
+      "life": "#42697E",
+      "system": "#715978"
+    }
+  },
+  "pc_icons": {
+    "plate_base_color": "#374160",
+    "glyph_ink": "#EDF1FF",
+    "glyph_ink_light": "#CDD0DC",
+    "accent": "#FFBA7F",
+    "primary": "#374160",
+    "secondary": "#62687C",
+    "shadow_color": "#151A2A",
+    "dark_ink": "#1F2329"
+  },
+  "effects": {
+    "tint": "#A2A4AA",
+    "highlight": "#FFBA7F"
+  },
+  "aod": {
+    "time_color": "#EDF1FF",
+    "accent": "#F8B379"
+  }
+}

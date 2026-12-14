@@ -1,0 +1,79 @@
+{
+ "schema_version": 3,
+ "icon_mode": "standard",
+ "target_profile": "huawei_icon93_2026",
+ "plan": {
+  "plan_version": 1,
+  "selections": {
+   "subject_series": "classic",
+   "materials": {
+    "default": "materials.sculpted",
+    "subject": "materials.tech"
+   },
+   "plate": "bases.squircle",
+   "frame": "bases.squircle",
+   "decoration": "decorations.none",
+   "mask": "masks.circle",
+   "effects": {
+    "lighting": "effects.lighting.sculpted",
+    "shadow": "effects.shadow.soft",
+    "glow": "effects.glow.none"
+   }
+  },
+  "layers": {
+   "plate": true,
+   "frame": false,
+   "decoration": false,
+   "glow": false,
+   "line": false,
+   "outline": true,
+   "shadow_cast": true,
+   "shadow_contact": false
+  },
+  "adjustments": {
+   "colors": {
+    "palette": {
+     "body": "#E8C89A",
+     "secondary": "#4EF2FF",
+     "accent": "#B87333",
+     "plate": "#0B0D11"
+    }
+   },
+   "materials": {
+    "subject": {
+     "description": "古旧青铜表面带铸纹刻槽与金属拉丝，内缘青蓝冷光",
+     "texture_strength": 0.8
+    }
+   }
+  },
+  "user_overrides": {
+   "selections": {
+    "subject_series": "classic"
+   },
+   "layers": {
+    "plate": true,
+    "glow": true
+   },
+   "adjustments": {
+    "colors": {
+     "brand_retention": 0.75
+    }
+   }
+  },
+  "visual_suggestions": [
+   "sculpted_plate"
+  ],
+  "reason": "青铜星门主题：青铜质感主体/深色底板/青蓝 HUD.edge 光晕。"
+ },
+ "context": {
+  "art_direction": "青铜星门：古旧青铜主体与青蓝内缘反光，深黑深空底板，图标图形保持应用可辨识。"
+ },
+ "applications": {
+  "extra": [],
+  "overrides": {}
+ },
+ "other_icons": {
+  "enabled": true,
+  "mask_scale": 0.6
+ }
+}

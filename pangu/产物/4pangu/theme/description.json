@@ -1,0 +1,9 @@
+{
+ "id": "bronze_stargate_0001",
+ "title": "$t:common_description_title",
+ "description": "$t:common_description_description",
+ "origin": "HarmonyOS Theme Studio",
+ "specVersion": "7.0",
+ "apiVersion": 5,
+ "version": "1.0.0"
+}

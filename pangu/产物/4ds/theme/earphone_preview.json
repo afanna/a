@@ -1,0 +1,24 @@
+{
+  "device_profile": "phone",
+  "inputs": {
+    "home/base/resources/home_wallpaper_0.jpg": "b0fc5587a200b3af281f29ef5d7cb8e90be0537ad56699c76a3edbb5f68da23c",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/base/element/config.json": "18d699616d3018cc795995dabbd6f5267a63c6d2b654cb0396905d46645d1c61",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/base/media/wt_earphone_glasses.png": "04451f6755afc9de1021412b11915b8f9385531311e08ea94c06d4a678cc905f",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/base/media/wt_earphone_headphones.png": "94056f66a196ba3072a65e46152ea1600236ff5162e54a37c3e83cc49f5e5b1a",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/base/media/wt_earphone_neckband.png": "78ddd942ad9d805bb0f472764c18c014478a3a3212de4327abf125e24d6558ed",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/base/media/wt_earphone_tws.png": "17b9ca8f37307aa390e0a1ce2e822d55148ec802038a65a444d80bc4729a6b08",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/dark/element/config.json": "18d699616d3018cc795995dabbd6f5267a63c6d2b654cb0396905d46645d1c61",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/dark/media/wt_earphone_glasses.png": "2c0090f8f5ed42642bf799c0c79d2fd1272e2df7fd9b9644b7115c0f182342bf",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/dark/media/wt_earphone_headphones.png": "9817210b3a24ebf18bb89744aee035a8fc52ea72bdb4df955b555670e70e00c4",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/dark/media/wt_earphone_neckband.png": "0f7b109011442e11812efb675ad879059b1f19cefcc6eb4bc6f012bbe032d51c",
+    "skin/com.huawei.hmos.audioaccessorymanager/entry/dark/media/wt_earphone_tws.png": "fb7189166b8ec4abc5bbcc594b96f4d67f446f28724f2cd06bf22aac0386f154"
+  },
+  "previews": {
+    "preview_work/earphone/glasses.jpg": "fca55e25e633e60da67205042b9ab2fa93a6e85e887b101b00edf8956ce3a255",
+    "preview_work/earphone/headphones.jpg": "399ae212fc9a74347d4ec187a1fb89d33666225a70cbdb33934b1e5200ac9987",
+    "preview_work/earphone/neckband.jpg": "80027db9bd4eae43f9f6666821f4eb0b0cc18c889cbc0332d9e62a96f4969fcd",
+    "preview_work/earphone/overview.png": "98f6f4317bcad8907f179a51adda9224d59ede6787d337d0fbd96b1ddb699fea",
+    "preview_work/earphone/tws.jpg": "2399c8110df43179610706d099d51d56bbb17843781cf2ae544cd529d6500953"
+  },
+  "schema": 1
+}

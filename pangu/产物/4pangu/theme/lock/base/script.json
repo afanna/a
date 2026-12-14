@@ -1,0 +1,121 @@
+{
+  "nodeName": "Lockscreen",
+  "attributes": {
+    "screenWidth": "1080",
+    "frameRate": "60",
+    "vibrate": "false"
+  },
+  "childNodes": [
+    {
+      "nodeName": "Image",
+      "attributes": {
+        "name": "video_first_frame",
+        "x": "0",
+        "y": "0",
+        "w": "#screen_width",
+        "h": "#screen_height",
+        "scaleType": "center_crop",
+        "isBackground": "true",
+        "src": "lock_first_frame.jpg",
+        "visibility": "ne(#bg_vid.state,3)"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Video",
+      "attributes": {
+        "name": "bg_vid",
+        "x": "0",
+        "y": "0",
+        "w": "#screen_width",
+        "h": "#screen_height",
+        "src": "lock_loop.mp4",
+        "defaultBitmap": "lock_first_frame.jpg",
+        "play": "true",
+        "sound": "0.0",
+        "looping": "true",
+        "scaleType": "center_crop",
+        "isBackground": "true"
+      },
+      "childNodes": []
+    },
+    {
+      "nodeName": "Group",
+      "attributes": {
+        "name": "lock_entry_clock"
+      },
+      "childNodes": [
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "layout_clock_hour1",
+            "x": "95",
+            "y": "312",
+            "width": "190",
+            "height": "276",
+            "scaleType": "fill",
+            "srcid": "#system.time.hour1",
+            "src": "clock_art_01e75b4f95ad8d79_190x276/digit.png"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "layout_clock_hour2",
+            "x": "295",
+            "y": "312",
+            "width": "190",
+            "height": "276",
+            "scaleType": "fill",
+            "srcid": "#system.time.hour2",
+            "src": "clock_art_01e75b4f95ad8d79_190x276/digit.png"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "layout_clock_min1",
+            "x": "524",
+            "y": "478",
+            "width": "76",
+            "height": "110",
+            "scaleType": "fill",
+            "srcid": "#system.time.min1",
+            "src": "clock_art_01e75b4f95ad8d79_190x276/digit.png"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "Image",
+          "attributes": {
+            "name": "layout_clock_min2",
+            "x": "610",
+            "y": "478",
+            "width": "76",
+            "height": "110",
+            "scaleType": "fill",
+            "srcid": "#system.time.min2",
+            "src": "clock_art_01e75b4f95ad8d79_190x276/digit.png"
+          },
+          "childNodes": []
+        },
+        {
+          "nodeName": "DateTime",
+          "attributes": {
+            "name": "clock_date",
+            "x": "390",
+            "y": "243",
+            "size": "36",
+            "align": "center",
+            "color": "#FFFFFF",
+            "width": "346",
+            "format": "MM/dd  EEEE"
+          },
+          "childNodes": []
+        }
+      ]
+    }
+  ]
+}

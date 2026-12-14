@@ -1,0 +1,49 @@
+{
+  "src": "D:\\小艺Work工作空间\\20261214091926\\theme",
+  "build_dir": "D:\\小艺Work工作空间\\20261214091926\\theme\\build\\青铜星门",
+  "out": "D:\\小艺Work工作空间\\20261214091926\\theme\\build\\青铜星门.hwt",
+  "forms": [
+    "lock",
+    "home",
+    "icons",
+    "skin",
+    "aod"
+  ],
+  "profile": "phone",
+  "pc_land_resources": [],
+  "copied_files": 273,
+  "aigc": {
+    "script": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\skills\\aigc-marker-win\\scripts\\main.py",
+    "total": 231,
+    "ok": 231,
+    "failed": 0,
+    "errors": [],
+    "workers": 8,
+    "marked_backdrop_sha256": {
+      "home/base/resources/home_wallpaper_0.jpg": "b0fc5587a200b3af281f29ef5d7cb8e90be0537ad56699c76a3edbb5f68da23c",
+      "lock/base/resources/halo_glow.png": "98993542418405c9e0875ae10c70bea51a17c77989c8f7114b96a42acdbd9488",
+      "lock/base/resources/lock_wallpaper_0.jpg": "35e87969cf647573658443400652ff0b27f2d24b669207ae8852b4704e6001ee",
+      "lock/base/resources/rim_glow.png": "f188831b8286d41311ff9b40ca579fa09d586d6ab3beed24d43eeb94350c324a"
+    },
+    "duration_s": 12.46,
+    "enabled": true
+  },
+  "gate": {
+    "skipped": false,
+    "returncode": 0,
+    "log": "D:\\小艺Work工作空间\\20261214091926\\theme\\build\\青铜星门_gate.log",
+    "json": "D:\\小艺Work工作空间\\20261214091926\\work\\gate_pack.json",
+    "tail": [
+      "GATE_FALLBACK_BACKGROUND 512x512 source=mobile-icons/1",
+      "GATE_PROFILE phone wallpaper=1440x3120 icon=256x256",
+      "WARN L07  home/base/resources/home_wallpaper_0.jpg: 桌面存在连续 52% 高度的无内容空白带，确认是否为图标留白",
+      "RESULT: FAIL=0 WARN=1；自动检查通过"
+    ]
+  },
+  "pack": {
+    "skipped": false,
+    "returncode": 0,
+    "size_bytes": 49839690
+  },
+  "duration_s": 18.76
+}

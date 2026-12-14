@@ -1,0 +1,1279 @@
+{
+  "schema_version": 1,
+  "library_id": "harmonyos_icon_components",
+  "library_version": "2.6.0",
+  "series": [],
+  "assets": [
+    {
+      "id": "effects.glow.astral_rune",
+      "kind": "effect",
+      "record": {
+        "id": "effects.glow.astral_rune",
+        "kind": "effect",
+        "path": "effects/glow/astral_rune.json",
+        "sha256": "74a16bb042ade66cdfafc450d8169975c2a879cc4120299951d012f4711ef9c4",
+        "content_sha256": "8d0b5b48b530a92ff96eb35123acbf9f0b2efe41b196fe603aac0782dd44dc8b",
+        "metadata_sha256": "85020979df671a051981e3afcc49d44044f210e071a17922c18f3565d7345f87",
+        "version": "1.0.0",
+        "target": "glow",
+        "planning_version": "1.0.0",
+        "defaults_digest": "8362c5f9d032b8416a78ff1bad48f0397fee813cb3e649e9261e5fa57c2f561a"
+      },
+      "defaults": {
+        "effects.glow": {
+          "enabled": true,
+          "target": "subject",
+          "color": "#4ef2ff",
+          "strength": 0.6,
+          "inner_ratio": 0.006,
+          "outer_ratio": 0.035,
+          "preset": "astral_rune"
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "effects.glow"
+        ],
+        "planner_selectable": true,
+        "target": "glow"
+      },
+      "limitations": [
+        "仅绑定现有渲染器参数；效果强度仍需结合实际主体和壁纸检查。"
+      ]
+    },
+    {
+      "id": "effects.glow.hud_reticle",
+      "kind": "effect",
+      "record": {
+        "id": "effects.glow.hud_reticle",
+        "kind": "effect",
+        "path": "effects/glow/hud_reticle.json",
+        "sha256": "70af547a707adace45a089a45354dfbde4a3cb76953a3a669ee73ad9f1492611",
+        "content_sha256": "f12bd7f05de03af23b1466b46781ff6cbf5ecd148a2dd6831c9a1a115f43e330",
+        "metadata_sha256": "dfd02f43da03b2f888a11a7c9750c5b7a8a586e4a7162080354328e2ec452422",
+        "version": "1.0.0",
+        "target": "glow",
+        "planning_version": "1.0.0",
+        "defaults_digest": "1aa0a417c8477d04a42cec42b0ed3ab6ac30db77ff0cf7836455658b582d8ed5"
+      },
+      "defaults": {
+        "effects.glow": {
+          "enabled": true,
+          "target": "subject",
+          "color": "#4ef2ff",
+          "strength": 0.6,
+          "inner_ratio": 0.006,
+          "outer_ratio": 0.035,
+          "preset": "hud_reticle"
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "effects.glow"
+        ],
+        "planner_selectable": true,
+        "target": "glow"
+      },
+      "limitations": [
+        "仅绑定现有渲染器参数；效果强度仍需结合实际主体和壁纸检查。"
+      ]
+    },
+    {
+      "id": "effects.glow.neon_tube",
+      "kind": "effect",
+      "record": {
+        "id": "effects.glow.neon_tube",
+        "kind": "effect",
+        "path": "effects/glow/neon_tube.json",
+        "sha256": "6b1a4270d506c201553fb13a71488b099b7ba9d202cdf65bd4c93b80aa6b7db1",
+        "content_sha256": "c01837331880ae9fd53877591e1c0d4f56ed5f89f364e1b3d82f9424ba609276",
+        "metadata_sha256": "24c866ceec8e9ff4b0382f3341c2a89fc420ca0dac69346b47d1851319fe1ee4",
+        "version": "1.0.0",
+        "target": "glow",
+        "planning_version": "1.0.0",
+        "defaults_digest": "2d8dfee9c95267826bf76176d557ae61f187671721af213e3b0b889663cc87e8"
+      },
+      "defaults": {
+        "effects.glow": {
+          "enabled": true,
+          "target": "subject",
+          "color": "#4ef2ff",
+          "strength": 0.6,
+          "inner_ratio": 0.006,
+          "outer_ratio": 0.035,
+          "preset": "neon_tube"
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "effects.glow"
+        ],
+        "planner_selectable": true,
+        "target": "glow"
+      },
+      "limitations": [
+        "仅绑定现有渲染器参数；效果强度仍需结合实际主体和壁纸检查。"
+      ]
+    },
+    {
+      "id": "effects.glow.none",
+      "kind": "effect",
+      "record": {
+        "id": "effects.glow.none",
+        "kind": "effect",
+        "path": "effects/glow/none.json",
+        "sha256": "ec712fd8562493225854514fb50123dad57a212d27c2da6495f2521cfa3bcc11",
+        "content_sha256": "7bfbc5092ca5356c8ac5d300fc25a5f666c5499ed0b29b4921c7fb271d048d8b",
+        "metadata_sha256": "96b19e8cf6e316eb5a271e9966a82eb885f39254a307246538b2333fc642b99a",
+        "version": "1.0.0",
+        "target": "glow",
+        "planning_version": "1.0.0",
+        "defaults_digest": "87d31ced396878ff01251cff9ba93ab79c194969701cd8c059df2ce31672e985"
+      },
+      "defaults": {
+        "effects.glow": {
+          "enabled": false,
+          "target": "subject",
+          "color": "#4ef2ff",
+          "strength": 0.0,
+          "inner_ratio": 0.006,
+          "outer_ratio": 0.035,
+          "preset": "neon_tube"
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "effects.glow"
+        ],
+        "planner_selectable": true,
+        "target": "glow"
+      },
+      "limitations": [
+        "仅绑定现有渲染器参数；效果强度仍需结合实际主体和壁纸检查。"
+      ]
+    },
+    {
+      "id": "effects.lighting.chamfer",
+      "kind": "effect",
+      "record": {
+        "id": "effects.lighting.chamfer",
+        "kind": "effect",
+        "path": "effects/lighting/chamfer.json",
+        "sha256": "94ac47cca6d02f49263122bba3319a72a15fc704c505e4e4ba7bc72739018627",
+        "content_sha256": "047bba585ecb5b452bb10c9439d76f1de06a49bfbc05014d438c9f82ccd700ab",
+        "metadata_sha256": "a58f19615d93098a4fb69f1d39970d3e5503e94616109abb1f0c7c014eb1953c",
+        "version": "1.0.0",
+        "target": "lighting",
+        "planning_version": "1.0.0",
+        "defaults_digest": "71d017e00879cd8e80a7ae07a71a55d545590b5e6a39f9f93ec2326bb8ec8eb1"
+      },
+      "defaults": {
+        "effects.lighting": {
+          "direction": [
+            -0.4,
+            -1.0
+          ],
+          "volume_mode": "chamfer",
+          "volume_strength": 0.65,
+          "bevel_strength": 0.5,
+          "specular_strength": 0.7
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "effects.lighting"
+        ],
+        "planner_selectable": true,
+        "target": "lighting"
+      },
+      "limitations": [
+        "仅绑定现有渲染器参数；效果强度仍需结合实际主体和壁纸检查。"
+      ]
+    },
+    {
+      "id": "effects.lighting.flat",
+      "kind": "effect",
+      "record": {
+        "id": "effects.lighting.flat",
+        "kind": "effect",
+        "path": "effects/lighting/flat.json",
+        "sha256": "34c07d187000ff2374af8c131a32b366f5c8339ff6c8c90564ac1516fad25234",
+        "content_sha256": "1b6b39e9f02a0c01be99cec00c12ed1b77909b8422a567cc697989d3c694f777",
+        "metadata_sha256": "5bccc67612537c27c4b9d4661ad9175814b738958528cf14ae757c8b740bc397",
+        "version": "1.0.0",
+        "target": "lighting",
+        "planning_version": "1.0.0",
+        "defaults_digest": "58ccd5c3a76a328d07b9a51eb60f989e5f75d4a8a9b6d032d968a6fb583cb8b1"
+      },
+      "defaults": {
+        "effects.lighting": {
+          "direction": [
+            -0.4,
+            -1.0
+          ],
+          "volume_mode": "flat",
+          "volume_strength": 0.0,
+          "bevel_strength": 0.0,
+          "specular_strength": 0.0
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "effects.lighting"
+        ],
+        "planner_selectable": true,
+        "target": "lighting"
+      },
+      "limitations": [
+        "仅绑定现有渲染器参数；效果强度仍需结合实际主体和壁纸检查。"
+      ]
+    },
+    {
+      "id": "effects.lighting.puff",
+      "kind": "effect",
+      "record": {
+        "id": "effects.lighting.puff",
+        "kind": "effect",
+        "path": "effects/lighting/puff.json",
+        "sha256": "937469b16f358887b9d93bb4716a7e089f2d3d4a61e311028b3939a73d184e74",
+        "content_sha256": "af6bea667cf8b10014a2c12f2cdf60c325232506c9271e4d100d16897a7857b9",
+        "metadata_sha256": "272615c101d9156dc110a4207d2fa305afd6273f401a51a7c2aba9187d4e3911",
+        "version": "1.0.0",
+        "target": "lighting",
+        "planning_version": "1.0.0",
+        "defaults_digest": "a9a16e9c765735cf585b459817f63111992956f15f35eb0d7e44947cd05d8349"
+      },
+      "defaults": {
+        "effects.lighting": {
+          "direction": [
+            -0.4,
+            -1.0
+          ],
+          "volume_mode": "puff",
+          "volume_strength": 0.8,
+          "bevel_strength": 0.2,
+          "specular_strength": 0.45
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "effects.lighting"
+        ],
+        "planner_selectable": true,
+        "target": "lighting"
+      },
+      "limitations": [
+        "仅绑定现有渲染器参数；效果强度仍需结合实际主体和壁纸检查。"
+      ]
+    },
+    {
+      "id": "effects.lighting.sculpted",
+      "kind": "effect",
+      "record": {
+        "id": "effects.lighting.sculpted",
+        "kind": "effect",
+        "path": "effects/lighting/sculpted.json",
+        "sha256": "a4f320be5c00f6512cb12b1f5736616fcbc3c84ab07e6603a33299ac478cecf5",
+        "content_sha256": "df24e419cd34c2b629b19d97c42ba92ad941a2c621d633801afbe6454f4b0584",
+        "metadata_sha256": "3e44422c483b5910d3d58fad7c43c1171ed9376b756d7da3134552295ea2b033",
+        "version": "1.0.0",
+        "target": "lighting",
+        "planning_version": "1.0.0",
+        "defaults_digest": "2b9ec65df2c7d3b527e22f2b3034fdbfa747e19ecbd675e1a7e742e388050e5e"
+      },
+      "defaults": {
+        "effects.lighting": {
+          "direction": [
+            -0.4,
+            -1.0
+          ],
+          "volume_mode": "sculpted",
+          "volume_strength": 0.8,
+          "bevel_strength": 0.35,
+          "specular_strength": 0.55
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "effects.lighting"
+        ],
+        "planner_selectable": true,
+        "target": "lighting"
+      },
+      "limitations": [
+        "仅绑定现有渲染器参数；效果强度仍需结合实际主体和壁纸检查。"
+      ]
+    },
+    {
+      "id": "effects.lighting.soft",
+      "kind": "effect",
+      "record": {
+        "id": "effects.lighting.soft",
+        "kind": "effect",
+        "path": "effects/lighting/soft.json",
+        "sha256": "a3079ae541d8090f0e9e41ef57c27dae0a5525c5baf206ce0af6741fffa54558",
+        "content_sha256": "be4c306cc4c228873aab27b1785e6126e4bb49a5b5ebf420274ae73a29383f60",
+        "metadata_sha256": "1231be936f1c117b08d35908b3f750d50a8008e9bf15df4ec93ba179a8cd8d34",
+        "version": "1.0.0",
+        "target": "lighting",
+        "planning_version": "1.0.0",
+        "defaults_digest": "6e691f3611a4b9d00fb6297bbcb98e4a1ba71895ec30d0bb604ce03e4a70a0f8"
+      },
+      "defaults": {
+        "effects.lighting": {
+          "direction": [
+            -0.4,
+            -1.0
+          ],
+          "volume_mode": "soft",
+          "volume_strength": 0.65,
+          "bevel_strength": 0.2,
+          "specular_strength": 0.65
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "effects.lighting"
+        ],
+        "planner_selectable": true,
+        "target": "lighting"
+      },
+      "limitations": [
+        "仅绑定现有渲染器参数；效果强度仍需结合实际主体和壁纸检查。"
+      ]
+    },
+    {
+      "id": "effects.shadow.none",
+      "kind": "effect",
+      "record": {
+        "id": "effects.shadow.none",
+        "kind": "effect",
+        "path": "effects/shadow/none.json",
+        "sha256": "288e471f7da8960e03f4764cd83e6b1c652ddf01813135c5611112df96151781",
+        "content_sha256": "a4a0b101bd1dbd0c69a510a5d5aed2411eaa9d2e1108d3f8aa451521aa9a714d",
+        "metadata_sha256": "0fb50c9f677a8af97515c20c31ad829d460affe12a9a4af7ff0bebaf69ae11bd",
+        "version": "1.0.0",
+        "target": "shadow",
+        "planning_version": "1.0.0",
+        "defaults_digest": "abac4622b3d739dd8a1e9291457b9998419550c8ec4a121f4101c942e732dfb8"
+      },
+      "defaults": {
+        "effects.shadow": {
+          "cast": {
+            "enabled": false,
+            "strength": 0.0,
+            "color": "#20242d",
+            "blur_ratio": 0.025,
+            "offset_ratio": [
+              0.0,
+              0.015
+            ],
+            "opacity": 0.0
+          },
+          "contact": {
+            "enabled": false,
+            "strength": 0.0,
+            "opacity": 0.0
+          }
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "effects.shadow"
+        ],
+        "planner_selectable": true,
+        "target": "shadow"
+      },
+      "limitations": [
+        "仅绑定现有渲染器参数；效果强度仍需结合实际主体和壁纸检查。"
+      ]
+    },
+    {
+      "id": "effects.shadow.soft",
+      "kind": "effect",
+      "record": {
+        "id": "effects.shadow.soft",
+        "kind": "effect",
+        "path": "effects/shadow/soft.json",
+        "sha256": "49ead3aa536f0168c55b78efc0ab503a938c86de61d2538c71680eef1524dc2f",
+        "content_sha256": "e8987cd62140c9be5213be492bfbdf6ff36f287fe4884ec49bf00141564ac95a",
+        "metadata_sha256": "8bde82da913776c9224f780094e4be69a3d4b21c3e6038a13b4f9ddd83c48d24",
+        "version": "1.0.0",
+        "target": "shadow",
+        "planning_version": "1.0.0",
+        "defaults_digest": "673afc82b1193027956ccf6f3e1eb6702be58efcba1a69a15eaf73bf2a35e1bb"
+      },
+      "defaults": {
+        "effects.shadow": {
+          "cast": {
+            "enabled": true,
+            "strength": 1.0,
+            "color": "#20242d",
+            "blur_ratio": 0.025,
+            "offset_ratio": [
+              0.0,
+              0.015
+            ],
+            "opacity": 0.12
+          },
+          "contact": {
+            "enabled": true,
+            "strength": 1.0,
+            "opacity": 0.16
+          }
+        }
+      },
+      "capabilities": {
+        "supported_slots": [
+          "effects.shadow"
+        ],
+        "planner_selectable": true,
+        "target": "shadow"
+      },
+      "limitations": [
+        "仅绑定现有渲染器参数；效果强度仍需结合实际主体和壁纸检查。"
+      ]
+    }
+  ],
+  "parameter_schema": {
+    "subject": {
+      "source_strategy": {
+        "type": "enum",
+        "values": [
+          "auto",
+          "material_regions",
+          "native_full",
+          "native_foreground",
+          "native_layered"
+        ]
+      },
+      "render": {
+        "type": "enum",
+        "values": [
+          "filled",
+          "line"
+        ]
+      },
+      "scale": {
+        "type": "number",
+        "minimum": 0.5,
+        "maximum": 1.25
+      },
+      "offset": {
+        "type": "vector",
+        "minimum": -0.2,
+        "maximum": 0.2
+      },
+      "preserve_aspect": {
+        "type": "boolean"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "material": {
+      "description": {
+        "type": "text"
+      },
+      "ai_enabled": {
+        "type": "boolean"
+      },
+      "texture_strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "texture_scale": {
+        "type": "number",
+        "minimum": 0.5,
+        "maximum": 2
+      }
+    },
+    "plate": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "inset": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.4
+      },
+      "radius": {
+        "type": "number",
+        "minimum": 0.04,
+        "maximum": 0.5
+      },
+      "color": {
+        "type": "color"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "variant": {
+        "type": "enum",
+        "values": [
+          "auto",
+          "dark",
+          "light"
+        ]
+      },
+      "border": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "width_ratio": {
+          "type": "number",
+          "minimum": 0.0001,
+          "maximum": 0.1
+        },
+        "color": {
+          "type": "color"
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "glass": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "center_alpha": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "edge_alpha": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "rim_opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "frame": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "width_ratio": {
+        "type": "number",
+        "minimum": 0.0001,
+        "maximum": 0.1
+      },
+      "color": {
+        "type": "color"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "inset": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.4
+      },
+      "radius": {
+        "type": "number",
+        "minimum": 0.04,
+        "maximum": 0.5
+      }
+    },
+    "lighting": {
+      "direction": {
+        "type": "vector",
+        "minimum": -1000000,
+        "maximum": 1000000
+      },
+      "volume_mode": {
+        "type": "enum",
+        "values": [
+          "flat",
+          "soft",
+          "puff",
+          "chamfer",
+          "sculpted"
+        ]
+      },
+      "volume_strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "bevel_strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "specular_strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "shadow": {
+      "cast": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "color": {
+          "type": "color"
+        },
+        "blur_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.2
+        },
+        "offset_ratio": {
+          "type": "vector",
+          "minimum": -0.2,
+          "maximum": 0.2
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "contact": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "glow": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "target": {
+        "type": "enum",
+        "values": [
+          "subject",
+          "line",
+          "frame",
+          "plate"
+        ]
+      },
+      "color": {
+        "type": "color"
+      },
+      "strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "inner_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.1
+      },
+      "outer_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.2
+      }
+    },
+    "decoration": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "attach_to": {
+        "type": "enum",
+        "values": [
+          "plate",
+          "independent"
+        ]
+      },
+      "positions": {
+        "type": "list_enum",
+        "values": [
+          "top_left",
+          "top_right",
+          "bottom_left",
+          "bottom_right"
+        ]
+      },
+      "peripheral_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.5
+      },
+      "strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "protect_center": {
+        "type": "boolean"
+      },
+      "protect_padding_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.2
+      }
+    },
+    "mask": {
+      "mask_scale": {
+        "type": "number",
+        "minimum": 0.45,
+        "maximum": 0.9
+      },
+      "inherit_plate": {
+        "type": "boolean"
+      },
+      "inherit_frame": {
+        "type": "boolean"
+      },
+      "protect_center": {
+        "type": "boolean"
+      }
+    },
+    "application_subject": {
+      "source_strategy": {
+        "type": "enum",
+        "values": [
+          "auto",
+          "material_regions",
+          "native_full",
+          "native_foreground",
+          "native_layered"
+        ]
+      },
+      "scale": {
+        "type": "number",
+        "minimum": 0.5,
+        "maximum": 1.25
+      },
+      "offset": {
+        "type": "vector",
+        "minimum": -0.2,
+        "maximum": 0.2
+      },
+      "preserve_aspect": {
+        "type": "boolean"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    }
+  },
+  "adjustment_schema": {
+    "subject": {
+      "source_strategy": {
+        "type": "enum",
+        "values": [
+          "auto",
+          "material_regions",
+          "native_full",
+          "native_foreground",
+          "native_layered"
+        ]
+      },
+      "render": {
+        "type": "enum",
+        "values": [
+          "filled",
+          "line"
+        ]
+      },
+      "scale": {
+        "type": "number",
+        "minimum": 0.5,
+        "maximum": 1.25
+      },
+      "offset": {
+        "type": "vector",
+        "minimum": -0.2,
+        "maximum": 0.2
+      },
+      "preserve_aspect": {
+        "type": "boolean"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "line": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "width_ratio": {
+        "type": "number",
+        "minimum": 0.0001,
+        "maximum": 0.1
+      },
+      "color": {
+        "type": "color"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "secondary_color": {
+        "type": "color"
+      }
+    },
+    "outline": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "width_ratio": {
+        "type": "number",
+        "minimum": 0.0001,
+        "maximum": 0.1
+      },
+      "color": {
+        "type": "color"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "plate": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "inset": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.4
+      },
+      "radius": {
+        "type": "number",
+        "minimum": 0.04,
+        "maximum": 0.5
+      },
+      "color": {
+        "type": "color"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "variant": {
+        "type": "enum",
+        "values": [
+          "auto",
+          "dark",
+          "light"
+        ]
+      },
+      "border": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "width_ratio": {
+          "type": "number",
+          "minimum": 0.0001,
+          "maximum": 0.1
+        },
+        "color": {
+          "type": "color"
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "glass": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "center_alpha": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "edge_alpha": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "rim_opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "frame": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "width_ratio": {
+        "type": "number",
+        "minimum": 0.0001,
+        "maximum": 0.1
+      },
+      "color": {
+        "type": "color"
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "inset": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.4
+      },
+      "radius": {
+        "type": "number",
+        "minimum": 0.04,
+        "maximum": 0.5
+      }
+    },
+    "materials": {
+      "default": {
+        "description": {
+          "type": "text"
+        },
+        "ai_enabled": {
+          "type": "boolean"
+        },
+        "texture_strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "texture_scale": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        }
+      },
+      "subject": {
+        "description": {
+          "type": "text"
+        },
+        "ai_enabled": {
+          "type": "boolean"
+        },
+        "texture_strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "texture_scale": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        }
+      },
+      "plate": {
+        "description": {
+          "type": "text"
+        },
+        "ai_enabled": {
+          "type": "boolean"
+        },
+        "texture_strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "texture_scale": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        }
+      },
+      "frame": {
+        "description": {
+          "type": "text"
+        },
+        "ai_enabled": {
+          "type": "boolean"
+        },
+        "texture_strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "texture_scale": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        }
+      },
+      "decoration": {
+        "description": {
+          "type": "text"
+        },
+        "ai_enabled": {
+          "type": "boolean"
+        },
+        "texture_strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "texture_scale": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 2
+        }
+      }
+    },
+    "colors": {
+      "palette": {
+        "plate": {
+          "type": "color"
+        },
+        "body": {
+          "type": "color"
+        },
+        "secondary": {
+          "type": "color"
+        },
+        "accent": {
+          "type": "color"
+        },
+        "ink": {
+          "type": "color"
+        }
+      },
+      "brand_retention": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "preserve_identity_regions": {
+        "type": "boolean"
+      },
+      "protected_roles": {
+        "type": "list_enum",
+        "values": [
+          "plate",
+          "body",
+          "secondary",
+          "accent",
+          "ink"
+        ]
+      },
+      "native_treatment": {
+        "type": "enum",
+        "values": [
+          "auto",
+          "preserve",
+          "harmonize"
+        ]
+      },
+      "native_backdrop_color": {
+        "type": "color"
+      }
+    },
+    "lighting": {
+      "direction": {
+        "type": "vector",
+        "minimum": -1000000,
+        "maximum": 1000000
+      },
+      "volume_mode": {
+        "type": "enum",
+        "values": [
+          "flat",
+          "soft",
+          "puff",
+          "chamfer",
+          "sculpted"
+        ]
+      },
+      "volume_strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "bevel_strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "specular_strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "shadow": {
+      "cast": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "color": {
+          "type": "color"
+        },
+        "blur_ratio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.2
+        },
+        "offset_ratio": {
+          "type": "vector",
+          "minimum": -0.2,
+          "maximum": 0.2
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      },
+      "contact": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "glow": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "target": {
+        "type": "enum",
+        "values": [
+          "subject",
+          "line",
+          "frame",
+          "plate"
+        ]
+      },
+      "color": {
+        "type": "color"
+      },
+      "strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "inner_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.1
+      },
+      "outer_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.2
+      }
+    },
+    "decoration": {
+      "enabled": {
+        "type": "boolean"
+      },
+      "attach_to": {
+        "type": "enum",
+        "values": [
+          "plate",
+          "independent"
+        ]
+      },
+      "positions": {
+        "type": "list_enum",
+        "values": [
+          "top_left",
+          "top_right",
+          "bottom_left",
+          "bottom_right"
+        ]
+      },
+      "peripheral_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.5
+      },
+      "strength": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "opacity": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "protect_center": {
+        "type": "boolean"
+      },
+      "protect_padding_ratio": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 0.2
+      }
+    }
+  },
+  "selection_bound_parameters": {
+    "material": [
+      "preset"
+    ],
+    "glow": [
+      "preset"
+    ],
+    "plate": [
+      "shape"
+    ],
+    "frame": [
+      "shape"
+    ]
+  },
+  "rules": [
+    "Only exact registered IDs are selectable.",
+    "Defaults modify only their declared target; references are bound by the compiler.",
+    "Subject choices must match the application identity and selected series.",
+    "Legacy shadow recipe assets are inventory-only; select registered effect resources."
+  ]
+}

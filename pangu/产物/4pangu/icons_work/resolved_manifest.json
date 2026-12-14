@@ -1,0 +1,4451 @@
+{
+  "schema_version": 1,
+  "generation_route": "ai_material",
+  "target_profile": "huawei_icon93_2026",
+  "design": {
+    "style_template": "sculpted_plate",
+    "series_id": "classic",
+    "series_version": "2.0.0",
+    "palette": {
+      "plate": "#374160",
+      "body": "#edf1ff",
+      "secondary": "#4ef2ff",
+      "accent": "#ffba7f",
+      "ink": "#233348"
+    },
+    "material_asset": "materials.tech",
+    "material_strength": 0.8,
+    "radius": 0.27,
+    "plate_opacity": 1.0,
+    "plate_variant": "auto",
+    "theme_style": "tech",
+    "color_policy": "balanced",
+    "native_treatment": "auto",
+    "light_direction": [
+      -0.37139068,
+      -0.92847669
+    ],
+    "references": [],
+    "art_direction": "青铜星门：古旧青铜主体与青蓝内缘反光，深黑深空底板，图标图形保持应用可辨识。",
+    "seed": 0,
+    "subject_material": "古旧青铜表面带铸纹刻槽与金属拉丝，内缘青蓝冷光",
+    "plate_material": "Refined ceramic or satin surface with soft studio reflections.",
+    "wallpaper": "D:\\小艺Work工作空间\\20261214145244\\theme\\home\\base\\resources\\home_wallpaper_0.jpg"
+  },
+  "applications": {
+    "extra": [],
+    "overrides": {
+      "qunar": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.qunar"
+      },
+      "alipay": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.alipay"
+      },
+      "contact_entry": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.contact_entry"
+      },
+      "mms": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.mms"
+      },
+      "clock": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.clock"
+      },
+      "railway12306": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.railway12306"
+      },
+      "dingtalk": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.dingtalk"
+      },
+      "baidunetdisk": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.baidunetdisk"
+      },
+      "alibaba": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.alibaba"
+      },
+      "doubao": {
+        "render_strategy": "native_layered"
+      },
+      "toutiao": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.toutiao"
+      },
+      "tencentvideo": {
+        "render_strategy": "native_foreground"
+      },
+      "soundrecorder": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.soundrecorder"
+      },
+      "notepad": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.notepad"
+      },
+      "youku": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.youku"
+      },
+      "amap": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.amap"
+      },
+      "ctrip": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.ctrip"
+      },
+      "qqmusic": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.qqmusic"
+      },
+      "calculator": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.calculator"
+      },
+      "appgallery": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.appgallery"
+      },
+      "qqmail": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.qqmail"
+      },
+      "ucbrowser": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.ucbrowser"
+      },
+      "finddevice": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.finddevice"
+      },
+      "hiskytone": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.hiskytone"
+      },
+      "kuaishou": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.kuaishou"
+      },
+      "jcc": {
+        "render_strategy": "native_layered"
+      },
+      "traffic12123": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.traffic12123"
+      },
+      "music": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.music"
+      },
+      "pinduoduo": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.pinduoduo"
+      },
+      "douyin": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.douyin"
+      },
+      "dianping": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.dianping"
+      },
+      "taobao": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.taobao"
+      },
+      "meituan": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.meituan"
+      },
+      "gamecenter": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.gamecenter"
+      },
+      "vmall": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.vmall"
+      },
+      "clouddrive": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.clouddrive"
+      },
+      "settings": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.settings"
+      },
+      "xiguavideo": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.xiguavideo"
+      },
+      "didi": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.didi"
+      },
+      "iqiyi": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.iqiyi"
+      },
+      "meetime": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.meetime"
+      },
+      "files": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.files"
+      },
+      "ccb": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.ccb"
+      },
+      "xiaohongshu": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.xiaohongshu"
+      },
+      "subwaysurf": {
+        "render_strategy": "native_layered"
+      },
+      "quark": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.quark"
+      },
+      "email": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.email"
+      },
+      "wallet": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.wallet"
+      },
+      "vipshop": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.vipshop"
+      },
+      "jd": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.jd"
+      },
+      "kugou": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.kugou"
+      },
+      "books": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.books"
+      },
+      "ximalaya": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.ximalaya"
+      },
+      "icbc": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.icbc"
+      },
+      "simtoolkits": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.simtoolkits"
+      },
+      "hongguo": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.hongguo"
+      },
+      "remotecontroller": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.remotecontroller"
+      },
+      "health": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.health"
+      },
+      "maps": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.maps"
+      },
+      "thememanager": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.thememanager"
+      },
+      "tips": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.tips"
+      },
+      "vassistant": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.vassistant"
+      },
+      "weibo": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.weibo"
+      },
+      "fanqie": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.fanqie"
+      },
+      "browser": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.browser"
+      },
+      "photos": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.photos"
+      },
+      "himovie": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.himovie"
+      },
+      "abchina": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.abchina"
+      },
+      "baidumaps": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.baidumaps"
+      },
+      "honorofkings": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.honorofkings"
+      },
+      "happyelements": {
+        "render_strategy": "native_layered"
+      },
+      "xianyu": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.xianyu"
+      },
+      "ailife": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.ailife"
+      },
+      "contacts": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.contacts"
+      },
+      "tencentmeeting": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.tencentmeeting"
+      },
+      "baidu": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.baidu"
+      },
+      "dewu": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.dewu"
+      },
+      "wechat": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.wechat"
+      },
+      "dataclone": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.dataclone"
+      },
+      "bilibili": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.bilibili"
+      },
+      "boc": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.boc"
+      },
+      "peaceelite": {
+        "render_strategy": "native_layered"
+      },
+      "litegames": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.litegames"
+      },
+      "camera": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.camera"
+      },
+      "calendar": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.calendar"
+      },
+      "myhuawei": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.myhuawei"
+      },
+      "qqbrowser": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.qqbrowser"
+      },
+      "qq": {
+        "render_strategy": "native_foreground"
+      },
+      "compass": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.compass"
+      },
+      "droittong": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.droittong"
+      },
+      "wps": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.wps"
+      },
+      "jianying": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.jianying"
+      },
+      "totemweather": {
+        "render_strategy": "material_regions",
+        "subject_asset": "subjects.classic.totemweather"
+      }
+    }
+  },
+  "other_icons": {
+    "enabled": true,
+    "mask_asset": "masks.circle",
+    "mask_scale": 0.6
+  },
+  "ai_material": {
+    "variant": "balanced",
+    "max_requests": 2,
+    "texture_strength": 0.8,
+    "subject_strength": 0.8,
+    "plate_texture_strength": 0.8,
+    "texture_scale": 1.0,
+    "decoration_strength": 0.65,
+    "contour_strength": 0.8
+  },
+  "_mainline": {
+    "schema_version": 3,
+    "icon_mode": "standard",
+    "target_profile": "huawei_icon93_2026",
+    "design": {
+      "subject": {
+        "series_id": "classic",
+        "source_strategy": "auto",
+        "render": "filled",
+        "scale": 0.85,
+        "offset": [
+          0,
+          0
+        ],
+        "preserve_aspect": true,
+        "opacity": 1.0,
+        "series_version": "2.0.0"
+      },
+      "line": {
+        "enabled": false,
+        "width_ratio": 0.0125,
+        "color": "#edf1ff",
+        "secondary_color": "#ffba7f",
+        "opacity": 1.0
+      },
+      "outline": {
+        "enabled": true,
+        "width_ratio": 0.008,
+        "color": "#233348",
+        "opacity": 1.0
+      },
+      "plate": {
+        "enabled": true,
+        "shape": "squircle",
+        "inset": 0.04,
+        "radius": 0.27,
+        "color": "#374160",
+        "opacity": 1.0,
+        "variant": "auto",
+        "border": {
+          "enabled": false,
+          "width_ratio": 0.012,
+          "color": "#edf1ff",
+          "opacity": 1.0
+        },
+        "glass": {
+          "enabled": false,
+          "center_alpha": 0.24,
+          "edge_alpha": 0.42,
+          "rim_opacity": 0.92
+        },
+        "asset": "bases.squircle"
+      },
+      "frame": {
+        "enabled": false,
+        "shape": "squircle",
+        "inset": 0.04,
+        "radius": 0.27,
+        "width_ratio": 0.014,
+        "color": "#edf1ff",
+        "opacity": 1.0,
+        "asset": "bases.squircle"
+      },
+      "materials": {
+        "default": {
+          "preset": "sculpted",
+          "description": "Refined ceramic or satin surface with soft studio reflections.",
+          "local_recipe": "materials.sculpted",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "subject": {
+          "preset": "tech",
+          "description": "古旧青铜表面带铸纹刻槽与金属拉丝，内缘青蓝冷光",
+          "local_recipe": "materials.tech",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "plate": {
+          "preset": "sculpted",
+          "description": "Refined ceramic or satin surface with soft studio reflections.",
+          "local_recipe": "materials.sculpted",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "frame": {
+          "preset": "sculpted",
+          "description": "Refined ceramic or satin surface with soft studio reflections.",
+          "local_recipe": "materials.sculpted",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "decoration": {
+          "preset": "sculpted",
+          "description": "Refined ceramic or satin surface with soft studio reflections.",
+          "local_recipe": "materials.sculpted",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        }
+      },
+      "colors": {
+        "palette": {
+          "plate": "#374160",
+          "body": "#edf1ff",
+          "secondary": "#4ef2ff",
+          "accent": "#ffba7f",
+          "ink": "#233348"
+        },
+        "brand_retention": 0.75,
+        "preserve_identity_regions": true,
+        "protected_roles": [
+          "ink"
+        ],
+        "native_treatment": "auto"
+      },
+      "lighting": {
+        "direction": [
+          -0.37139068,
+          -0.92847669
+        ],
+        "volume_mode": "sculpted",
+        "volume_strength": 0.8,
+        "bevel_strength": 0.35,
+        "specular_strength": 0.55
+      },
+      "shadow": {
+        "cast": {
+          "enabled": true,
+          "strength": 1.0,
+          "color": "#20242d",
+          "blur_ratio": 0.025,
+          "offset_ratio": [
+            0.0055708602,
+            0.013927150349999999
+          ],
+          "opacity": 0.12
+        },
+        "contact": {
+          "enabled": false,
+          "strength": 1.0,
+          "opacity": 0.16
+        }
+      },
+      "glow": {
+        "enabled": true,
+        "target": "subject",
+        "color": "#4ef2ff",
+        "strength": 0.0,
+        "inner_ratio": 0.006,
+        "outer_ratio": 0.035,
+        "preset": "neon_tube"
+      },
+      "decoration": {
+        "enabled": false,
+        "asset": "decorations.none",
+        "attach_to": "plate",
+        "positions": [
+          "top_left",
+          "top_right",
+          "bottom_left",
+          "bottom_right"
+        ],
+        "peripheral_ratio": 0.18,
+        "strength": 0.65,
+        "opacity": 1.0,
+        "protect_center": true,
+        "protect_padding_ratio": 0.02
+      },
+      "theme_style": "auto",
+      "references": [],
+      "art_direction": "青铜星门：古旧青铜主体与青蓝内缘反光，深黑深空底板，图标图形保持应用可辨识。",
+      "seed": 0,
+      "wallpaper": "D:\\小艺Work工作空间\\20261214145244\\theme\\home\\base\\resources\\home_wallpaper_0.jpg"
+    },
+    "applications": {
+      "extra": [],
+      "overrides": {
+        "alipay": {
+          "subject": {
+            "asset": "subjects.classic.alipay"
+          }
+        },
+        "dingtalk": {
+          "subject": {
+            "asset": "subjects.classic.dingtalk"
+          }
+        },
+        "alibaba": {
+          "subject": {
+            "asset": "subjects.classic.alibaba"
+          }
+        },
+        "doubao": {
+          "subject": {
+            "asset": "subjects.classic.doubao"
+          }
+        },
+        "toutiao": {
+          "subject": {
+            "asset": "subjects.classic.toutiao"
+          }
+        },
+        "notepad": {
+          "subject": {
+            "asset": "subjects.classic.notepad"
+          }
+        },
+        "amap": {
+          "subject": {
+            "asset": "subjects.classic.amap"
+          }
+        },
+        "ctrip": {
+          "subject": {
+            "asset": "subjects.classic.ctrip"
+          }
+        },
+        "calculator": {
+          "subject": {
+            "asset": "subjects.classic.calculator"
+          }
+        },
+        "appgallery": {
+          "subject": {
+            "asset": "subjects.classic.appgallery"
+          }
+        },
+        "ucbrowser": {
+          "subject": {
+            "asset": "subjects.classic.ucbrowser"
+          }
+        },
+        "pinduoduo": {
+          "subject": {
+            "asset": "subjects.classic.pinduoduo"
+          }
+        },
+        "douyin": {
+          "subject": {
+            "asset": "subjects.classic.douyin"
+          }
+        },
+        "meituan": {
+          "subject": {
+            "asset": "subjects.classic.meituan"
+          }
+        },
+        "gamecenter": {
+          "subject": {
+            "asset": "subjects.classic.gamecenter"
+          }
+        },
+        "vmall": {
+          "subject": {
+            "asset": "subjects.classic.vmall"
+          }
+        },
+        "didi": {
+          "subject": {
+            "asset": "subjects.classic.didi"
+          }
+        },
+        "meetime": {
+          "subject": {
+            "asset": "subjects.classic.meetime"
+          }
+        },
+        "ccb": {
+          "subject": {
+            "asset": "subjects.classic.ccb"
+          }
+        },
+        "quark": {
+          "subject": {
+            "asset": "subjects.classic.quark"
+          }
+        },
+        "email": {
+          "subject": {
+            "asset": "subjects.classic.email"
+          }
+        },
+        "wallet": {
+          "subject": {
+            "asset": "subjects.classic.wallet"
+          }
+        },
+        "jd": {
+          "subject": {
+            "asset": "subjects.classic.jd"
+          }
+        },
+        "ximalaya": {
+          "subject": {
+            "asset": "subjects.classic.ximalaya"
+          }
+        },
+        "remotecontroller": {
+          "subject": {
+            "asset": "subjects.classic.remotecontroller"
+          }
+        },
+        "health": {
+          "subject": {
+            "asset": "subjects.classic.health"
+          }
+        },
+        "maps": {
+          "subject": {
+            "asset": "subjects.classic.maps"
+          }
+        },
+        "thememanager": {
+          "subject": {
+            "asset": "subjects.classic.thememanager"
+          }
+        },
+        "vassistant": {
+          "subject": {
+            "asset": "subjects.classic.vassistant"
+          }
+        },
+        "fanqie": {
+          "subject": {
+            "asset": "subjects.classic.fanqie"
+          }
+        },
+        "photos": {
+          "subject": {
+            "asset": "subjects.classic.photos"
+          }
+        },
+        "himovie": {
+          "subject": {
+            "asset": "subjects.classic.himovie"
+          }
+        },
+        "abchina": {
+          "subject": {
+            "asset": "subjects.classic.abchina"
+          }
+        },
+        "baidumaps": {
+          "subject": {
+            "asset": "subjects.classic.baidumaps"
+          }
+        },
+        "honorofkings": {
+          "subject": {
+            "asset": "subjects.classic.honorofkings"
+          }
+        },
+        "happyelements": {
+          "subject": {
+            "asset": "subjects.classic.happyelements"
+          }
+        },
+        "xianyu": {
+          "subject": {
+            "asset": "subjects.classic.xianyu"
+          }
+        },
+        "ailife": {
+          "subject": {
+            "asset": "subjects.classic.ailife"
+          }
+        },
+        "tencentmeeting": {
+          "subject": {
+            "asset": "subjects.classic.tencentmeeting"
+          }
+        },
+        "baidu": {
+          "subject": {
+            "asset": "subjects.classic.baidu"
+          }
+        },
+        "bilibili": {
+          "subject": {
+            "asset": "subjects.classic.bilibili"
+          }
+        },
+        "boc": {
+          "subject": {
+            "asset": "subjects.classic.boc"
+          }
+        },
+        "peaceelite": {
+          "subject": {
+            "asset": "subjects.classic.peaceelite"
+          }
+        },
+        "litegames": {
+          "subject": {
+            "asset": "subjects.classic.litegames"
+          }
+        },
+        "qqbrowser": {
+          "subject": {
+            "asset": "subjects.classic.qqbrowser"
+          }
+        },
+        "wps": {
+          "subject": {
+            "asset": "subjects.classic.wps"
+          }
+        },
+        "qunar": {
+          "subject": {
+            "asset": "subjects.classic.qunar"
+          }
+        },
+        "contact_entry": {
+          "subject": {
+            "asset": "subjects.classic.contact_entry"
+          }
+        },
+        "mms": {
+          "subject": {
+            "asset": "subjects.classic.mms"
+          }
+        },
+        "clock": {
+          "subject": {
+            "asset": "subjects.classic.clock"
+          }
+        },
+        "railway12306": {
+          "subject": {
+            "asset": "subjects.classic.railway12306"
+          }
+        },
+        "baidunetdisk": {
+          "subject": {
+            "asset": "subjects.classic.baidunetdisk"
+          }
+        },
+        "tencentvideo": {
+          "subject": {
+            "asset": "subjects.classic.tencentvideo"
+          }
+        },
+        "soundrecorder": {
+          "subject": {
+            "asset": "subjects.classic.soundrecorder"
+          }
+        },
+        "youku": {
+          "subject": {
+            "asset": "subjects.classic.youku"
+          }
+        },
+        "qqmusic": {
+          "subject": {
+            "asset": "subjects.classic.qqmusic"
+          }
+        },
+        "qqmail": {
+          "subject": {
+            "asset": "subjects.classic.qqmail"
+          }
+        },
+        "finddevice": {
+          "subject": {
+            "asset": "subjects.classic.finddevice"
+          }
+        },
+        "hiskytone": {
+          "subject": {
+            "asset": "subjects.classic.hiskytone"
+          }
+        },
+        "kuaishou": {
+          "subject": {
+            "asset": "subjects.classic.kuaishou"
+          }
+        },
+        "jcc": {
+          "subject": {
+            "asset": "subjects.classic.jcc"
+          }
+        },
+        "traffic12123": {
+          "subject": {
+            "asset": "subjects.classic.traffic12123"
+          }
+        },
+        "music": {
+          "subject": {
+            "asset": "subjects.classic.music"
+          }
+        },
+        "dianping": {
+          "subject": {
+            "asset": "subjects.classic.dianping"
+          }
+        },
+        "taobao": {
+          "subject": {
+            "asset": "subjects.classic.taobao"
+          }
+        },
+        "clouddrive": {
+          "subject": {
+            "asset": "subjects.classic.clouddrive"
+          }
+        },
+        "settings": {
+          "subject": {
+            "asset": "subjects.classic.settings"
+          }
+        },
+        "xiguavideo": {
+          "subject": {
+            "asset": "subjects.classic.xiguavideo"
+          }
+        },
+        "iqiyi": {
+          "subject": {
+            "asset": "subjects.classic.iqiyi"
+          }
+        },
+        "files": {
+          "subject": {
+            "asset": "subjects.classic.files"
+          }
+        },
+        "xiaohongshu": {
+          "subject": {
+            "asset": "subjects.classic.xiaohongshu"
+          }
+        },
+        "subwaysurf": {
+          "subject": {
+            "asset": "subjects.classic.subwaysurf"
+          }
+        },
+        "vipshop": {
+          "subject": {
+            "asset": "subjects.classic.vipshop"
+          }
+        },
+        "kugou": {
+          "subject": {
+            "asset": "subjects.classic.kugou"
+          }
+        },
+        "books": {
+          "subject": {
+            "asset": "subjects.classic.books"
+          }
+        },
+        "icbc": {
+          "subject": {
+            "asset": "subjects.classic.icbc"
+          }
+        },
+        "simtoolkits": {
+          "subject": {
+            "asset": "subjects.classic.simtoolkits"
+          }
+        },
+        "hongguo": {
+          "subject": {
+            "asset": "subjects.classic.hongguo"
+          }
+        },
+        "tips": {
+          "subject": {
+            "asset": "subjects.classic.tips"
+          }
+        },
+        "weibo": {
+          "subject": {
+            "asset": "subjects.classic.weibo"
+          }
+        },
+        "browser": {
+          "subject": {
+            "asset": "subjects.classic.browser"
+          }
+        },
+        "contacts": {
+          "subject": {
+            "asset": "subjects.classic.contacts"
+          }
+        },
+        "dewu": {
+          "subject": {
+            "asset": "subjects.classic.dewu"
+          }
+        },
+        "wechat": {
+          "subject": {
+            "asset": "subjects.classic.wechat"
+          }
+        },
+        "dataclone": {
+          "subject": {
+            "asset": "subjects.classic.dataclone"
+          }
+        },
+        "camera": {
+          "subject": {
+            "asset": "subjects.classic.camera"
+          }
+        },
+        "calendar": {
+          "subject": {
+            "asset": "subjects.classic.calendar"
+          }
+        },
+        "myhuawei": {
+          "subject": {
+            "asset": "subjects.classic.myhuawei"
+          }
+        },
+        "qq": {
+          "subject": {
+            "asset": "subjects.classic.qq"
+          }
+        },
+        "compass": {
+          "subject": {
+            "asset": "subjects.classic.compass"
+          }
+        },
+        "droittong": {
+          "subject": {
+            "asset": "subjects.classic.droittong"
+          }
+        },
+        "jianying": {
+          "subject": {
+            "asset": "subjects.classic.jianying"
+          }
+        },
+        "totemweather": {
+          "subject": {
+            "asset": "subjects.classic.totemweather"
+          }
+        }
+      }
+    },
+    "other_icons": {
+      "enabled": true,
+      "mask_asset": "masks.circle",
+      "mask_scale": 0.6,
+      "inherit_plate": true,
+      "inherit_frame": true,
+      "protect_center": true
+    },
+    "ai_material": {
+      "variant": "balanced",
+      "max_requests": 2
+    },
+    "profile_version": "2026-12-03.2",
+    "revision": 3,
+    "material_roles": {
+      "subject_surface": {
+        "slots": [
+          "warm",
+          "green",
+          "blue",
+          "violet",
+          "neutral"
+        ],
+        "selection": "pending_geometry",
+        "configured_consumers": [
+          "subject"
+        ],
+        "craft_candidates": {
+          "subject": {
+            "preset": "tech",
+            "description": "古旧青铜表面带铸纹刻槽与金属拉丝，内缘青蓝冷光"
+          }
+        }
+      },
+      "designed_plate": {
+        "slots": [
+          "dark_plate",
+          "light_plate"
+        ],
+        "selection": "pending_geometry",
+        "configured_consumers": [
+          "plate"
+        ],
+        "craft_candidates": {
+          "plate": {
+            "preset": "sculpted",
+            "description": "Refined ceramic or satin surface with soft studio reflections."
+          }
+        }
+      },
+      "decoration_carrier": {
+        "slots": [
+          "dark_decoration",
+          "light_decoration"
+        ],
+        "selection": "pending_geometry",
+        "configured_consumers": [],
+        "craft_candidates": {}
+      }
+    },
+    "provenance": {
+      "schema_version": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "icon_mode": {
+        "source": "user",
+        "revision": 1
+      },
+      "target_profile": {
+        "source": "user",
+        "revision": 1
+      },
+      "design.subject.series_id": {
+        "source": "user",
+        "revision": 1
+      },
+      "design.subject.source_strategy": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.subject.render": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.subject.scale": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.subject.offset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.subject.preserve_aspect": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.subject.opacity": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.line.enabled": {
+        "source": "planner",
+        "revision": 1
+      },
+      "design.line.width_ratio": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.line.color": {
+        "source": "confirmed_reference",
+        "revision": 2,
+        "derived_from": "design.colors.palette.body"
+      },
+      "design.line.secondary_color": {
+        "source": "confirmed_reference",
+        "revision": 2,
+        "derived_from": "design.colors.palette.accent"
+      },
+      "design.line.opacity": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.outline.enabled": {
+        "source": "planner",
+        "revision": 1
+      },
+      "design.outline.width_ratio": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.outline.color": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.outline.opacity": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.plate.enabled": {
+        "source": "user",
+        "revision": 1
+      },
+      "design.plate.shape": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.plate.inset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.plate.radius": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.plate.color": {
+        "source": "confirmed_reference",
+        "revision": 2,
+        "derived_from": "design.colors.palette.plate"
+      },
+      "design.plate.opacity": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.plate.variant": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.plate.border.enabled": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.plate.border.width_ratio": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.plate.border.color": {
+        "source": "confirmed_reference",
+        "revision": 2,
+        "derived_from": "design.colors.palette.body"
+      },
+      "design.plate.border.opacity": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.plate.glass.enabled": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.plate.glass.center_alpha": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.plate.glass.edge_alpha": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.plate.glass.rim_opacity": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.frame.enabled": {
+        "source": "planner",
+        "revision": 1
+      },
+      "design.frame.shape": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.frame.inset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.frame.radius": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.frame.width_ratio": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.frame.color": {
+        "source": "confirmed_reference",
+        "revision": 2,
+        "derived_from": "design.colors.palette.body"
+      },
+      "design.frame.opacity": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.default.preset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.default.description": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.default.local_recipe": {
+        "source": "planner",
+        "revision": 1
+      },
+      "design.materials.default.ai_enabled": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.default.texture_strength": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.default.texture_scale": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.subject.preset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.subject.description": {
+        "source": "planner",
+        "revision": 1
+      },
+      "design.materials.subject.local_recipe": {
+        "source": "planner",
+        "revision": 1
+      },
+      "design.materials.subject.ai_enabled": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.subject.texture_strength": {
+        "source": "planner",
+        "revision": 1
+      },
+      "design.materials.subject.texture_scale": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.plate.preset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.plate.description": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.plate.local_recipe": {
+        "source": "planner",
+        "revision": 1,
+        "inherited_from": "design.materials.default.local_recipe"
+      },
+      "design.materials.plate.ai_enabled": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.plate.texture_strength": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.plate.texture_scale": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.frame.preset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.frame.description": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.frame.local_recipe": {
+        "source": "planner",
+        "revision": 1,
+        "inherited_from": "design.materials.default.local_recipe"
+      },
+      "design.materials.frame.ai_enabled": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.frame.texture_strength": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.frame.texture_scale": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.decoration.preset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.decoration.description": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.decoration.local_recipe": {
+        "source": "planner",
+        "revision": 1,
+        "inherited_from": "design.materials.default.local_recipe"
+      },
+      "design.materials.decoration.ai_enabled": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.decoration.texture_strength": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.materials.decoration.texture_scale": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.colors.palette.plate": {
+        "source": "confirmed_reference",
+        "revision": 2
+      },
+      "design.colors.palette.body": {
+        "source": "confirmed_reference",
+        "revision": 2
+      },
+      "design.colors.palette.secondary": {
+        "source": "planner",
+        "revision": 1
+      },
+      "design.colors.palette.accent": {
+        "source": "confirmed_reference",
+        "revision": 2
+      },
+      "design.colors.palette.ink": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.colors.brand_retention": {
+        "source": "user",
+        "revision": 1
+      },
+      "design.colors.preserve_identity_regions": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.colors.protected_roles": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.colors.native_treatment": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.lighting.direction": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.lighting.volume_mode": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.lighting.volume_strength": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.lighting.bevel_strength": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.lighting.specular_strength": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.shadow.cast.enabled": {
+        "source": "planner",
+        "revision": 1
+      },
+      "design.shadow.cast.strength": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.shadow.cast.color": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.shadow.cast.blur_ratio": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.shadow.cast.offset_ratio": {
+        "source": "asset_default",
+        "revision": 0,
+        "derived_from": "design.lighting.direction"
+      },
+      "design.shadow.cast.opacity": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.shadow.contact.enabled": {
+        "source": "planner",
+        "revision": 1
+      },
+      "design.shadow.contact.strength": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.shadow.contact.opacity": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.glow.enabled": {
+        "source": "user",
+        "revision": 1
+      },
+      "design.glow.target": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.glow.color": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.glow.strength": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.glow.inner_ratio": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.glow.outer_ratio": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.glow.preset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.decoration.enabled": {
+        "source": "planner",
+        "revision": 1
+      },
+      "design.decoration.asset": {
+        "source": "planner",
+        "revision": 1
+      },
+      "design.decoration.attach_to": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.decoration.positions": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.decoration.peripheral_ratio": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.decoration.strength": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.decoration.opacity": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.decoration.protect_center": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.decoration.protect_padding_ratio": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.theme_style": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.references": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.art_direction": {
+        "source": "user",
+        "revision": 1
+      },
+      "design.seed": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "applications.extra": {
+        "source": "user",
+        "revision": 1
+      },
+      "other_icons.enabled": {
+        "source": "user",
+        "revision": 1
+      },
+      "other_icons.mask_asset": {
+        "source": "planner",
+        "revision": 1
+      },
+      "other_icons.mask_scale": {
+        "source": "user",
+        "revision": 1
+      },
+      "other_icons.inherit_plate": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "other_icons.inherit_frame": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "other_icons.protect_center": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "ai_material.variant": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "ai_material.max_requests": {
+        "source": "engine_default",
+        "revision": 0
+      },
+      "design.subject.series_version": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.plate.asset": {
+        "source": "planner",
+        "revision": 1
+      },
+      "design.frame.asset": {
+        "source": "planner",
+        "revision": 1
+      },
+      "applications.overrides.alipay.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.dingtalk.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.alibaba.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.doubao.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.toutiao.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.notepad.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.amap.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.ctrip.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.calculator.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.appgallery.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.ucbrowser.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.pinduoduo.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.douyin.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.meituan.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.gamecenter.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.vmall.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.didi.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.meetime.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.ccb.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.quark.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.email.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.wallet.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.jd.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.ximalaya.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.remotecontroller.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.health.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.maps.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.thememanager.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.vassistant.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.fanqie.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.photos.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.himovie.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.abchina.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.baidumaps.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.honorofkings.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.happyelements.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.xianyu.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.ailife.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.tencentmeeting.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.baidu.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.bilibili.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.boc.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.peaceelite.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.litegames.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.qqbrowser.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.wps.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.qunar.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.contact_entry.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.mms.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.clock.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.railway12306.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.baidunetdisk.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.tencentvideo.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.soundrecorder.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.youku.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.qqmusic.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.qqmail.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.finddevice.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.hiskytone.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.kuaishou.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.jcc.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.traffic12123.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.music.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.dianping.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.taobao.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.clouddrive.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.settings.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.xiguavideo.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.iqiyi.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.files.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.xiaohongshu.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.subwaysurf.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.vipshop.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.kugou.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.books.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.icbc.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.simtoolkits.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.hongguo.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.tips.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.weibo.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.browser.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.contacts.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.dewu.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.wechat.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.dataclone.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.camera.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.calendar.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.myhuawei.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.qq.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.compass.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.droittong.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.jianying.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "applications.overrides.totemweather.subject.asset": {
+        "source": "asset_default",
+        "revision": 0
+      },
+      "design.wallpaper": {
+        "source": "user",
+        "revision": 3
+      }
+    },
+    "asset_plan": {
+      "plan_version": 1,
+      "selections": {
+        "subject_series": "classic",
+        "materials": {
+          "default": "materials.sculpted",
+          "subject": "materials.tech"
+        },
+        "plate": "bases.squircle",
+        "frame": "bases.squircle",
+        "decoration": "decorations.none",
+        "mask": "masks.circle",
+        "effects": {
+          "lighting": "effects.lighting.sculpted",
+          "shadow": "effects.shadow.soft",
+          "glow": "effects.glow.none"
+        }
+      },
+      "layers": {
+        "plate": true,
+        "frame": false,
+        "decoration": false,
+        "glow": false,
+        "line": false,
+        "outline": true,
+        "shadow_cast": true,
+        "shadow_contact": false
+      },
+      "adjustments": {
+        "colors": {
+          "palette": {
+            "body": "#E8C89A",
+            "secondary": "#4EF2FF",
+            "accent": "#B87333",
+            "plate": "#0B0D11"
+          }
+        },
+        "materials": {
+          "subject": {
+            "description": "古旧青铜表面带铸纹刻槽与金属拉丝，内缘青蓝冷光",
+            "texture_strength": 0.8
+          }
+        }
+      },
+      "user_overrides": {
+        "selections": {
+          "subject_series": "classic"
+        },
+        "layers": {
+          "plate": true,
+          "glow": true
+        },
+        "adjustments": {
+          "colors": {
+            "brand_retention": 0.75
+          }
+        }
+      },
+      "visual_suggestions": [
+        "sculpted_plate"
+      ],
+      "reason": "青铜星门主题：青铜质感主体/深色底板/青蓝 HUD.edge 光晕。"
+    },
+    "resource_manifest": {
+      "subject_series": {
+        "id": "classic",
+        "kind": "series",
+        "version": "2.0.0",
+        "path": "series/classic.json",
+        "content_sha256": "56b0ceb2525f5bedd0dd521e11188305f567efb6ced54488c738e8c0413cdc1a",
+        "document_sha256": "692c390b46e0265127f2f4735b578746f65a64350ff8471d423b9a924916d080",
+        "metadata_sha256": "2f174a725a070f3474ab1d9a3dda12dc617fcca6bca037c4031183cfa644dd7a",
+        "planning_version": "1.0.0",
+        "defaults_digest": "98883ecfadc336bde12421bd55c1417258f4f3edd3e24f8f0a2dcce7203035d3"
+      },
+      "materials.default": {
+        "id": "materials.sculpted",
+        "kind": "material",
+        "path": "materials/satin.json",
+        "sha256": "d57326d17d5b0b58916ac3a66b3055662609f79f57b3be64805188ae61928d18",
+        "content_sha256": "6dc75a862c72f342282360b237dde1980ebc7fd7abfea72c56c4ce3d58b41163",
+        "metadata_sha256": "a9fd531922d3dab805a6ff77416f4a8bce9bfb356f58999f6dd79bfd61feb95c",
+        "version": "1.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "b5535f79d3e4df94b58a28326134be5d780ac0bd4502b6ca45ee22e082ed6aef"
+      },
+      "materials.subject": {
+        "id": "materials.tech",
+        "kind": "material",
+        "path": "materials/satin.json",
+        "sha256": "d57326d17d5b0b58916ac3a66b3055662609f79f57b3be64805188ae61928d18",
+        "content_sha256": "6e327cd3307200fead0079a61df36c7708fd72eb92da99daf79b8ced0ca06168",
+        "metadata_sha256": "e93c7cae7386a2af954704ed6b7d99a286a9966747f7588553af74de7366cc82",
+        "version": "1.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "1d4df09cf9076d1940b606cd4de0d973a6f36cf4e45f814386ed347a03bd89c3"
+      },
+      "materials.plate": {
+        "id": "materials.sculpted",
+        "kind": "material",
+        "path": "materials/satin.json",
+        "sha256": "d57326d17d5b0b58916ac3a66b3055662609f79f57b3be64805188ae61928d18",
+        "content_sha256": "6dc75a862c72f342282360b237dde1980ebc7fd7abfea72c56c4ce3d58b41163",
+        "metadata_sha256": "a9fd531922d3dab805a6ff77416f4a8bce9bfb356f58999f6dd79bfd61feb95c",
+        "version": "1.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "b5535f79d3e4df94b58a28326134be5d780ac0bd4502b6ca45ee22e082ed6aef"
+      },
+      "materials.frame": {
+        "id": "materials.sculpted",
+        "kind": "material",
+        "path": "materials/satin.json",
+        "sha256": "d57326d17d5b0b58916ac3a66b3055662609f79f57b3be64805188ae61928d18",
+        "content_sha256": "6dc75a862c72f342282360b237dde1980ebc7fd7abfea72c56c4ce3d58b41163",
+        "metadata_sha256": "a9fd531922d3dab805a6ff77416f4a8bce9bfb356f58999f6dd79bfd61feb95c",
+        "version": "1.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "b5535f79d3e4df94b58a28326134be5d780ac0bd4502b6ca45ee22e082ed6aef"
+      },
+      "materials.decoration": {
+        "id": "materials.sculpted",
+        "kind": "material",
+        "path": "materials/satin.json",
+        "sha256": "d57326d17d5b0b58916ac3a66b3055662609f79f57b3be64805188ae61928d18",
+        "content_sha256": "6dc75a862c72f342282360b237dde1980ebc7fd7abfea72c56c4ce3d58b41163",
+        "metadata_sha256": "a9fd531922d3dab805a6ff77416f4a8bce9bfb356f58999f6dd79bfd61feb95c",
+        "version": "1.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "b5535f79d3e4df94b58a28326134be5d780ac0bd4502b6ca45ee22e082ed6aef"
+      },
+      "plate": {
+        "id": "bases.squircle",
+        "kind": "base",
+        "path": "bases/squircle.svg",
+        "sha256": "5f29c6a344a7dce33320ff61bb1adefe11d505e7711082101e7ac78cb728097f",
+        "content_sha256": "00aa6bdd6ba3390cf9136a33f1136fe04135d42be077d6b571977f1fcbb6110f",
+        "metadata_sha256": "faf0db9f3195133e97dbce95d6035495231b27e5edfdea7194d021286d801a55",
+        "version": "2.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "da9dcd7d5c1f2cd7f90c203e759f5a4aa3c4ef255463ed9390669d40de671166"
+      },
+      "frame": {
+        "id": "bases.squircle",
+        "kind": "base",
+        "path": "bases/squircle.svg",
+        "sha256": "5f29c6a344a7dce33320ff61bb1adefe11d505e7711082101e7ac78cb728097f",
+        "content_sha256": "00aa6bdd6ba3390cf9136a33f1136fe04135d42be077d6b571977f1fcbb6110f",
+        "metadata_sha256": "faf0db9f3195133e97dbce95d6035495231b27e5edfdea7194d021286d801a55",
+        "version": "2.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "c9d7f4ae37ddb0f6bd2296245877abed51d02c5e3a8575420d757aa6de661b92"
+      },
+      "decoration": {
+        "id": "decorations.none",
+        "kind": "decoration",
+        "path": "decorations/none.svg",
+        "sha256": "f61edadfcf3356621f5d879396ac1bd01e3c2a7ef4604289bdc282aeaf9f9e9f",
+        "content_sha256": "1654e286e718503f447a26edfce0b4ef3259e0095c992c1c9b22df6918d97f98",
+        "metadata_sha256": "138f0af3ef7704d7f9664ca184b2173239d1fdcac468d84a42303bb044ad5c29",
+        "version": "2.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "01788acc7570685d5c87db323530a215dc1291b086447e5f964e54e398f68eb7"
+      },
+      "mask": {
+        "id": "masks.circle",
+        "kind": "mask",
+        "path": "masks/circle.svg",
+        "sha256": "7126e2a2ab0aa47699b49e69c03a399f4acdf3547c7896a17df5e00c9de917d3",
+        "content_sha256": "1e6f9907ef4501bee94a25e7450e47222df8c45174c9ec1ade702e492f57c852",
+        "metadata_sha256": "38bb6c6c0ccf2fb5a8aacca13ded111e0a2e7fb0e80a233f8428eaae443a41ee",
+        "version": "1.0.0",
+        "planning_version": "1.0.0",
+        "defaults_digest": "eb937966fb4e61a2b0fa3410af3d94f9b78262ed8d094b492ff7475f8c8d3bfc"
+      },
+      "effects.lighting": {
+        "id": "effects.lighting.sculpted",
+        "kind": "effect",
+        "path": "effects/lighting/sculpted.json",
+        "sha256": "a4f320be5c00f6512cb12b1f5736616fcbc3c84ab07e6603a33299ac478cecf5",
+        "content_sha256": "df24e419cd34c2b629b19d97c42ba92ad941a2c621d633801afbe6454f4b0584",
+        "metadata_sha256": "3e44422c483b5910d3d58fad7c43c1171ed9376b756d7da3134552295ea2b033",
+        "version": "1.0.0",
+        "target": "lighting",
+        "planning_version": "1.0.0",
+        "defaults_digest": "2b9ec65df2c7d3b527e22f2b3034fdbfa747e19ecbd675e1a7e742e388050e5e"
+      },
+      "effects.shadow": {
+        "id": "effects.shadow.soft",
+        "kind": "effect",
+        "path": "effects/shadow/soft.json",
+        "sha256": "49ead3aa536f0168c55b78efc0ab503a938c86de61d2538c71680eef1524dc2f",
+        "content_sha256": "e8987cd62140c9be5213be492bfbdf6ff36f287fe4884ec49bf00141564ac95a",
+        "metadata_sha256": "8bde82da913776c9224f780094e4be69a3d4b21c3e6038a13b4f9ddd83c48d24",
+        "version": "1.0.0",
+        "target": "shadow",
+        "planning_version": "1.0.0",
+        "defaults_digest": "673afc82b1193027956ccf6f3e1eb6702be58efcba1a69a15eaf73bf2a35e1bb"
+      },
+      "effects.glow": {
+        "id": "effects.glow.none",
+        "kind": "effect",
+        "path": "effects/glow/none.json",
+        "sha256": "ec712fd8562493225854514fb50123dad57a212d27c2da6495f2521cfa3bcc11",
+        "content_sha256": "7bfbc5092ca5356c8ac5d300fc25a5f666c5499ed0b29b4921c7fb271d048d8b",
+        "metadata_sha256": "96b19e8cf6e316eb5a271e9966a82eb885f39254a307246538b2333fc642b99a",
+        "version": "1.0.0",
+        "target": "glow",
+        "planning_version": "1.0.0",
+        "defaults_digest": "87d31ced396878ff01251cff9ba93ab79c194969701cd8c059df2ce31672e985"
+      },
+      "subjects.alipay": {
+        "id": "subjects.classic.alipay",
+        "kind": "subject",
+        "path": "subjects/classic/alipay.svg",
+        "sha256": "268d79cb296a69db65fa6e872b9a6d13dabc4ee01c748d51bce537eeaa787617",
+        "content_sha256": "0a10774188778f0c29b36a91ef4be2edb9c015cb2c2ddd354c677e9a1e3682ce",
+        "metadata_sha256": "59b74cf7804bba5e65d732fd2dd1a3145230c727501c89a8abaea2adf830f5a8",
+        "version": "2.0.0",
+        "application_id": "alipay",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.dingtalk": {
+        "id": "subjects.classic.dingtalk",
+        "kind": "subject",
+        "path": "subjects/classic/dingtalk.svg",
+        "sha256": "5efef5f7bbce8adf5769dbb1ddf8169844404a96e283abcad9bc04dd6b6419aa",
+        "content_sha256": "d5a54bf3a6ff370c2d0438a56fefb9c1c2672dfae38d8bf81ed07cbe0cd031de",
+        "metadata_sha256": "15d183f42d827ae68756cd64963685c9a246864cc6964da923085955dc42aebc",
+        "version": "2.0.0",
+        "application_id": "dingtalk",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.alibaba": {
+        "id": "subjects.classic.alibaba",
+        "kind": "subject",
+        "path": "subjects/classic/alibaba.svg",
+        "sha256": "efec2a4e9ea6ebc71644e893265c6a388dda6d2432abbf95015153e41b63fdab",
+        "content_sha256": "32a2073cf5b577074c861f9a28c63069de831899f63fa66aeb73a0ec0fdbe8f8",
+        "metadata_sha256": "5927b4b8933883ae8113d9636645b9c1baee546ec4a1e1cd77c7ef9ae525c9da",
+        "version": "2.0.0",
+        "application_id": "alibaba",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.doubao": {
+        "id": "subjects.classic.doubao",
+        "kind": "subject",
+        "path": "subjects/classic/doubao.svg",
+        "sha256": "9ffdcdc324998cd762688bc4c3b22ec4b73e303507e0abc0d5629da68582cac0",
+        "content_sha256": "32c2edfa1a6817481d72fcb171acc5ee79bb3d21f80ad9c1922d100ead2bf9f3",
+        "metadata_sha256": "6484d40bbf46dd65516183725f9e78db2b5bc9c8ed12343c4280fc4d977004e7",
+        "version": "2.0.1",
+        "application_id": "doubao",
+        "series_id": "classic",
+        "compatible_series": [
+          "retro"
+        ],
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.toutiao": {
+        "id": "subjects.classic.toutiao",
+        "kind": "subject",
+        "path": "subjects/classic/toutiao.svg",
+        "sha256": "4dcb88dc0b591d6efaf079ca05cd8854717a49ffccb9556f01a75cba38fe14a8",
+        "content_sha256": "4bb3c4d996083e923b4df94ac9c1c0bb7f296d19f0fae3938ebdf90d18b7a550",
+        "metadata_sha256": "ea6f40663cdd22d91da211ccdb461013b4be50a90fd38d3fc093d50e61ca14fb",
+        "version": "2.0.0",
+        "application_id": "toutiao",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.notepad": {
+        "id": "subjects.classic.notepad",
+        "kind": "subject",
+        "path": "subjects/classic/notepad.svg",
+        "sha256": "601ddf5da5833764a4c87391d0adfe421a453ce51db272f7124acb1f2113f26d",
+        "content_sha256": "e7e3f1f86ddceb4747fbeb04538a23368afd51ebab34b287c1115f0eb409c6fc",
+        "metadata_sha256": "2ae4827c35fc730603f1aac721ac32f566cb537114ad39de69bed991c9b860ae",
+        "version": "2.0.0",
+        "application_id": "notepad",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.amap": {
+        "id": "subjects.classic.amap",
+        "kind": "subject",
+        "path": "subjects/classic/amap.svg",
+        "sha256": "f9f8e0ab61e10709e009920aee4945c5fd2e160814f622545c74d8e44fd94a09",
+        "content_sha256": "7326c5cff44dcad94654b43b7742ef2e3c1d6ce66683f27e591a282e70d112ea",
+        "metadata_sha256": "a784eec375391039d8f6e7130b65c03fd90a559470be4ac6fcf006d050e429d4",
+        "version": "2.0.0",
+        "application_id": "amap",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.ctrip": {
+        "id": "subjects.classic.ctrip",
+        "kind": "subject",
+        "path": "subjects/classic/ctrip.svg",
+        "sha256": "d2557a0d8195f38b271dc3c9f0804f4c99ce998a739705af3fcd18424b40e298",
+        "content_sha256": "9432a95660e8a9aee2ca0c59d75daff8abcc238490b8bdf114a1768258f5f77e",
+        "metadata_sha256": "e2a2d2adc01b486e4d9c5865e1def333e0e4dad1fb4c5a9814e2004b7a6b3823",
+        "version": "2.0.0",
+        "application_id": "ctrip",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.calculator": {
+        "id": "subjects.classic.calculator",
+        "kind": "subject",
+        "path": "subjects/classic/calculator.svg",
+        "sha256": "f2e1da6ba37b27d2c555f75b73099a7ee520d94cee55bfd21f1951c1c0bedcac",
+        "content_sha256": "c43e05197ed51e29ced3b77b0c822d2c0c43224721add4100cc6ce5b3845938e",
+        "metadata_sha256": "0e29ea48284d480e1cdd30130c1411590fdda61f1fdaf9cc104500c30b2f43d1",
+        "version": "2.0.0",
+        "application_id": "calculator",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.appgallery": {
+        "id": "subjects.classic.appgallery",
+        "kind": "subject",
+        "path": "subjects/classic/appgallery.svg",
+        "sha256": "bf9686a2b94f0e75d250d5987371a0dc64a6ae342421de708ed19f3c1b709c2d",
+        "content_sha256": "dc66189b938460963382ac04a37651c28fa1bc023ed1364e682a848f97e0ffe4",
+        "metadata_sha256": "2c86ed7660aebb8fe1dc0762d697b9f8b3e397fbf512d04290f723ac538dd6fe",
+        "version": "2.0.0",
+        "application_id": "appgallery",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.ucbrowser": {
+        "id": "subjects.classic.ucbrowser",
+        "kind": "subject",
+        "path": "subjects/classic/ucbrowser.svg",
+        "sha256": "e24774930b44ec679a5bb3fb5508e5176e172f46fc85afc721296e47b88b041e",
+        "content_sha256": "c4ff525e2f6642e2a3a72dac2a633dfddef6ab9eadddfa682220448005fa636c",
+        "metadata_sha256": "5f7aa576234ee999e615ebe15f3bb624151e68202cb470fabc351d2e250f6422",
+        "version": "2.0.0",
+        "application_id": "ucbrowser",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.pinduoduo": {
+        "id": "subjects.classic.pinduoduo",
+        "kind": "subject",
+        "path": "subjects/classic/pinduoduo.svg",
+        "sha256": "7b85223ad569f9d8616c2a99074ed0ab0cb7348a8d15f50ccb29a291d192cb20",
+        "content_sha256": "e51c6f43bf8676c714e5ce45a1a71b906740aab10296712e375fa4c73c448060",
+        "metadata_sha256": "904286d5d7849542a6f063da0ea73b7a348695a5b117ec03d41c42552a0d0755",
+        "version": "2.0.1",
+        "application_id": "pinduoduo",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.douyin": {
+        "id": "subjects.classic.douyin",
+        "kind": "subject",
+        "path": "subjects/classic/douyin.svg",
+        "sha256": "90c6c498978111f0911397c8cfe95b0a542e125f3b0c46cf3116cff429bcfb92",
+        "content_sha256": "bd199b1ef2969351472b212c8962c66ee838e0259abea0428974ccedb6f41237",
+        "metadata_sha256": "b195c4990ca7a4c2fbd143c929dbefb8354c57a2fbbcd91e9c6e6ea4df4a8908",
+        "version": "2.0.0",
+        "application_id": "douyin",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.meituan": {
+        "id": "subjects.classic.meituan",
+        "kind": "subject",
+        "path": "subjects/classic/meituan.svg",
+        "sha256": "f102117c34bca6042685ec0c9dff1e096a713e35c79c0ea8619aa339aad1f874",
+        "content_sha256": "5d47ac37e4a018bbb93ccbbbee8ce4a8137f10778132cc8e40f430a693199537",
+        "metadata_sha256": "5e746e5573007e2af531229a06baef8de906de596105f74833920ecb91dd0d4e",
+        "version": "2.0.0",
+        "application_id": "meituan",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.gamecenter": {
+        "id": "subjects.classic.gamecenter",
+        "kind": "subject",
+        "path": "subjects/classic/gamecenter.svg",
+        "sha256": "1a3b34f2617f5880d24206ec70dc459b7e426225df457aa3572fe2cf58c8b03c",
+        "content_sha256": "cd707f9eddfd846acf338e4ec6da3466ddb91bbfd6402e0bd4677a93fe192be1",
+        "metadata_sha256": "0a4251cd3cab97d4b906cb81f472fbabdbd79d77d6bffd6382fcf8d16f46616d",
+        "version": "2.0.2",
+        "application_id": "gamecenter",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.vmall": {
+        "id": "subjects.classic.vmall",
+        "kind": "subject",
+        "path": "subjects/classic/vmall.svg",
+        "sha256": "e9991382dc3b77c37f327b3d15e59b97b1f758dcae17a6d458186a5802dcfde5",
+        "content_sha256": "212d0db44c58da077d13511cb031dcea7d3f02d3737aee582996e798286d4bc4",
+        "metadata_sha256": "104912668cf168dcb7fd21ff7533b89f43fe8390d6d4d9aefc3e0a5f993df980",
+        "version": "2.0.0",
+        "application_id": "vmall",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.didi": {
+        "id": "subjects.classic.didi",
+        "kind": "subject",
+        "path": "subjects/classic/didi.svg",
+        "sha256": "af32a6653aabc6351157ff8297eb586c05b26d66b017dc99c79f84b3bc4f3366",
+        "content_sha256": "a125b98d403d4c81b61e44e1a15700a737b297ac9f7b5774262b10367797ad60",
+        "metadata_sha256": "487dd56d4cc1402fee2cb16ca209c39000d9d48626c25665e6a48ce57095b0c4",
+        "version": "2.0.0",
+        "application_id": "didi",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.meetime": {
+        "id": "subjects.classic.meetime",
+        "kind": "subject",
+        "path": "subjects/classic/meetime.svg",
+        "sha256": "0366e9e0e83cb404e5b0c0e3e263181727dc503a070b25b9b4f58d4095b317f1",
+        "content_sha256": "165d25c8fbb0542c7c1f9b9b8ead0c42656f1d0e4bd2dcb848c7677f3a4b8bf5",
+        "metadata_sha256": "b79667f891e44e4ba6da9f4807546d86e47a5e9f5ad6aeea129d3d51507f9437",
+        "version": "2.0.0",
+        "application_id": "meetime",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.ccb": {
+        "id": "subjects.classic.ccb",
+        "kind": "subject",
+        "path": "subjects/classic/ccb.svg",
+        "sha256": "ba41c8b0f09766487f3fda5662c3adad12838b144f9564c8304ef266a031a8c9",
+        "content_sha256": "990d2e1f7d017772a4646fc8db2118ed1ddec3d26159ae73d0ffca48dce41b7c",
+        "metadata_sha256": "a2228c591bccd80b5db0966ced5187444a2948f8832b74620f2872499f4441c4",
+        "version": "2.0.0",
+        "application_id": "ccb",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.quark": {
+        "id": "subjects.classic.quark",
+        "kind": "subject",
+        "path": "subjects/classic/quark.svg",
+        "sha256": "fb35e742cb3a172c0df721923de770c6e550f44509ccf21948de17759399a8d3",
+        "content_sha256": "62bb6e65389d5dca3c4ea9f79f4dfb1116cf39fae379d2f813e8112eab59caaf",
+        "metadata_sha256": "8970f8056052943f5e5aaac63c582b3bda1acc60bb830f0bddac610454b4bb8a",
+        "version": "2.0.0",
+        "application_id": "quark",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.email": {
+        "id": "subjects.classic.email",
+        "kind": "subject",
+        "path": "subjects/classic/email.svg",
+        "sha256": "6ee5f625ecd05994712f082a9011accd9d0ae6e1cadc138f8e250466ad972d80",
+        "content_sha256": "eeffecaa24ba24a75dddbe9b516c4d51b5105cf7fa30f6200fb8a4efb7afc2c8",
+        "metadata_sha256": "bb79c2b0acfab9d85609c2db61a882f3e187458539c524aaa06c50085771282e",
+        "version": "2.0.0",
+        "application_id": "email",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.wallet": {
+        "id": "subjects.classic.wallet",
+        "kind": "subject",
+        "path": "subjects/classic/wallet.svg",
+        "sha256": "af524afa64d112cc98cead89217bd73f33faa5cfa7e8bb688e9aad17b4d31f1b",
+        "content_sha256": "84cd256454ed410350759ae43332bde967b81d4b9c3dd23f30b2075eb1d5c7a2",
+        "metadata_sha256": "a1895d11d27cf7845ee3ab67ee06fec9cd877549f194228fcc9546ca33a1d247",
+        "version": "2.0.0",
+        "application_id": "wallet",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.jd": {
+        "id": "subjects.classic.jd",
+        "kind": "subject",
+        "path": "subjects/classic/jd.svg",
+        "sha256": "52fdd161b38409122aef7e7765f3eeee0cbae3f78c22707d3456671ff53dcf0f",
+        "content_sha256": "1df03d7301f64906708755b59008497037b52642e70fab5f94e0b72025b8954b",
+        "metadata_sha256": "a67ab74b5607c053fa71503f9b6389fc0233138bf214dc8596d8fec935c27c63",
+        "version": "2.0.0",
+        "application_id": "jd",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.ximalaya": {
+        "id": "subjects.classic.ximalaya",
+        "kind": "subject",
+        "path": "subjects/classic/ximalaya.svg",
+        "sha256": "73202a6e7cd586f490b6d5ca63cc773f694327bf66c5d304eaf082b4502d9fb0",
+        "content_sha256": "0fbb86184091c7854aa660c7878c071bd2fac285eefc753cdb36b36938ddea11",
+        "metadata_sha256": "615e778d6c5e9dd226d4fb903315c3d13ff2b9a3d2baf5ed912035d70488cce3",
+        "version": "2.0.0",
+        "application_id": "ximalaya",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.remotecontroller": {
+        "id": "subjects.classic.remotecontroller",
+        "kind": "subject",
+        "path": "subjects/classic/remotecontroller.svg",
+        "sha256": "b7bc09ff60620eaa5bd64c06be8f0e4ca18fa872e04ced43a28b32213675ab66",
+        "content_sha256": "f9da454e70ce5d6b8739b62cbb6ec3b624024424cb19cd635efb4cc453abbf42",
+        "metadata_sha256": "ee36f995fb0edb79646a810f40eeb9d266617e267b490e6c7c978e353cc12ef4",
+        "version": "2.0.0",
+        "application_id": "remotecontroller",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.health": {
+        "id": "subjects.classic.health",
+        "kind": "subject",
+        "path": "subjects/classic/health.svg",
+        "sha256": "67f174f0a03ecf31b26b37983e5ce68c01a1af047aaa2ff8767b3e8ee4f05405",
+        "content_sha256": "72c87c286bd281e10836018bd8aecfb37e0c1dc720b420c45fbccd01caf96378",
+        "metadata_sha256": "27e87e77a468a32ccaf06b018adf82243d23faf432aec74d5eaf1cabff364287",
+        "version": "2.0.0",
+        "application_id": "health",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.maps": {
+        "id": "subjects.classic.maps",
+        "kind": "subject",
+        "path": "subjects/classic/maps.svg",
+        "sha256": "42b9eea77e44d684f6ec4cac8f52c88efb6b01a12e55ebc63a83de9d93456158",
+        "content_sha256": "3e63a794ffe9457ab5745f70ed13501845237a843a23e938f7b092f5f305866c",
+        "metadata_sha256": "dd2e30e179d33e6095fbac74fc45081ba9f8ff0b6f9c97b25f2717e0562bf08d",
+        "version": "2.0.0",
+        "application_id": "maps",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.thememanager": {
+        "id": "subjects.classic.thememanager",
+        "kind": "subject",
+        "path": "subjects/classic/thememanager.svg",
+        "sha256": "6ac656ce66e749620ccad15296b6eba55d58813274df04cadbeefdd0d1ecf745",
+        "content_sha256": "5407520386cacaf2572ef2771477c6c5011245f19f14c4a8a2b3e746b0dd6667",
+        "metadata_sha256": "3ef20fbd3bba4b73ec2586bf4bd349a267811f8ab0625749b409ba6cd8586c9a",
+        "version": "2.0.0",
+        "application_id": "thememanager",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.vassistant": {
+        "id": "subjects.classic.vassistant",
+        "kind": "subject",
+        "path": "subjects/classic/vassistant.svg",
+        "sha256": "02c428455a8eb0835e4c188ac7310259ebe2228396d75c07d9672e3b3ecdb285",
+        "content_sha256": "8215d096c8ad9e28f418fa695ac2493d8fdfeed1735133e8e83fb8caa02d4ade",
+        "metadata_sha256": "daf50bcd03133359a5eff1dd5aad179885a2aa0c9389922efd5b03289a34f5ad",
+        "version": "2.0.0",
+        "application_id": "vassistant",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.fanqie": {
+        "id": "subjects.classic.fanqie",
+        "kind": "subject",
+        "path": "subjects/classic/fanqie.svg",
+        "sha256": "02a24e114d41a2c1c2b4e0859731300dfa79632d4957085220386db88d596e62",
+        "content_sha256": "334ef03a83610059e8209a9b30a22584d03f663441bf5b95131f378f00200577",
+        "metadata_sha256": "c82ac1363f2a7c140da71ab268bdcb7c3064360fa9f6c0e4ff0c459555bc12ff",
+        "version": "2.0.0",
+        "application_id": "fanqie",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.photos": {
+        "id": "subjects.classic.photos",
+        "kind": "subject",
+        "path": "subjects/classic/photos.svg",
+        "sha256": "af12449df53f80e376f31a41dbf3ba37c7ceb7480559d0b3af8cd91ccb0761fd",
+        "content_sha256": "f66f54a4576a2862f821d7888a413acf4d4f43d06f955cb3a92765905df07947",
+        "metadata_sha256": "5c12aa5698d89848183ca9f5744c2466d1d084c1df7e9c2377c8685a4e8dbe14",
+        "version": "2.0.0",
+        "application_id": "photos",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.himovie": {
+        "id": "subjects.classic.himovie",
+        "kind": "subject",
+        "path": "subjects/classic/himovie.svg",
+        "sha256": "9bde327eb66206358daf8d720ec466f03f0042404cfeaf16c5b3d692bd43749e",
+        "content_sha256": "a949c8c6e42630158d233f448dc48d22c335dd9f319aa7b2bfc7dfe027c7e56d",
+        "metadata_sha256": "da12308c433c3527d75c9eaa64c4fdab37aed296ee7e0113302ce81fcdcddb7a",
+        "version": "2.0.0",
+        "application_id": "himovie",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.abchina": {
+        "id": "subjects.classic.abchina",
+        "kind": "subject",
+        "path": "subjects/classic/abchina.svg",
+        "sha256": "679b0f3c7a68a61efe3580ca865090ae05d45e17cbab947d9e9f0c8b4c4e762f",
+        "content_sha256": "8109ba0e95e4ea129187c8889bde825b107edf893409a757d8059f601a2179e5",
+        "metadata_sha256": "74849eab4be60adcff233fce37bf78f8c4ee3a926a2980195ef4c4328730d27e",
+        "version": "2.0.0",
+        "application_id": "abchina",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.baidumaps": {
+        "id": "subjects.classic.baidumaps",
+        "kind": "subject",
+        "path": "subjects/classic/baidumaps.svg",
+        "sha256": "44ec749838102bfb0e7377a1bf3843fc236300f7e3fe5623591f4bdd2659b205",
+        "content_sha256": "24af5bb48eea8ca8e38ed6f7db6badf0d5485eebc34024703a1501d10f29efe5",
+        "metadata_sha256": "71627ac96939bf149ab6c491166d6c328a8036cc64cffb25c78cbe4307fce308",
+        "version": "2.0.0",
+        "application_id": "baidumaps",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.honorofkings": {
+        "id": "subjects.classic.honorofkings",
+        "kind": "subject",
+        "path": "subjects/classic/honorofkings.svg",
+        "sha256": "0227cc01f23501b052f398187956b669c98587793515d27af03948efc225f8e1",
+        "content_sha256": "59f2abc6171331807044451302ed3ce2822708fc0e59248dbf33a59e37bb7b4b",
+        "metadata_sha256": "0d0000f9d842bd20a6aed72fc8ad9caa2fc60de8b86218cc95c55913b5c0a8c1",
+        "version": "2.0.2",
+        "application_id": "honorofkings",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.happyelements": {
+        "id": "subjects.classic.happyelements",
+        "kind": "subject",
+        "path": "subjects/classic/happyelements.svg",
+        "sha256": "7d206d1a0a635e4ef9cf11481468350017a75e0001a218ee5f13968d31f41719",
+        "content_sha256": "c9783408bc634c67afba9434474b899853d11b43ab49c9f5e1063d17f40b3fea",
+        "metadata_sha256": "758912c533ccc5d5159e4c1124be6280f0692e4d2a8d78bb77b1fe816ff71d33",
+        "version": "2.0.1",
+        "application_id": "happyelements",
+        "series_id": "classic",
+        "compatible_series": [
+          "retro"
+        ],
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.xianyu": {
+        "id": "subjects.classic.xianyu",
+        "kind": "subject",
+        "path": "subjects/classic/xianyu.svg",
+        "sha256": "a3c2fdb1ce87c159e09d0cb63c7cb179a34d603f2e054b44847a6d2c04f3e656",
+        "content_sha256": "2d45128346305fd0236b85f471172d95c198b4542472f4259eab88a1156003ef",
+        "metadata_sha256": "4d3feff661cefd0a986d5e9e4a15841a048d7605512212324063e5c3dcffaa2b",
+        "version": "2.0.0",
+        "application_id": "xianyu",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.ailife": {
+        "id": "subjects.classic.ailife",
+        "kind": "subject",
+        "path": "subjects/classic/ailife.svg",
+        "sha256": "1b20a9aea486c3a4156510dc440e0e932518903e141e20ee806d1173f054c577",
+        "content_sha256": "7abded8d8c0777344ca25c6d49b99fc506cef2f0c526415f1f5ce1a38bc287c6",
+        "metadata_sha256": "3690d292d91231b5621f360cd0563b6d723774f1722217102f6ab30f41a0f39d",
+        "version": "2.0.0",
+        "application_id": "ailife",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.tencentmeeting": {
+        "id": "subjects.classic.tencentmeeting",
+        "kind": "subject",
+        "path": "subjects/classic/tencentmeeting.svg",
+        "sha256": "96578acc8578a1d99fb2550f3295ce75c63bb2edc05ccd4f5159c6217c759d8d",
+        "content_sha256": "d23892143f64debb1484ccc4a3793a63a9ab4bd8169b90f6a779fbfc2a7a85df",
+        "metadata_sha256": "2d1a20157bc9e7f940c14aec1ac28e1d2871243d28dec10386482de571659985",
+        "version": "2.0.0",
+        "application_id": "tencentmeeting",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.baidu": {
+        "id": "subjects.classic.baidu",
+        "kind": "subject",
+        "path": "subjects/classic/baidu.svg",
+        "sha256": "d33afb6c4c08e19b65c92a97549648cb3f5f0dfa295ac3e4aa92df7128731045",
+        "content_sha256": "d85abaae697f78a8853b4c9a2de501c71f23daecc629a29dbc11e5a60f0e54ed",
+        "metadata_sha256": "2345444a350d9137be5877935fc617123883697e73b20246a492c7b50da5b9da",
+        "version": "2.0.0",
+        "application_id": "baidu",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.bilibili": {
+        "id": "subjects.classic.bilibili",
+        "kind": "subject",
+        "path": "subjects/classic/bilibili.svg",
+        "sha256": "51c526e37ae461938fc138493095647f388f7f5282be454c10350437f2bf62ff",
+        "content_sha256": "0004c2e6fc4e513e535c99b5b8633406efe1f64e08830a371af40df780d8f32d",
+        "metadata_sha256": "0e644f80e5ef32ea80c4719ab31998905962a407ffe8a453efc2c9cc8c51366c",
+        "version": "2.0.0",
+        "application_id": "bilibili",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.boc": {
+        "id": "subjects.classic.boc",
+        "kind": "subject",
+        "path": "subjects/classic/boc.svg",
+        "sha256": "5661d65e5842440da7666be8aa553702d179c93211ce20f72a23164006459b0c",
+        "content_sha256": "4d8ebcf74bfb4fe9905f9967a7b02779ae9b0606a756b8aa1c5cbb301cbd2f06",
+        "metadata_sha256": "96699671e08d5d43688866eb49ec90b9a4c3b56b182cf70d334df92fdc647f56",
+        "version": "2.0.0",
+        "application_id": "boc",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.peaceelite": {
+        "id": "subjects.classic.peaceelite",
+        "kind": "subject",
+        "path": "subjects/classic/peaceelite.svg",
+        "sha256": "1c7dd719f5710a79bbe3450093480ea0f0e0ebadc0402b5058b87b88eb81ea9c",
+        "content_sha256": "11003a4e0b687687a44d95e2557b6c977b61250f6c2d8b550b1e35adfac0de40",
+        "metadata_sha256": "dbbf192e7179c5af4a337785af6e0f20283e119fb50e301031466f1d59a7785f",
+        "version": "2.0.2",
+        "application_id": "peaceelite",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.litegames": {
+        "id": "subjects.classic.litegames",
+        "kind": "subject",
+        "path": "subjects/classic/litegames.svg",
+        "sha256": "e15ccfbfd23ce2a286e64e7d58628928c4ec9ef7797dda21f27e642fd03a201f",
+        "content_sha256": "6a74e00d9b72927edd51010ee2125c2be502612604832ef053d8c19655d934b6",
+        "metadata_sha256": "07358dae2b73280a91f2f2b417fd5f29b5bb5e6f7cc7f84311b1b4b774bc3628",
+        "version": "2.0.2",
+        "application_id": "litegames",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.qqbrowser": {
+        "id": "subjects.classic.qqbrowser",
+        "kind": "subject",
+        "path": "subjects/classic/qqbrowser.svg",
+        "sha256": "23c20c95d263680605491183a588f87213f0a846e91e079274ce1458da57b644",
+        "content_sha256": "a8ab3fc4b2d7553e9511cb13b47dd4bdf1ea948e53de9429cc029679530a4cf8",
+        "metadata_sha256": "b23f0799210419c0d82679cd7bbc12029db0e480deb397202adaab7eaaed9ae7",
+        "version": "2.0.0",
+        "application_id": "qqbrowser",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.wps": {
+        "id": "subjects.classic.wps",
+        "kind": "subject",
+        "path": "subjects/classic/wps.svg",
+        "sha256": "fd72ebb3182a0ea9a71260aa4fec4032c679761c1064de42a2a5e373a2df19d3",
+        "content_sha256": "c3aede44d9aefb49bc249ac1eaafc81f7c72ca7c7ff0f0483921c289b1a740aa",
+        "metadata_sha256": "58427ccb41a795483dd4245e74b5eebbe08f11e95c518bdc4fc8837356a1d900",
+        "version": "2.0.0",
+        "application_id": "wps",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.qunar": {
+        "id": "subjects.classic.qunar",
+        "kind": "subject",
+        "path": "subjects/classic/qunar.svg",
+        "sha256": "0f3ab35d0f24e8db631226f3660b00a9f0ae820bf5d974d2582002c59d5abfb2",
+        "content_sha256": "a60b9a30bd7a9b43645f595bdbf8cf299d6c9adb9993eae750086edceb2bee40",
+        "metadata_sha256": "aa7dffbcb20f0f529f6c77dc8bf27d597fe5dac5e58529eb6cc5cea348668ebf",
+        "version": "2.0.0",
+        "application_id": "qunar",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.contact_entry": {
+        "id": "subjects.classic.contact_entry",
+        "kind": "subject",
+        "path": "subjects/classic/contact_entry.svg",
+        "sha256": "4885bfffd20a19ea51100c4dfecb4a88201e629b51b2d9faa3d1d056efdec698",
+        "content_sha256": "27ab556caa59e3a5a9782326600ba90e19c163d214347dd739e3091c1c2eb73d",
+        "metadata_sha256": "546bd2fb5f35a250d6855f061e8646ceb578c0bccb6423e9fd628bb30c30113e",
+        "version": "2.0.0",
+        "application_id": "contact_entry",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.mms": {
+        "id": "subjects.classic.mms",
+        "kind": "subject",
+        "path": "subjects/classic/mms.svg",
+        "sha256": "2d2ade7db7281124e215214371973a315a308f95fa46d747c25cf6312c8a2289",
+        "content_sha256": "b395f765ef1c49dc136a0901f7bfa819d60cc044512a9db6888f68403490277e",
+        "metadata_sha256": "be57bb9143de7f6c7868686d0d60bbc58a3413ba510c59d17df996d6e6d3c600",
+        "version": "2.0.0",
+        "application_id": "mms",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.clock": {
+        "id": "subjects.classic.clock",
+        "kind": "subject",
+        "path": "subjects/classic/clock.svg",
+        "sha256": "e21491e74e396e6f9a73e148f745a22bdfb9de91c3f89db1543c58779e5dfa9c",
+        "content_sha256": "ec686fd0d82c70dcb9b4098a1a601a8576aef68e57d08ac68eb0b62584d3b792",
+        "metadata_sha256": "9663f8977511f1caa17505d7256b310932acd8d876e0293dbdee61526b2f1d12",
+        "version": "2.0.0",
+        "application_id": "clock",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.railway12306": {
+        "id": "subjects.classic.railway12306",
+        "kind": "subject",
+        "path": "subjects/classic/railway12306.svg",
+        "sha256": "ab17f08dc06a1dbe545050f054148deca20341a42957001667c8f96bfd3ed39e",
+        "content_sha256": "e6c196cdedf4441e0c8f942a181e9f109c80ed97540fe62874977b7fb4429fc7",
+        "metadata_sha256": "f8b20c3e427c851949f181c0034dfcd63d5e1757d1e3b62d312437f1ee66b782",
+        "version": "2.0.0",
+        "application_id": "railway12306",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.baidunetdisk": {
+        "id": "subjects.classic.baidunetdisk",
+        "kind": "subject",
+        "path": "subjects/classic/baidunetdisk.svg",
+        "sha256": "fbbe8bb7bccece107e0fd3138391205b71becf32897a661b648ccf2494a0a7d9",
+        "content_sha256": "930ed7f1f07ec250b6a6cce900a074cc7295039738b24240ce21bc9f40a658c6",
+        "metadata_sha256": "d581b8e8a07cad777969c8e2dba99fa31b4eb83c601b6a53582e109e062117e6",
+        "version": "2.0.0",
+        "application_id": "baidunetdisk",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.tencentvideo": {
+        "id": "subjects.classic.tencentvideo",
+        "kind": "subject",
+        "path": "subjects/classic/tencentvideo.svg",
+        "sha256": "3a7a9988fa7d6fd3410a590dc1ef529911186d8f2ab8e8e9620c9c63a86b81d2",
+        "content_sha256": "7e73a2ae3436e30bb7542cfc605e01b556e531de35ae342daa40c0d261233872",
+        "metadata_sha256": "baefd186772fec5302be41d4b5ff901e80b4835b952ce37754ac4a268e9055a4",
+        "version": "2.0.0",
+        "application_id": "tencentvideo",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.soundrecorder": {
+        "id": "subjects.classic.soundrecorder",
+        "kind": "subject",
+        "path": "subjects/classic/soundrecorder.svg",
+        "sha256": "95c20b523a12a13172cac18c14fcf98948f2d3b4c6a4b20fa36c0fcf3a17e282",
+        "content_sha256": "86655294051c939ec9d3f8a3c29372ce43a4c1dcb1bb1b49fb5ce8d364c3fb50",
+        "metadata_sha256": "82df3a169af031081b18da50ef02c3dde68562044a25e58456c6b70986fe5f14",
+        "version": "2.0.0",
+        "application_id": "soundrecorder",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.youku": {
+        "id": "subjects.classic.youku",
+        "kind": "subject",
+        "path": "subjects/classic/youku.svg",
+        "sha256": "230d5c33b5a8659a90c3abe14c204246a32b1cc1b4205c07b8cf17cb87bfcd78",
+        "content_sha256": "fafec91b0eb5522d87133960aa18e477d0b1f66fec49aa32775e13f581c2affc",
+        "metadata_sha256": "b62902beb663da9c130be80ed795934f276c17158d309fda7a5a4c04944ff8e8",
+        "version": "2.0.0",
+        "application_id": "youku",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.qqmusic": {
+        "id": "subjects.classic.qqmusic",
+        "kind": "subject",
+        "path": "subjects/classic/qqmusic.svg",
+        "sha256": "f4cd35e4b39725be23119f63b6a72221891a0bbce57ae77d8e291dc814c1f2dc",
+        "content_sha256": "9b329cbae9a703a4ff978a9d2e86ce6d7fb32f9eefea779d621910ff09fc0cf2",
+        "metadata_sha256": "060bc7a72e51687d896f8077ade177d65e3d18d649fce7bf2f569f0a6a59006f",
+        "version": "2.0.0",
+        "application_id": "qqmusic",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.qqmail": {
+        "id": "subjects.classic.qqmail",
+        "kind": "subject",
+        "path": "subjects/classic/qqmail.svg",
+        "sha256": "86958ba03905990013c41df8e0371cb1aaa253ae9136651d04eec8d36b05bcaf",
+        "content_sha256": "8ffbe4a789e2f156bc16a8ab2c2b321666b980b585410af121235ac1c9b971e5",
+        "metadata_sha256": "47b72dac5125aa5bd012d426d287664f7d14fc149e41ed2058522e7210e783c3",
+        "version": "2.0.0",
+        "application_id": "qqmail",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.finddevice": {
+        "id": "subjects.classic.finddevice",
+        "kind": "subject",
+        "path": "subjects/classic/finddevice.svg",
+        "sha256": "42faa3400e8da636eb2b418dfbb5ceef2c25381e37e75d212279ff88e5e6a96b",
+        "content_sha256": "fc9e75a3d4775a852da2a2a79d3942d9aaf419b86e7b5d0b400636defc4fe7b2",
+        "metadata_sha256": "63600ea06c2ae7bb5651c7bca384d2977102a0bd7bb3708ef8c519d226ad6092",
+        "version": "2.0.0",
+        "application_id": "finddevice",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.hiskytone": {
+        "id": "subjects.classic.hiskytone",
+        "kind": "subject",
+        "path": "subjects/classic/hiskytone.svg",
+        "sha256": "c2248df834fc017c0abf9372e19266d56907366274d011c0e135a7d8b36a1fc0",
+        "content_sha256": "887e66d00c421f0ef7e7e63530333925eec18a30002a96fc385284f6b8d4cfbf",
+        "metadata_sha256": "cb5c260d867a97dbbe89a0b1f99cb523e4b088468de210a43dff8de0f5f72f1d",
+        "version": "2.0.0",
+        "application_id": "hiskytone",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.kuaishou": {
+        "id": "subjects.classic.kuaishou",
+        "kind": "subject",
+        "path": "subjects/classic/kuaishou.svg",
+        "sha256": "da847a156d0b8d7e68ceacdb3ca9a7c60bccfd709c6a10d1171fa07b11acf7b9",
+        "content_sha256": "b0d9838742c95a6a2e0fc4aa894cf99d55ab15e1f933cdb8ae53dba0e965eda7",
+        "metadata_sha256": "d34834d485b7d211d56cdb83d1276517bb65679213f02e64c375a665fda8c932",
+        "version": "2.0.0",
+        "application_id": "kuaishou",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.jcc": {
+        "id": "subjects.classic.jcc",
+        "kind": "subject",
+        "path": "subjects/classic/jcc.svg",
+        "sha256": "9247a44fda3ec9fd6ef73b00eaf34361cc9a7b9157e751891b2e0170ded5b11b",
+        "content_sha256": "7c807fc9b9d5303373f28ea3a6918c7dc5e4d9201c3d7e27e19a4a051da979dc",
+        "metadata_sha256": "c19cb0879ee51575948a16250052eb23eb7be4e602caf5b93ff1a43329f1b1e5",
+        "version": "2.0.2",
+        "application_id": "jcc",
+        "series_id": "classic",
+        "compatible_series": [
+          "retro"
+        ],
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.traffic12123": {
+        "id": "subjects.classic.traffic12123",
+        "kind": "subject",
+        "path": "subjects/classic/traffic12123.svg",
+        "sha256": "b54de34ec42df8688faefc45039b9e71988dbdbfee817f2f5ec1b0e1373ee8f5",
+        "content_sha256": "84e22a1e3392e2947a869ebc79882ba234ee7978b71f33d03d540d8ff88ac7d0",
+        "metadata_sha256": "2da81734111566b91b78bf3fbbba0e9921bf42f838f63a88054d7f39699cb9a3",
+        "version": "2.0.0",
+        "application_id": "traffic12123",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.music": {
+        "id": "subjects.classic.music",
+        "kind": "subject",
+        "path": "subjects/classic/music.svg",
+        "sha256": "c02d61be582c88e10f7248020bd9e8d1d1d13a729b9f1c2ceab76397d0915cb6",
+        "content_sha256": "e0b57b5de1bf3fb212d71e49ecdd74a8ba5b974910f712b1c7cfcbfcc923db18",
+        "metadata_sha256": "070584fe835cb542ea71acd46acaa3748d67248ba23f14a9a5fe01e00322a41f",
+        "version": "2.0.0",
+        "application_id": "music",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.dianping": {
+        "id": "subjects.classic.dianping",
+        "kind": "subject",
+        "path": "subjects/classic/dianping.svg",
+        "sha256": "3ba89fb80cbe72dbee9fb38cdb8deb615396b68c6c261fa4316cbdd886144eba",
+        "content_sha256": "5e00388f8804edef9fa775db6f432e6131a67621986c2f51337d70355b5bcda3",
+        "metadata_sha256": "3631fb7b8ae406c92bd7e131f35918af7974af41bfd4834634c0621d9a399051",
+        "version": "2.0.0",
+        "application_id": "dianping",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.taobao": {
+        "id": "subjects.classic.taobao",
+        "kind": "subject",
+        "path": "subjects/classic/taobao.svg",
+        "sha256": "a6f366acc4f7d4c40bafc0ed18d4305d8a18f13176946a423cba345e0916ba7c",
+        "content_sha256": "074dac70a4c2f17e9b1735bc235cbec67e7426147e61e2c443e6b0bfce853a60",
+        "metadata_sha256": "2fd3e2abbfb6be49ebaa0099660b423cc01445b5e852314b20265e255fedd6aa",
+        "version": "2.0.0",
+        "application_id": "taobao",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.clouddrive": {
+        "id": "subjects.classic.clouddrive",
+        "kind": "subject",
+        "path": "subjects/classic/clouddrive.svg",
+        "sha256": "410d26839d5bd3134fe6339ee1bb2a29f553ae222ea5419ce959755ef9ed69aa",
+        "content_sha256": "f5312cb9a0f6a275a612a2403cadb6f78b3ec70985a632ab7c5b442a90d3cb5a",
+        "metadata_sha256": "5e6cd24878549de795118d1f29f6e662d53d1f362ebf4244860cac65ad3be7e7",
+        "version": "2.0.0",
+        "application_id": "clouddrive",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.settings": {
+        "id": "subjects.classic.settings",
+        "kind": "subject",
+        "path": "subjects/classic/settings.svg",
+        "sha256": "41673989f4d075833f19b2570353652d069d0496afb53bb256bfbcf7b943512b",
+        "content_sha256": "e61cc69a05853115c76891188bfc2d7f30ec9a3985c6fc0290c45153925f9e9e",
+        "metadata_sha256": "0f3a6e9e1aa363020467698c3425106287808f23bdf0e44e13d61021f41a73a4",
+        "version": "2.0.0",
+        "application_id": "settings",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.xiguavideo": {
+        "id": "subjects.classic.xiguavideo",
+        "kind": "subject",
+        "path": "subjects/classic/xiguavideo.svg",
+        "sha256": "45e7dc15bde7a986dc0557ed306a5f513f16ed626bedc8cd091f162fb462e777",
+        "content_sha256": "4368d874171f425f91d285ce41364615bf4a9412d5ad47592c3ff0b173d16c0d",
+        "metadata_sha256": "1fc662cf9e211024ea72d62e68b63f32ac26569e01275bd2e2e70f97898ce811",
+        "version": "2.0.0",
+        "application_id": "xiguavideo",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.iqiyi": {
+        "id": "subjects.classic.iqiyi",
+        "kind": "subject",
+        "path": "subjects/classic/iqiyi.svg",
+        "sha256": "31703544378b2daab0012a4c14b49c6a689be44df1aad0986bfa44374a1e4995",
+        "content_sha256": "cf6cc7664a0964a0f6cddd01e30f49c5a3be9065c87f49ee2ebed254785352ba",
+        "metadata_sha256": "0abbcf3fd2ccbdcc350b8a6fb29752e06093e479233b35ef86469b35636fb4fd",
+        "version": "2.0.0",
+        "application_id": "iqiyi",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.files": {
+        "id": "subjects.classic.files",
+        "kind": "subject",
+        "path": "subjects/classic/files.svg",
+        "sha256": "844aa351d18969e91ff87ee6ed37eb9b345cb7e986785d52659d50e59949e482",
+        "content_sha256": "49a7b6badd90aacc97d09c7e58c16e22dc45100dd34cb8534a7e7d51e35de72e",
+        "metadata_sha256": "6190409d1fad4dbddeb0882bc890076ab62802b3ea04632cc4ef7e2ddb14f922",
+        "version": "2.0.0",
+        "application_id": "files",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.xiaohongshu": {
+        "id": "subjects.classic.xiaohongshu",
+        "kind": "subject",
+        "path": "subjects/classic/xiaohongshu.svg",
+        "sha256": "2f32c232aee8bc8e390a42ade9629cd6092a7dd318502413fb1f4477e8376dc0",
+        "content_sha256": "d5d021019a130cc135157b1ef042d9dfbd6bb4b5eb0b20291b421b90567a3cae",
+        "metadata_sha256": "c825a8f43bfcc0dbbba5ee34803347e7d252e2711c4bc4ad71508d453d80d9e1",
+        "version": "2.0.1",
+        "application_id": "xiaohongshu",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.subwaysurf": {
+        "id": "subjects.classic.subwaysurf",
+        "kind": "subject",
+        "path": "subjects/classic/subwaysurf.svg",
+        "sha256": "8375bfadffd34fcd25999a7c08c907062967e80a83008c9159134de5c8113929",
+        "content_sha256": "dddbda551753aeddc126178ac6e1ddb727b696bcb65dea5949bd41fae693f6c8",
+        "metadata_sha256": "8430cad78493c8291e795957a2f62bd9c98da4c4c849de40118dcc443f431e8d",
+        "version": "2.0.1",
+        "application_id": "subwaysurf",
+        "series_id": "classic",
+        "compatible_series": [
+          "retro"
+        ],
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.vipshop": {
+        "id": "subjects.classic.vipshop",
+        "kind": "subject",
+        "path": "subjects/classic/vipshop.svg",
+        "sha256": "b86e2efc481c7ccde706fdabeb7fc48ac44eeb24a3579adfdc2af231a5cbc2ea",
+        "content_sha256": "a9a051671cc077c7bcbd61db78ff15e62bf4237a84c42cfad0e90e56e1eadb61",
+        "metadata_sha256": "6ee5841a6c89ab4ed0f13e0f6abd9030e31ca83f8160bee58f2806ca9a52be66",
+        "version": "2.0.0",
+        "application_id": "vipshop",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.kugou": {
+        "id": "subjects.classic.kugou",
+        "kind": "subject",
+        "path": "subjects/classic/kugou.svg",
+        "sha256": "be4e80f5bcbd6b70f17af4b50829450c6b7124226120eb6780c77023328c2375",
+        "content_sha256": "896355dee152f0da54bacff7201a230e5e6d58f1e30355703ca867f9c3d2bcb7",
+        "metadata_sha256": "1ef7b0780661f800e03d97564fe4ae913a38afb4d439361f87ac1b6be39100c2",
+        "version": "2.0.0",
+        "application_id": "kugou",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.books": {
+        "id": "subjects.classic.books",
+        "kind": "subject",
+        "path": "subjects/classic/books.svg",
+        "sha256": "657e8b808e61e2e9db129c66f75184b2e99d6fcdcf2e8aa35c3dac6b8e6d648e",
+        "content_sha256": "b2bc94c780807ac32ef6ce11a9f74c4216782e211ca6a8afedb7c95297508e8b",
+        "metadata_sha256": "2699edaf83510a44bfaffee7b860973fbe8979075e932a80b9e4bd9d18b2fd1f",
+        "version": "2.0.0",
+        "application_id": "books",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.icbc": {
+        "id": "subjects.classic.icbc",
+        "kind": "subject",
+        "path": "subjects/classic/icbc.svg",
+        "sha256": "15a37a29632ad9493209225f02c41bbb962f3477b80026035cef38b4dfc5aa05",
+        "content_sha256": "254127fad4432017ab392560bbe30fb83abd65559d74628920cbcc370ebbde40",
+        "metadata_sha256": "97ecd541af630d973e3b109c8c8e951aba60f9591354f518aa7aaf44a627e57a",
+        "version": "2.0.0",
+        "application_id": "icbc",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.simtoolkits": {
+        "id": "subjects.classic.simtoolkits",
+        "kind": "subject",
+        "path": "subjects/classic/simtoolkits.svg",
+        "sha256": "fd2e2acf587f4b452d9ab2ec96a8cc8f3c4fec5aeeee6e471c4a47ca1a1ebdc9",
+        "content_sha256": "db66120237706696f3db8d4f3e4483076d690db861c4f6b404f90ff8637f7822",
+        "metadata_sha256": "caa5757759db2e5b03fb9c9d9025d7be23e504d97a786903697eef22dfc50466",
+        "version": "2.0.0",
+        "application_id": "simtoolkits",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.hongguo": {
+        "id": "subjects.classic.hongguo",
+        "kind": "subject",
+        "path": "subjects/classic/hongguo.svg",
+        "sha256": "bc212fbfb85f507d46f1c72829d293d4b3a539f80fb93edabef4086b2243e9bd",
+        "content_sha256": "63dba6aa88a43b3734fa71d909378db36a02e9870a8a712038cbdc46054bff56",
+        "metadata_sha256": "9dc041926004bbf181cd9f00b51d36a4c69e9bf6a0ad54ec8f9e286cfcb62871",
+        "version": "2.0.0",
+        "application_id": "hongguo",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.tips": {
+        "id": "subjects.classic.tips",
+        "kind": "subject",
+        "path": "subjects/classic/tips.svg",
+        "sha256": "efb00a55e9fa8809de5ebba7572f883c14bbdd4a4f60d779f8bb76d97d0582fa",
+        "content_sha256": "d38282edb112cfb90ff5252aa899b3dffd0d5697ad9dd265ead394677bbf5c35",
+        "metadata_sha256": "d3ddbce8eef915ad6fdd3bc94c1587cc88f4a086a381a34be263963d87873da4",
+        "version": "2.0.0",
+        "application_id": "tips",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.weibo": {
+        "id": "subjects.classic.weibo",
+        "kind": "subject",
+        "path": "subjects/classic/weibo.svg",
+        "sha256": "729ba478a7efb6cd654112c9f4a8adcc831185fca859fa3a78d5b257621b8cce",
+        "content_sha256": "ef58650c9f39a22b688485eef55a9d74b02d2965a2ab01db0e32ecf37bf1d065",
+        "metadata_sha256": "fc1f69e28a6c4caaf130d0db2af2d5e3d96ea889ca750f4e2c5ac8692584b32d",
+        "version": "2.0.0",
+        "application_id": "weibo",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.browser": {
+        "id": "subjects.classic.browser",
+        "kind": "subject",
+        "path": "subjects/classic/browser.svg",
+        "sha256": "6fa0f7f5690e54810b7a79f203942d4d887f6183b0999aa228fe69937280f124",
+        "content_sha256": "6ac54cfad01cf939d1bf78e745de9edc03a253a73f8300b0983ce0ef384c69e1",
+        "metadata_sha256": "53d0dfbae9851e35363fe19fc368714787f0de2182ad8c296f07dd8693c62058",
+        "version": "2.0.0",
+        "application_id": "browser",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.contacts": {
+        "id": "subjects.classic.contacts",
+        "kind": "subject",
+        "path": "subjects/classic/contacts.svg",
+        "sha256": "c38e2416d4c4712971e069b29adc97a92f23a4cb3f3df2931d894d685c78eb07",
+        "content_sha256": "a35fb33d89f185a008d12c005ba3cbfe95961a6aab9fbd8bca1af0428abbb0d6",
+        "metadata_sha256": "334731516d1fa179ae3cd2e864beca84cfe725fd4ac7fe74f32c0098adbba163",
+        "version": "2.0.0",
+        "application_id": "contacts",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.dewu": {
+        "id": "subjects.classic.dewu",
+        "kind": "subject",
+        "path": "subjects/classic/dewu.svg",
+        "sha256": "283860841d794b247246d677aa6dbb03b7b8f64109f0dbb25af2fade7ae2ffc2",
+        "content_sha256": "299fcd0692c15e11eb64e4da1bd6ac51bab6454b5a900102f39479784e6d32a4",
+        "metadata_sha256": "e8072554a93eaabf6f402ec1a2ecfca38c9e06947ddce2e42b6f3382f5478e98",
+        "version": "2.0.0",
+        "application_id": "dewu",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.wechat": {
+        "id": "subjects.classic.wechat",
+        "kind": "subject",
+        "path": "subjects/classic/wechat.svg",
+        "sha256": "a3dbcfb9fef1ab8d92624edf4966944fe58fc12a79463d32cd6bda884fd11ed7",
+        "content_sha256": "30391b5a11a39fbf977a05723aef29ce115c094a3588e9ec95dc64a92a45910d",
+        "metadata_sha256": "0b8455dc825e48b73c9ff078f9622af7b0f83e3bde815fc3b03a84be3fb36e13",
+        "version": "2.0.0",
+        "application_id": "wechat",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.dataclone": {
+        "id": "subjects.classic.dataclone",
+        "kind": "subject",
+        "path": "subjects/classic/dataclone.svg",
+        "sha256": "6d3f33838974b19ae5cb4ab5fd2a6b466ab47d8b5d2da2b501f8eef36afc8a60",
+        "content_sha256": "e1189cbd8f9c6e33f0dc189a9ee4ccb03581783cff73606cb735b444f43f9b85",
+        "metadata_sha256": "b503f1645f4d45263ba990b5165f473f7271725a4504f1a763a95ed07e13289a",
+        "version": "2.0.0",
+        "application_id": "dataclone",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.camera": {
+        "id": "subjects.classic.camera",
+        "kind": "subject",
+        "path": "subjects/classic/camera.svg",
+        "sha256": "396f912163a4bcea672c2998313b773ff9b38493379484b0c682593fe37aadb6",
+        "content_sha256": "b34582703448f241d8e4ccf45bc383f8d4b3fe95d023d9ede065471e0a4a8699",
+        "metadata_sha256": "89071adbc76737a73691f73f2bb5cfe5c495906c0761fa26228492e9c2da79ce",
+        "version": "2.0.0",
+        "application_id": "camera",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.calendar": {
+        "id": "subjects.classic.calendar",
+        "kind": "subject",
+        "path": "subjects/classic/calendar.svg",
+        "sha256": "9121fa10c569e0c9257ad20c3cd03d0baa3f7d8955e8e7aa3435fca648d677e8",
+        "content_sha256": "52dcca06712ebf2b8aaabb161e5fd1b8cd61764702df711d8e900adbfe200ab0",
+        "metadata_sha256": "47c00f92428001950d4891b996fbeba5909a32947724595164d7c8039b6824de",
+        "version": "2.0.0",
+        "application_id": "calendar",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.myhuawei": {
+        "id": "subjects.classic.myhuawei",
+        "kind": "subject",
+        "path": "subjects/classic/myhuawei.svg",
+        "sha256": "264a575d0eda1302286091af77aebcf6c02e4630cb904562497e36c836764cca",
+        "content_sha256": "beaf5f58a7b146556527e603ad2017496c733dd2885dc162368d25e510d5ff2f",
+        "metadata_sha256": "cb2ce0f49da23030347b01fb5088acbce9f9b77257075ed6d17114dc0eca47b8",
+        "version": "2.0.0",
+        "application_id": "myhuawei",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.qq": {
+        "id": "subjects.classic.qq",
+        "kind": "subject",
+        "path": "subjects/classic/qq.svg",
+        "sha256": "6b5eb764323b154297ad50e63b5e7f5516a452cf6a3f15aa91ceedda65d9096b",
+        "content_sha256": "d88ed9f15fa5aa7bab7202f4f4584401b9f0fa512a36e4d82c0ac1865938ce02",
+        "metadata_sha256": "3b0467d96a7ca2be3f767aea45bbab568bcc3a4ecf029b7a2a464014168973e4",
+        "version": "2.0.2",
+        "application_id": "qq",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.compass": {
+        "id": "subjects.classic.compass",
+        "kind": "subject",
+        "path": "subjects/classic/compass.svg",
+        "sha256": "58150a2aa55fc7bef94042c76ce0e13dcdccb75a7a9c0c683caee2ba937bdeba",
+        "content_sha256": "5331ac5ef65dafc13c13fa9893e41117cfe9be9d0f594579627e53dbb62d7492",
+        "metadata_sha256": "aacf01dba39cb79057330b064a777aa44edbe0aab4ee94e0d310db15c0ff620d",
+        "version": "2.0.0",
+        "application_id": "compass",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.droittong": {
+        "id": "subjects.classic.droittong",
+        "kind": "subject",
+        "path": "subjects/classic/droittong.svg",
+        "sha256": "917dbeea0637e5c1e3378ba83c7b627f7126d5bb2a818a880343b9382e275d8c",
+        "content_sha256": "df5d18a1e45af48878218c425ea61b2771f14df9a3b5afa629eb691656250b2f",
+        "metadata_sha256": "aea63cae2fdd103a2ef8b84e76c6558c84edd717c243cb232d3f3d2a8d50c668",
+        "version": "2.0.0",
+        "application_id": "droittong",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.jianying": {
+        "id": "subjects.classic.jianying",
+        "kind": "subject",
+        "path": "subjects/classic/jianying.svg",
+        "sha256": "81421c6a29e504f9afc44d9d987df2f6d78dbaecbadf404eb5159c0d69e953a0",
+        "content_sha256": "b4beb00f38e146a78e791a1439c699566b4ce56788ef0265f91d10312afae488",
+        "metadata_sha256": "afcff8d663265b411d85cad8f729d6988c0e0169262b7f6cb9afb4c503b841e1",
+        "version": "2.0.0",
+        "application_id": "jianying",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "subjects.totemweather": {
+        "id": "subjects.classic.totemweather",
+        "kind": "subject",
+        "path": "subjects/classic/totemweather.svg",
+        "sha256": "f95e3bc1164fe98e3c097be1d268ed550f9238e00dbad68ef30af660a2662366",
+        "content_sha256": "dd0c6c953d7222f4105824344df2f371b1949c80b5083c6009949ae3fc3f5a56",
+        "metadata_sha256": "08470f3276b25c69f416ef33a9e3c43e70b42156c796d7df9fdde409478ff76c",
+        "version": "2.0.0",
+        "application_id": "totemweather",
+        "series_id": "classic",
+        "planning_version": "legacy",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.alipay": {
+        "id": "alipay",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "bdf73815859f68393d7b3080e8a520cf76120778cade09da42566e045bb9e674",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.dingtalk": {
+        "id": "dingtalk",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "7df26723812d94f8267a3ea2fbe9d2d8ad40b622fbce46b48a1ee5e24500fcf1",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.alibaba": {
+        "id": "alibaba",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "73d22231ade29113e4da81c3691018216548aee902f24dba3ca37ae6c0174996",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.doubao": {
+        "id": "doubao",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "2325f82e3db83434526eb41bf9e2126ea04b84790f25db1e10ed74f99b11d6ca",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.toutiao": {
+        "id": "toutiao",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "5c3767952509ab5690358317dfa7c7acd3ba8c0108628ea28c86b4d962366c44",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.notepad": {
+        "id": "notepad",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "2e431605143d0af5f3b9f8c1261078d89965c5e5d8a95903bb3219a39390f6d6",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.amap": {
+        "id": "amap",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "21881a230b25880bcbf27629a7dbc61f7d3dcc2aa19295de482709dd433ca66e",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.ctrip": {
+        "id": "ctrip",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "0c50f36068fb32a205a0b4f1f52e8036a0896d445f6ac3c0c808d5856122db99",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.calculator": {
+        "id": "calculator",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "9da51943da057cf5835e34e854138e37a8e6f73ea96aa38f9e8c72024abb5fcd",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.appgallery": {
+        "id": "appgallery",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "a9c30998b149fcae97a337752ea742db7bde2e83ed6883489c89422ca4d9e986",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.ucbrowser": {
+        "id": "ucbrowser",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "ab2f97cb0276cbc75b7585179deced11519bce7dc9b8411d624300f6f5711a1e",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.pinduoduo": {
+        "id": "pinduoduo",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "45d8242e88cbf8a9097dfc9794ec299d55793074098efe21de98fada7e3f8694",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.douyin": {
+        "id": "douyin",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "09dc438c07934cf0bd5354c1de0d003db4d744d038a9f23d8f6174f721d8b512",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.meituan": {
+        "id": "meituan",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "22a11950e2f0c1e2e282fa888ac344cfc5cd46322bd2b7b2dd318738dd39b3fe",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.gamecenter": {
+        "id": "gamecenter",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "09aaa9bc72e15a7400f4befd06c3aa9e7f7aa601eb0d88c76157a84d0fa44007",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.vmall": {
+        "id": "vmall",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "1f16b055b9ae2ddac2c47834fb6e3a2876f570e76edf1a04ddb141510d3eb66e",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.didi": {
+        "id": "didi",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "52726176c4f242d334b7513e6f2f8d8674e940d1b7b09846b492892c4659517b",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.meetime": {
+        "id": "meetime",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "3bec43e5f93c738e6eb8576cec2394ee0a7c2a8238954b539572f894966f3a6e",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.ccb": {
+        "id": "ccb",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "480fe254d6f345666ab95affb9ac0b61b8aaffbed3ea72dac2c155e096555516",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.quark": {
+        "id": "quark",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "b1351147a29a90ab976a70f004075de7890488a530a8ee27a15017e77660a83d",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.email": {
+        "id": "email",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "1092c4d25ec3d8957bc16b0ae0d4423ffc237724ded6dcc5f7acbd28bf33d722",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.wallet": {
+        "id": "wallet",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "59166f9a51bb75000c65bbb8829d112db1faf01c2859488b850f33ff853ae29c",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.jd": {
+        "id": "jd",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "b4fc498c800ace987466a63bd574219e10474e5c5d6e73f5f5865cd9ebb9f9f6",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.ximalaya": {
+        "id": "ximalaya",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "812fbc53289b2146ad123b94a000282cd9547dc349997b8f11d81b21eab75f12",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.remotecontroller": {
+        "id": "remotecontroller",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "fee0a6e8bcc65b7c767f20be8807b2376a325fc255cf79d4eec74ae85e8fad40",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.health": {
+        "id": "health",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "93c17e1a41004df1b92f5d1078eed2684c825788b65ecea7f7fa45c8979fb25a",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.maps": {
+        "id": "maps",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "7e4c4f74b15ea642107792637a1aa71416c37958510e419b5604844f08603efb",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.thememanager": {
+        "id": "thememanager",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "bcb5b8efdd153d0338672b30c6878fd2e5d2b70763765c18d9dff8d847500226",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.vassistant": {
+        "id": "vassistant",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "33e9baef398bc953ead833e7807953f2834696033dd68e6d11aac1f8be1715db",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.fanqie": {
+        "id": "fanqie",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "44b0b22ae2a3dc72b70c4a9dd1c1d2f877b79e6ea65fbaa8c26dcea7f63954e4",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.photos": {
+        "id": "photos",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "9a84125081c6ab2b3f4883ccd05af3bac34b5ad6616d6d4d36f17f608c22b9fd",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.himovie": {
+        "id": "himovie",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "a7cbcfdbcb33b34c37bd648c0d695f8647f4c1c3e59dfda48f122db43d82f2e2",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.abchina": {
+        "id": "abchina",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "7cb8e6e60b769459636ba9c0c0b282f3df7a0ab2b7021f18c0d4fb6c3e554a26",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.baidumaps": {
+        "id": "baidumaps",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "b6bb470c1ab63fa2acea0ab2dc89786dbef5ef1ddfc57400323b83163c5bd9cf",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.honorofkings": {
+        "id": "honorofkings",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "adceab069401ba62d9cf4ad930aecb0654982b76d351bfbefbc76434e8312f88",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.happyelements": {
+        "id": "happyelements",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "4c0a127c5984f89ab98c03a2f0324dd41fb07d2c2897ca2fbbd5e2437921370f",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.xianyu": {
+        "id": "xianyu",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "96ac398ee8e24a9df5ee03f7a37e7d0f9c55bc51300e309604b74d32a19a81df",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.ailife": {
+        "id": "ailife",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "1004d2f73796f054da7498ebb5d1d006aa151c2cc3d4c6e8a7ac066798c74ab0",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.tencentmeeting": {
+        "id": "tencentmeeting",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "8de0457607cea48d4831a9a8ab17a6936946c94e376bbc85520283107b86a98c",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.baidu": {
+        "id": "baidu",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "d05087640ce20349b6b696217cd3249db9ee2475eff9d57575c89aced010eea2",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.bilibili": {
+        "id": "bilibili",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "66198583a384a9f72026f0a76ae0a547ebba7a5cb270bb1b50fe7e7212bf2027",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.boc": {
+        "id": "boc",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "3bc8ec05f7c26c56a908fe7079068eed6a2acfe7cf72fbea08741d1d0b894011",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.peaceelite": {
+        "id": "peaceelite",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "fd1003c4a62d2fc0045953beef289534a681d50aff6d8ddd1ade3e8096b2885c",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.litegames": {
+        "id": "litegames",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "36806d4952a8b7a05e3da4dec43c29afe8a33813744422d8cea2f705447b6b3a",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.qqbrowser": {
+        "id": "qqbrowser",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "3b8d20cf81b14585a71346195796ad10e080de6198106706badda3e1483ac216",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.wps": {
+        "id": "wps",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "5583fb7b21bb0e7cee8ba917a50d2e07a95f453c924eb79858da6442ab90dd4b",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.qunar": {
+        "id": "qunar",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "e64c614a6eefe076a3032441b10fe780e46347f00869324f994be165e70f4ce7",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.contact_entry": {
+        "id": "contact_entry",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "873185ba18f3239ba2317017e9cf0a3cba395a17b042907d112558361b3e0536",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.mms": {
+        "id": "mms",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "eee075e15de5cb7d2b6f41af477416321eb02e9192ce5fd3ff1293c67c3007ae",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.clock": {
+        "id": "clock",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "93d1dde3acb44fbf7ac962a5057cd8c2281839d6d89e29c819a1ab76158289cf",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.railway12306": {
+        "id": "railway12306",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "d2fbbcfeacf0cc09435c9ba3b70116c0c92c1114fd3cd130a250e8c0d775d0e3",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.baidunetdisk": {
+        "id": "baidunetdisk",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "a1c2fde142c9e1d2b0d9d28fc970766bda40c8cdfc3945d4ce8ed49edec0aeb4",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.tencentvideo": {
+        "id": "tencentvideo",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "0812a62b8712e297fcfcf6a1dab799d6b61b1a3ab4b1c0aa6077e366b0ba7798",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.soundrecorder": {
+        "id": "soundrecorder",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "2c70b862f7beb1c2ed0187149ca2910a72cbd8bf0822a4547976e22bb217b8f2",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.youku": {
+        "id": "youku",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "8010454d4738beffb82e11b01a39135b587d8c6d6ddfed15ff87d8ff9f3d4691",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.qqmusic": {
+        "id": "qqmusic",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "75cadc9681559e214c32c49350506feef5c2aa3994ff3c331b71ea7d2f8fd569",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.qqmail": {
+        "id": "qqmail",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "cef1c6e82166b0ceb17d6e74927989bf730a2643894eeb7f962c2d122edda0e2",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.finddevice": {
+        "id": "finddevice",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "aba16d2ac9216de810ed7803424d2257d1ba0bcadf3823cd701c8c254edd8580",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.hiskytone": {
+        "id": "hiskytone",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "76541fc9aaa7e227923be5b766f3eb4131c32ce1bdc91c0acb33ad8befc1f3a8",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.kuaishou": {
+        "id": "kuaishou",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "e6201bd22faca2fb4e8409999a97e223b62cda687474adea4753cdc45fa690b3",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.jcc": {
+        "id": "jcc",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "d76d7f8b2c02a06b826aab3309867d53e3e26fcac794846885a8196fb90dd0c6",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.traffic12123": {
+        "id": "traffic12123",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "2b6efc44d41f8f1f1e46e79547f87761155dbd13e1c8f33d7546ea3b537cbcc5",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.music": {
+        "id": "music",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "3ba10c6e1c86d6d97c27d345a3e698e2576b4ca834dc9a8fbf061ead4507c696",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.dianping": {
+        "id": "dianping",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "91025d4ccc8c1b24a13c5812caf859efdd9d8e4cc34d3556ff4addbb28471e43",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.taobao": {
+        "id": "taobao",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "8cca8ff3e1867ad64a90324589b945a233ea9b6345164a86747dbde4d3259737",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.clouddrive": {
+        "id": "clouddrive",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "9b7d7710c57ba97c08f904edee0ca2e5b3cd26a46121270cc21e39472c42fc17",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.settings": {
+        "id": "settings",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "c9e65bf28a4093f46d431913e8d364a50611003a1ea942e95f414a8c40d55dab",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.xiguavideo": {
+        "id": "xiguavideo",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "8db455a11e0668f201c0e805d170dd879d93a1efa4cc9abb56086576a5033489",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.iqiyi": {
+        "id": "iqiyi",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "f71db22bbcec2a4a3baa340e2726bca3462ce8f9bfb8da39028fed4e78d7fb55",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.files": {
+        "id": "files",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "613c542a6bb3eb412f25bd7494f1ebd303d6ea9af3073368755e177b458d553a",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.xiaohongshu": {
+        "id": "xiaohongshu",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "5bc576747e07288b21e97cdde4cd9f700dd9b9d672af70772c654559e7715ee8",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.subwaysurf": {
+        "id": "subwaysurf",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "0c9f2f8ccf85804a8e8a0cb18e9ce323b61188564f7354cb912ae0c7bf964856",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.vipshop": {
+        "id": "vipshop",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "b8ecb9490c11f30cb5b82bef83c1b24f42956e88509d39ace75b4cc242c2ab65",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.kugou": {
+        "id": "kugou",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "97a6a9a60aa8cf36a54701fe17f58e731dca238c74a05e1e39577e9cfb26ef2a",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.books": {
+        "id": "books",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "329e78d39c39c9ae45aa09f84b83021f2ae09ffeec68929046e2d0a90afb4508",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.icbc": {
+        "id": "icbc",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "1417dc8789c179bb67a800c3f4f1e1b11d53f336768a782b3472740645345787",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.simtoolkits": {
+        "id": "simtoolkits",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "97fef0c1b199960b31616cfc5da37376a9086c6def5d894d66a908ac4f707374",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.hongguo": {
+        "id": "hongguo",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "7982575782a9e21addebda5e16444a3c1b5d04635274f6a6e672073422047348",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.tips": {
+        "id": "tips",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "72ea9f8cc2d709c48f4b21893841b2153454531272f810363e67bc1e37551d20",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.weibo": {
+        "id": "weibo",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "24d13b2432381716dddc2babf8b464cdb340d32cf84757e423288fe40383c145",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.browser": {
+        "id": "browser",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "7d3019775946a6844560e3d78fb540e2517b833c8156f9d16d5516b3217a0180",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.contacts": {
+        "id": "contacts",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "ef1402badd3ddc69c73d966d2e50890723081831551c0272de5d61712b0d666c",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.dewu": {
+        "id": "dewu",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "d3863880dacac56bc1b925196f255f96d98323bb0ca05f31c8081451bee8c49d",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.wechat": {
+        "id": "wechat",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "27dad54d2383c1f80014f8c03b23c709d59b04f5663874d881b6221b7389fec6",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.dataclone": {
+        "id": "dataclone",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "7314e09beaae1fc25b4e07417e20351d43d13ecf699a00a926583a22ea18f1f3",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.camera": {
+        "id": "camera",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "eccf8b94e318910b537f821dc90fbb6216e37509d7ce75e0ad3a12713e75dcd4",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.calendar": {
+        "id": "calendar",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "774ab1fa753a2b472cbe640c2446d58847479c8e86a851944070811aa0c036ce",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.myhuawei": {
+        "id": "myhuawei",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "e69eec3fdecedd2a7c441f9f6b592d5168dbf1d8ffdd8277cd45ca799707bd33",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.qq": {
+        "id": "qq",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "b42309121c60300c641bf5242c9dd941dabc8f6f8f1f33dca0fb4dcf19bbf062",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.compass": {
+        "id": "compass",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "76b23b6691eaa59b7662378be9c67c2b1cd9baa05aa368e839b2d054ebfe8bd5",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.droittong": {
+        "id": "droittong",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "85d8bb5324920029bc3ad9b9906815699785d8535c283fc4a6fc9c263052b497",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.jianying": {
+        "id": "jianying",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "24fdab49423f8c3d2db9e977bb57e809f9f1488fb9c8a484699b8d3d1d835e3a",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      "identities.totemweather": {
+        "id": "totemweather",
+        "kind": "application_identity",
+        "series_id": "classic",
+        "content_sha256": "74d456ad72280184591a80ce0242b348e65982f609d7535204c75d6bc5e0377b",
+        "defaults_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      }
+    },
+    "defaults_snapshot": {
+      "subject_series": {
+        "source_strategy": "auto",
+        "render": "filled",
+        "scale": 0.85,
+        "offset": [
+          0,
+          0
+        ],
+        "preserve_aspect": true,
+        "opacity": 1.0
+      },
+      "materials.default": {
+        "preset": "sculpted",
+        "description": "Refined ceramic or satin surface with soft studio reflections.",
+        "ai_enabled": true,
+        "texture_strength": 0.8,
+        "texture_scale": 1.0
+      },
+      "materials.subject": {
+        "preset": "tech",
+        "description": "Refined coated metal with controlled contemporary reflections.",
+        "ai_enabled": true,
+        "texture_strength": 0.75,
+        "texture_scale": 1.0
+      },
+      "materials.plate": {
+        "preset": "sculpted",
+        "description": "Refined ceramic or satin surface with soft studio reflections.",
+        "ai_enabled": true,
+        "texture_strength": 0.8,
+        "texture_scale": 1.0
+      },
+      "materials.frame": {
+        "preset": "sculpted",
+        "description": "Refined ceramic or satin surface with soft studio reflections.",
+        "ai_enabled": true,
+        "texture_strength": 0.8,
+        "texture_scale": 1.0
+      },
+      "materials.decoration": {
+        "preset": "sculpted",
+        "description": "Refined ceramic or satin surface with soft studio reflections.",
+        "ai_enabled": true,
+        "texture_strength": 0.8,
+        "texture_scale": 1.0
+      },
+      "plate": {
+        "shape": "squircle",
+        "radius": 0.27,
+        "inset": 0.04,
+        "opacity": 1.0,
+        "variant": "auto",
+        "glass": {
+          "enabled": false,
+          "center_alpha": 0.24,
+          "edge_alpha": 0.42,
+          "rim_opacity": 0.92
+        }
+      },
+      "frame": {
+        "shape": "squircle",
+        "radius": 0.27,
+        "inset": 0.04,
+        "width_ratio": 0.014,
+        "opacity": 1.0
+      },
+      "decoration": {
+        "attach_to": "plate",
+        "positions": [
+          "top_left",
+          "top_right",
+          "bottom_left",
+          "bottom_right"
+        ],
+        "peripheral_ratio": 0.18,
+        "strength": 0.65,
+        "opacity": 1.0,
+        "protect_center": true,
+        "protect_padding_ratio": 0.02
+      },
+      "mask": {
+        "mask_scale": 0.72,
+        "inherit_plate": true,
+        "inherit_frame": true,
+        "protect_center": true
+      },
+      "effects.lighting": {
+        "direction": [
+          -0.4,
+          -1.0
+        ],
+        "volume_mode": "sculpted",
+        "volume_strength": 0.8,
+        "bevel_strength": 0.35,
+        "specular_strength": 0.55
+      },
+      "effects.shadow": {
+        "cast": {
+          "enabled": true,
+          "strength": 1.0,
+          "color": "#20242d",
+          "blur_ratio": 0.025,
+          "offset_ratio": [
+            0.0,
+            0.015
+          ],
+          "opacity": 0.12
+        },
+        "contact": {
+          "enabled": true,
+          "strength": 1.0,
+          "opacity": 0.16
+        }
+      },
+      "effects.glow": {
+        "enabled": false,
+        "target": "subject",
+        "color": "#4ef2ff",
+        "strength": 0.0,
+        "inner_ratio": 0.006,
+        "outer_ratio": 0.035,
+        "preset": "neon_tube"
+      },
+      "subjects.alipay": {},
+      "subjects.dingtalk": {},
+      "subjects.alibaba": {},
+      "subjects.doubao": {},
+      "subjects.toutiao": {},
+      "subjects.notepad": {},
+      "subjects.amap": {},
+      "subjects.ctrip": {},
+      "subjects.calculator": {},
+      "subjects.appgallery": {},
+      "subjects.ucbrowser": {},
+      "subjects.pinduoduo": {},
+      "subjects.douyin": {},
+      "subjects.meituan": {},
+      "subjects.gamecenter": {},
+      "subjects.vmall": {},
+      "subjects.didi": {},
+      "subjects.meetime": {},
+      "subjects.ccb": {},
+      "subjects.quark": {},
+      "subjects.email": {},
+      "subjects.wallet": {},
+      "subjects.jd": {},
+      "subjects.ximalaya": {},
+      "subjects.remotecontroller": {},
+      "subjects.health": {},
+      "subjects.maps": {},
+      "subjects.thememanager": {},
+      "subjects.vassistant": {},
+      "subjects.fanqie": {},
+      "subjects.photos": {},
+      "subjects.himovie": {},
+      "subjects.abchina": {},
+      "subjects.baidumaps": {},
+      "subjects.honorofkings": {},
+      "subjects.happyelements": {},
+      "subjects.xianyu": {},
+      "subjects.ailife": {},
+      "subjects.tencentmeeting": {},
+      "subjects.baidu": {},
+      "subjects.bilibili": {},
+      "subjects.boc": {},
+      "subjects.peaceelite": {},
+      "subjects.litegames": {},
+      "subjects.qqbrowser": {},
+      "subjects.wps": {},
+      "subjects.qunar": {},
+      "subjects.contact_entry": {},
+      "subjects.mms": {},
+      "subjects.clock": {},
+      "subjects.railway12306": {},
+      "subjects.baidunetdisk": {},
+      "subjects.tencentvideo": {},
+      "subjects.soundrecorder": {},
+      "subjects.youku": {},
+      "subjects.qqmusic": {},
+      "subjects.qqmail": {},
+      "subjects.finddevice": {},
+      "subjects.hiskytone": {},
+      "subjects.kuaishou": {},
+      "subjects.jcc": {},
+      "subjects.traffic12123": {},
+      "subjects.music": {},
+      "subjects.dianping": {},
+      "subjects.taobao": {},
+      "subjects.clouddrive": {},
+      "subjects.settings": {},
+      "subjects.xiguavideo": {},
+      "subjects.iqiyi": {},
+      "subjects.files": {},
+      "subjects.xiaohongshu": {},
+      "subjects.subwaysurf": {},
+      "subjects.vipshop": {},
+      "subjects.kugou": {},
+      "subjects.books": {},
+      "subjects.icbc": {},
+      "subjects.simtoolkits": {},
+      "subjects.hongguo": {},
+      "subjects.tips": {},
+      "subjects.weibo": {},
+      "subjects.browser": {},
+      "subjects.contacts": {},
+      "subjects.dewu": {},
+      "subjects.wechat": {},
+      "subjects.dataclone": {},
+      "subjects.camera": {},
+      "subjects.calendar": {},
+      "subjects.myhuawei": {},
+      "subjects.qq": {},
+      "subjects.compass": {},
+      "subjects.droittong": {},
+      "subjects.jianying": {},
+      "subjects.totemweather": {},
+      "identities.alipay": {},
+      "identities.dingtalk": {},
+      "identities.alibaba": {},
+      "identities.doubao": {},
+      "identities.toutiao": {},
+      "identities.notepad": {},
+      "identities.amap": {},
+      "identities.ctrip": {},
+      "identities.calculator": {},
+      "identities.appgallery": {},
+      "identities.ucbrowser": {},
+      "identities.pinduoduo": {},
+      "identities.douyin": {},
+      "identities.meituan": {},
+      "identities.gamecenter": {},
+      "identities.vmall": {},
+      "identities.didi": {},
+      "identities.meetime": {},
+      "identities.ccb": {},
+      "identities.quark": {},
+      "identities.email": {},
+      "identities.wallet": {},
+      "identities.jd": {},
+      "identities.ximalaya": {},
+      "identities.remotecontroller": {},
+      "identities.health": {},
+      "identities.maps": {},
+      "identities.thememanager": {},
+      "identities.vassistant": {},
+      "identities.fanqie": {},
+      "identities.photos": {},
+      "identities.himovie": {},
+      "identities.abchina": {},
+      "identities.baidumaps": {},
+      "identities.honorofkings": {},
+      "identities.happyelements": {},
+      "identities.xianyu": {},
+      "identities.ailife": {},
+      "identities.tencentmeeting": {},
+      "identities.baidu": {},
+      "identities.bilibili": {},
+      "identities.boc": {},
+      "identities.peaceelite": {},
+      "identities.litegames": {},
+      "identities.qqbrowser": {},
+      "identities.wps": {},
+      "identities.qunar": {},
+      "identities.contact_entry": {},
+      "identities.mms": {},
+      "identities.clock": {},
+      "identities.railway12306": {},
+      "identities.baidunetdisk": {},
+      "identities.tencentvideo": {},
+      "identities.soundrecorder": {},
+      "identities.youku": {},
+      "identities.qqmusic": {},
+      "identities.qqmail": {},
+      "identities.finddevice": {},
+      "identities.hiskytone": {},
+      "identities.kuaishou": {},
+      "identities.jcc": {},
+      "identities.traffic12123": {},
+      "identities.music": {},
+      "identities.dianping": {},
+      "identities.taobao": {},
+      "identities.clouddrive": {},
+      "identities.settings": {},
+      "identities.xiguavideo": {},
+      "identities.iqiyi": {},
+      "identities.files": {},
+      "identities.xiaohongshu": {},
+      "identities.subwaysurf": {},
+      "identities.vipshop": {},
+      "identities.kugou": {},
+      "identities.books": {},
+      "identities.icbc": {},
+      "identities.simtoolkits": {},
+      "identities.hongguo": {},
+      "identities.tips": {},
+      "identities.weibo": {},
+      "identities.browser": {},
+      "identities.contacts": {},
+      "identities.dewu": {},
+      "identities.wechat": {},
+      "identities.dataclone": {},
+      "identities.camera": {},
+      "identities.calendar": {},
+      "identities.myhuawei": {},
+      "identities.qq": {},
+      "identities.compass": {},
+      "identities.droittong": {},
+      "identities.jianying": {},
+      "identities.totemweather": {}
+    },
+    "task_inputs": {
+      "schema_version": 3,
+      "icon_mode": "standard",
+      "target_profile": "huawei_icon93_2026",
+      "context": {
+        "art_direction": "青铜星门：古旧青铜主体与青蓝内缘反光，深黑深空底板，图标图形保持应用可辨识。",
+        "wallpaper": "D:\\小艺Work工作空间\\20261214145244\\theme\\home\\base\\resources\\home_wallpaper_0.jpg"
+      },
+      "applications": {
+        "extra": [],
+        "overrides": {}
+      },
+      "other_icons": {
+        "enabled": true,
+        "mask_scale": 0.6
+      }
+    },
+    "reference_overrides": {
+      "design": {
+        "colors": {
+          "palette": {
+            "plate": "#374160",
+            "body": "#edf1ff",
+            "accent": "#ffba7f"
+          }
+        }
+      }
+    },
+    "profile_manifest": {
+      "id": "huawei_icon93_2026",
+      "version": "2026-12-03.2",
+      "content_sha256": "b0d6aad858e8e19860c2403650eaeff2b8943435fa29a12a91b2c4e20e0425b1",
+      "entries_sha256": "648c25404dba55596bb261b8da84beac54b3a12c064f210007e7c3c27b47c8cb"
+    },
+    "config_digest": "57788c89306e3bb814fdfe1655a222f43f55fdedd6d321ea2565bba71289b699",
+    "plan_digest": "a214a2727cd1925c02f9f76d92ce57a2871471936de23e283bdc261e639576c2"
+  }
+}

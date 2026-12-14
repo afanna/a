@@ -1,0 +1,614 @@
+{
+  "pixels": [
+    "82aa4541272ed20641e79d376e8b884c940ad6c8d20b0bbba63236ef29f802c4",
+    "c45b6c42f5ce4a3f975728af6d1a54834ac9f796a8e5d5f9bbf20efcf0780eee"
+  ],
+  "audit": {
+    "schema_version": 1,
+    "generation_route": "ai_material",
+    "series_id": "classic",
+    "series_version": "2.0.0",
+    "series_status": "active",
+    "target_profile": "huawei_icon93_2026",
+    "renderer": {
+      "name": "resvg_py",
+      "available": true,
+      "version": "0.5.0",
+      "resvg_version": "0.48.1"
+    },
+    "palette": {
+      "plate": "#374160",
+      "body": "#f5d269",
+      "secondary": "#36d7aa",
+      "accent": "#ffd97e",
+      "ink": "#ffc52d"
+    },
+    "assets": [
+      {
+        "id": "subjects.classic.qqmusic",
+        "kind": "subject",
+        "status": "active",
+        "sha256": "f4cd35e4b39725be23119f63b6a72221891a0bbce57ae77d8e291dc814c1f2dc",
+        "source_status": "available",
+        "recipe_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "id": "bases.squircle",
+        "kind": "base",
+        "status": "active",
+        "sha256": "5f29c6a344a7dce33320ff61bb1adefe11d505e7711082101e7ac78cb728097f",
+        "source_status": "available",
+        "recipe_sha256": "4efc9031e9f4a3f61f2c578c38fe74330668c56880bd52d5212928d20b0f086f"
+      },
+      {
+        "id": "materials.tech",
+        "kind": "material",
+        "status": "active",
+        "sha256": "d57326d17d5b0b58916ac3a66b3055662609f79f57b3be64805188ae61928d18",
+        "source_status": "not_required",
+        "recipe_sha256": "1e8d6a66200c57f134cc766410ffe4709e60e4e8acef361d0962a31cf09e8390"
+      },
+      {
+        "id": "materials.sculpted",
+        "kind": "material",
+        "status": "active",
+        "sha256": "d57326d17d5b0b58916ac3a66b3055662609f79f57b3be64805188ae61928d18",
+        "source_status": "not_required",
+        "recipe_sha256": "1e8d6a66200c57f134cc766410ffe4709e60e4e8acef361d0962a31cf09e8390"
+      }
+    ],
+    "visual_status": "pending",
+    "structural_passed": true,
+    "material_application": "independent_resolved_layers",
+    "subject_paint": "ordered_svg",
+    "shadow_owner": "foreground",
+    "mainline": true,
+    "mainline_config_digest": "57788c89306e3bb814fdfe1655a222f43f55fdedd6d321ea2565bba71289b699",
+    "effective_design_digest": "83f49ade56c5fface6aa7e3f6dcdf145851efb37bd96a946b9efe0ce1773c90a",
+    "layer_ownership": {
+      "subject": {
+        "source": "svg",
+        "visible": true,
+        "geometry": "authored_svg_safe_regions",
+        "geometry_mask": "authored_svg_safe_regions",
+        "ai_role": null,
+        "slots": [],
+        "slot_index_base": 0,
+        "local_recipe": {
+          "kind": "satin",
+          "bevel": 0.35,
+          "roughness": 0.03,
+          "texture": "none",
+          "light_direction": [
+            -0.37139068,
+            -0.92847669
+          ],
+          "contour_mode": "sculpted",
+          "contour_strength": 0.8,
+          "specular_strength": 0.55,
+          "texture_scale": 1.0
+        },
+        "local_recipe_asset": "materials.tech",
+        "lighting": "program",
+        "variant": null,
+        "texture_strength": 0.8,
+        "texture_scale": 1.0,
+        "strength": 0.8,
+        "local_recipe_usage": "local_surface_and_optics",
+        "texture_scale_applies": "local_recipe",
+        "surface_lighting": "program",
+        "contour_lighting": "program",
+        "contour_strength": 0.8,
+        "light_direction": [
+          -0.37139068,
+          -0.92847669
+        ],
+        "cast_shadow": "program",
+        "cast_shadow_opacity": 0.12,
+        "contact_shadow_strength": 0.0,
+        "material_eligible": true,
+        "eligible_pixel_count": 15140,
+        "display_geometry": {
+          "bbox": [
+            38,
+            39,
+            218,
+            217
+          ],
+          "visible_area_ratio": 0.38104248046875,
+          "alpha_coverage": 0.37610635196461395,
+          "threshold_alpha": 16
+        }
+      },
+      "plate": {
+        "source": "local_recipe",
+        "visible": true,
+        "geometry": "structural_plate_alpha",
+        "geometry_mask": "structural_plate_alpha",
+        "ai_role": null,
+        "slots": [],
+        "slot_index_base": 0,
+        "local_recipe": {
+          "kind": "satin",
+          "bevel": 0.35,
+          "roughness": 0.03,
+          "texture": "none",
+          "light_direction": [
+            -0.37139068,
+            -0.92847669
+          ],
+          "contour_mode": "sculpted",
+          "contour_strength": 0.8,
+          "specular_strength": 0.55,
+          "texture_scale": 1.0
+        },
+        "local_recipe_asset": "materials.sculpted",
+        "lighting": "program",
+        "variant": "dark",
+        "texture_strength": 0.8,
+        "texture_scale": 1.0,
+        "strength": 0.8,
+        "local_recipe_usage": "local_surface_and_optics",
+        "texture_scale_applies": "local_recipe",
+        "template": {
+          "shape": "squircle",
+          "inset": 0.04,
+          "radius": 0.27
+        },
+        "template_match": null,
+        "glass": {
+          "enabled": false,
+          "center_alpha": 0.24,
+          "edge_alpha": 0.42,
+          "rim_opacity": 0.92
+        },
+        "border": {
+          "enabled": false,
+          "width_ratio": 0.012,
+          "color": "#edf1ff",
+          "opacity": 1.0
+        },
+        "opacity": 1.0,
+        "material_eligible": true,
+        "eligible_pixel_count": 53904
+      },
+      "frame": {
+        "source": "none",
+        "visible": false,
+        "geometry": "independent_frame_ring_minus_protected_alpha",
+        "geometry_mask": "independent_frame_ring_minus_protected_alpha",
+        "ai_role": null,
+        "slots": [],
+        "slot_index_base": 0,
+        "local_recipe": {
+          "kind": "satin",
+          "bevel": 0.35,
+          "roughness": 0.03,
+          "texture": "none",
+          "light_direction": [
+            -0.37139068,
+            -0.92847669
+          ],
+          "contour_mode": "sculpted",
+          "contour_strength": 0.8,
+          "specular_strength": 0.55,
+          "texture_scale": 1.0
+        },
+        "local_recipe_asset": "materials.sculpted",
+        "lighting": "none",
+        "variant": "dark",
+        "texture_strength": 0.8,
+        "texture_scale": 1.0,
+        "strength": 0.0,
+        "local_recipe_usage": "inactive_hidden",
+        "texture_scale_applies": "local_recipe",
+        "width_ratio": 0.014,
+        "opacity": 1.0,
+        "material_eligible": false,
+        "eligible_pixel_count": 0
+      },
+      "decoration": {
+        "source": "none",
+        "visible": false,
+        "geometry": "registered_perimeter_positions_minus_identity",
+        "geometry_mask": "registered_perimeter_positions_minus_identity",
+        "ai_role": null,
+        "slots": [],
+        "slot_index_base": 0,
+        "local_recipe": {
+          "kind": "satin",
+          "bevel": 0.35,
+          "roughness": 0.03,
+          "texture": "none",
+          "light_direction": [
+            -0.37139068,
+            -0.92847669
+          ],
+          "contour_mode": "sculpted",
+          "contour_strength": 0.8,
+          "specular_strength": 0.55,
+          "texture_scale": 1.0
+        },
+        "local_recipe_asset": "materials.sculpted",
+        "lighting": "none",
+        "variant": "dark",
+        "texture_strength": 0.8,
+        "texture_scale": 1.0,
+        "strength": 0.0,
+        "local_recipe_usage": "inactive_hidden",
+        "texture_scale_applies": "local_recipe",
+        "mask": "perimeter_and_identity_exclusion",
+        "opacity": 1.0,
+        "positions": [
+          "top_left",
+          "top_right",
+          "bottom_left",
+          "bottom_right"
+        ],
+        "attach_to": "plate",
+        "material_eligible": false,
+        "eligible_pixel_count": 0
+      }
+    },
+    "material_source": "local_fallback",
+    "atlas_layers": null,
+    "texture_sha256": null,
+    "effective_material_recipe": {
+      "subject": {
+        "kind": "satin",
+        "bevel": 0.35,
+        "roughness": 0.03,
+        "texture": "none",
+        "light_direction": [
+          -0.37139068,
+          -0.92847669
+        ],
+        "contour_mode": "sculpted",
+        "contour_strength": 0.8,
+        "specular_strength": 0.55,
+        "texture_scale": 1.0
+      },
+      "plate": {
+        "kind": "satin",
+        "bevel": 0.35,
+        "roughness": 0.03,
+        "texture": "none",
+        "light_direction": [
+          -0.37139068,
+          -0.92847669
+        ],
+        "contour_mode": "sculpted",
+        "contour_strength": 0.8,
+        "specular_strength": 0.55,
+        "texture_scale": 1.0
+      },
+      "frame": {
+        "kind": "satin",
+        "bevel": 0.35,
+        "roughness": 0.03,
+        "texture": "none",
+        "light_direction": [
+          -0.37139068,
+          -0.92847669
+        ],
+        "contour_mode": "sculpted",
+        "contour_strength": 0.8,
+        "specular_strength": 0.55,
+        "texture_scale": 1.0
+      },
+      "decoration": {
+        "kind": "satin",
+        "bevel": 0.35,
+        "roughness": 0.03,
+        "texture": "none",
+        "light_direction": [
+          -0.37139068,
+          -0.92847669
+        ],
+        "contour_mode": "sculpted",
+        "contour_strength": 0.8,
+        "specular_strength": 0.55,
+        "texture_scale": 1.0
+      }
+    },
+    "effective_design": {
+      "subject": {
+        "series_id": "classic",
+        "source_strategy": "auto",
+        "render": "filled",
+        "scale": 0.85,
+        "offset": [
+          0,
+          0
+        ],
+        "preserve_aspect": true,
+        "opacity": 1.0,
+        "series_version": "2.0.0",
+        "asset": "subjects.classic.qqmusic"
+      },
+      "line": {
+        "enabled": false,
+        "width_ratio": 0.0125,
+        "color": "#edf1ff",
+        "secondary_color": "#ffba7f",
+        "opacity": 1.0
+      },
+      "outline": {
+        "enabled": true,
+        "width_ratio": 0.008,
+        "color": "#233348",
+        "opacity": 1.0
+      },
+      "plate": {
+        "enabled": true,
+        "shape": "squircle",
+        "inset": 0.04,
+        "radius": 0.27,
+        "color": "#374160",
+        "opacity": 1.0,
+        "variant": "auto",
+        "border": {
+          "enabled": false,
+          "width_ratio": 0.012,
+          "color": "#edf1ff",
+          "opacity": 1.0
+        },
+        "glass": {
+          "enabled": false,
+          "center_alpha": 0.24,
+          "edge_alpha": 0.42,
+          "rim_opacity": 0.92
+        },
+        "asset": "bases.squircle"
+      },
+      "frame": {
+        "enabled": false,
+        "shape": "squircle",
+        "inset": 0.04,
+        "radius": 0.27,
+        "width_ratio": 0.014,
+        "color": "#edf1ff",
+        "opacity": 1.0,
+        "asset": "bases.squircle"
+      },
+      "materials": {
+        "default": {
+          "preset": "sculpted",
+          "description": "Refined ceramic or satin surface with soft studio reflections.",
+          "local_recipe": "materials.sculpted",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "subject": {
+          "preset": "tech",
+          "description": "古旧青铜表面带铸纹刻槽与金属拉丝，内缘青蓝冷光",
+          "local_recipe": "materials.tech",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "plate": {
+          "preset": "sculpted",
+          "description": "Refined ceramic or satin surface with soft studio reflections.",
+          "local_recipe": "materials.sculpted",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "frame": {
+          "preset": "sculpted",
+          "description": "Refined ceramic or satin surface with soft studio reflections.",
+          "local_recipe": "materials.sculpted",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        },
+        "decoration": {
+          "preset": "sculpted",
+          "description": "Refined ceramic or satin surface with soft studio reflections.",
+          "local_recipe": "materials.sculpted",
+          "ai_enabled": true,
+          "texture_strength": 0.8,
+          "texture_scale": 1.0
+        }
+      },
+      "colors": {
+        "palette": {
+          "plate": "#374160",
+          "body": "#edf1ff",
+          "secondary": "#4ef2ff",
+          "accent": "#ffba7f",
+          "ink": "#233348"
+        },
+        "brand_retention": 0.75,
+        "preserve_identity_regions": true,
+        "protected_roles": [
+          "ink"
+        ],
+        "native_treatment": "auto"
+      },
+      "lighting": {
+        "direction": [
+          -0.37139068,
+          -0.92847669
+        ],
+        "volume_mode": "sculpted",
+        "volume_strength": 0.8,
+        "bevel_strength": 0.35,
+        "specular_strength": 0.55
+      },
+      "shadow": {
+        "cast": {
+          "enabled": true,
+          "strength": 1.0,
+          "color": "#20242d",
+          "blur_ratio": 0.025,
+          "offset_ratio": [
+            0.0055708602,
+            0.013927150349999999
+          ],
+          "opacity": 0.12
+        },
+        "contact": {
+          "enabled": false,
+          "strength": 1.0,
+          "opacity": 0.16
+        }
+      },
+      "glow": {
+        "enabled": true,
+        "target": "subject",
+        "color": "#4ef2ff",
+        "strength": 0.0,
+        "inner_ratio": 0.006,
+        "outer_ratio": 0.035,
+        "preset": "neon_tube"
+      },
+      "decoration": {
+        "enabled": false,
+        "asset": "decorations.none",
+        "attach_to": "plate",
+        "positions": [
+          "top_left",
+          "top_right",
+          "bottom_left",
+          "bottom_right"
+        ],
+        "peripheral_ratio": 0.18,
+        "strength": 0.65,
+        "opacity": 1.0,
+        "protect_center": true,
+        "protect_padding_ratio": 0.02
+      },
+      "theme_style": "auto",
+      "references": [],
+      "art_direction": "青铜星门：古旧青铜主体与青蓝内缘反光，深黑深空底板，图标图形保持应用可辨识。",
+      "seed": 0,
+      "wallpaper": "D:\\小艺Work工作空间\\20261214145244\\theme\\home\\base\\resources\\home_wallpaper_0.jpg"
+    },
+    "plate_opacity": 1.0,
+    "theme_style": "auto",
+    "color_policy": "resolved_numeric_retention",
+    "name": "qqmusic",
+    "subject_asset": "subjects.classic.qqmusic",
+    "subject_geometry": {
+      "bbox": [
+        39,
+        40,
+        217,
+        217
+      ],
+      "centroid": [
+        127.97700222532679,
+        128.45820563597778
+      ],
+      "alpha_coverage": 0.37610635196461395
+    },
+    "subject_display_geometry": {
+      "bbox": [
+        38,
+        39,
+        218,
+        217
+      ],
+      "visible_area_ratio": 0.38104248046875,
+      "alpha_coverage": 0.37610635196461395,
+      "threshold_alpha": 16
+    },
+    "optical_scale": 0.85,
+    "optical_offset": [
+      0,
+      0
+    ],
+    "base_geometry": {
+      "shape": "squircle",
+      "inset": 0.04,
+      "radius": 0.27
+    },
+    "plate_variant": "dark",
+    "subject_validation": {
+      "path": "C:\\Users\\afan\\AppData\\Roaming\\xiaoyiWorkDebug\\users\\0da15bd2dffe198c\\xiaoyiwork\\agent\\workspace\\skills\\harmonyos-theme-lockscreen-win\\icon-library\\subjects\\classic\\qqmusic.svg",
+      "view_box": [
+        0.0,
+        0.0,
+        100.0,
+        100.0
+      ],
+      "color_roles": [
+        "ink",
+        "secondary"
+      ],
+      "features": [
+        "desc",
+        "g",
+        "path",
+        "svg",
+        "title"
+      ],
+      "element_count": 10,
+      "ids": [
+        "qqmusic-classic-qqmusic-ink-001",
+        "qqmusic-classic-qqmusic-ink-002",
+        "qqmusic-classic-qqmusic-ink-003",
+        "qqmusic-classic-qqmusic-ink-004",
+        "qqmusic-classic-qqmusic-ink-005",
+        "qqmusic-classic-qqmusic-secondary-001"
+      ],
+      "local_images": [],
+      "sha256": "f4cd35e4b39725be23119f63b6a72221891a0bbce57ae77d8e291dc814c1f2dc"
+    },
+    "render_strategy": "material_regions",
+    "artwork": "layered",
+    "paint_order": [
+      "plate",
+      "decoration",
+      "subject_shadow",
+      "subject_outline",
+      "subject",
+      "independent_frame"
+    ],
+    "identity_signature": "75cadc9681559e214c32c49350506feef5c2aa3994ff3c331b71ea7d2f8fd569",
+    "color_retention": 0.75,
+    "outline": {
+      "enabled": true,
+      "width_ratio": 0.008,
+      "color": "#233348",
+      "opacity": 1.0
+    },
+    "glow": {
+      "enabled": true,
+      "target": "subject",
+      "color": "#4ef2ff",
+      "strength": 0.0,
+      "inner_ratio": 0.006,
+      "outer_ratio": 0.035,
+      "preset": "neon_tube"
+    },
+    "line": {
+      "enabled": false,
+      "width_ratio": 0.0125,
+      "color": "#edf1ff",
+      "secondary_color": "#ffba7f",
+      "opacity": 1.0
+    },
+    "effective_shadow_recipe": {
+      "cast": {
+        "enabled": true,
+        "strength": 1.0,
+        "color": "#20242d",
+        "blur_ratio": 0.025,
+        "offset_ratio": [
+          0.0055708602,
+          0.013927150349999999
+        ],
+        "opacity": 0.12
+      },
+      "contact": {
+        "enabled": false,
+        "strength": 1.0,
+        "opacity": 0.16
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "src": "D:\\小艺Work工作空间\\20261214145244\\theme",
+  "forms": [
+    "aod",
+    "home",
+    "lock"
+  ],
+  "fail": 0,
+  "warn": 1,
+  "profile": "phone",
+  "findings": [
+    {
+      "level": "WARN",
+      "check_id": "L07",
+      "path": "lock/base/resources/lock_wallpaper_0.jpg",
+      "message": "锁屏存在连续 23% 高度的无内容空白带（阈值 18%）；请让主体铺满画面，不要用「渐暗收口」解释大片纯黑；当前为动态背景，仅核对静态兜底图"
+    }
+  ]
+}
