@@ -1,8 +1,0 @@
-{
-  "type": "script",
-  "image": {
-    "src": "home_wallpaper_0.jpg"
-  },
-  "wallpaperTouchable": false,
-  "permissions": []
-}

@@ -1,7 +1,0 @@
-REF_IMAGE_OK source=theme_work\raw\ep_tws2\20261214_171441_064_CL_generated_fit.jpg used=D:\小艺Work工作空间\20261214161149\theme_work\raw\ep_tws2\20261214_171441_064_CL_generated_fit.jpg size=1440x1792 normalized=False
-GUARD_WALLPAPER_PAD_TOLERANCE 壁纸、参考图或景深主体开启 --allow-pad，尺寸容差为 12%
-RUN C:/Users/afan/AppData/Roaming/xiaoyiWorkDebug/users/0da15bd2dffe198c/skill-deps/py-venv/Scripts/python.exe C:\Users\afan\AppData\Roaming\xiaoyiWorkDebug\users\0da15bd2dffe198c\xiaoyiwork\agent\workspace\skills\seedream-image-gen-win\scripts\generate_seedream.py --prompt 深色版真无线耳机弹窗插画。严格保持参考图中的同一产品、同一大小、同一位置和同一朝向，只改变环境与打光：背景换成深炭蓝 #10182E 至 #0A1020 的柔和渐暗棚拍背景，台面为深色哑光。产品保留原有的奶油白、钴蓝、橘色与铬银配色，改用侧后方冷调轮廓光勾出边缘，暗部保留细节不发黑。呼应装饰的几何体同样保留但压暗。画幅比例 4:5 竖幅。无文字、无logo、无水印。 --output-path theme_work\raw\ep_tws_dark --size 2K --no-watermark --image D:\小艺Work工作空间\20261214161149\theme_work\raw\ep_tws2\20261214_171441_064_CL_generated_fit.jpg
-GUARD_FIT_TARGET theme_work\raw\ep_tws_dark\20261214_171701_707_wZ_generated.jpg (1856x2320) -> theme_work\raw\ep_tws_dark\20261214_171701_707_wZ_generated_fit.jpg (1440x1792)
-GUARD_META theme_work\raw\ep_tws_dark\20261214_171701_707_wZ_generated_fit.jpg.meta.json
-GUARD_REPORT theme_work\raw\ep_tws_dark\rep.json
-GUARD_OK image=theme_work\raw\ep_tws_dark\20261214_171701_707_wZ_generated_fit.jpg actual=1440x1792 min=1440x1792 shortfall=0.00% crop_loss=0.0%

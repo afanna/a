@@ -1,7 +1,0 @@
-{
-  "type": "digitalClock",
-  "color": "#FFFFFF",
-  "images": [
-    { "src": "digit_bg.png", "position": 0 }
-  ]
-}
