@@ -1,0 +1,1122 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="connect-src 'none';object-src 'none';form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ThemeDebugTools · 离线演示</title>
+<style>
+/* ========== 设计基座 ========== */
+*{box-sizing:border-box;margin:0}
+:root{
+  --bg:#f4f6fa; --surface:#fff; --surface-2:#f8fafd;
+  --line:#e5e9f1; --line-2:#eef1f7;
+  --text:#1d2636; --muted:#6b7689; --faint:#98a2b3;
+  --primary:#3a63f3; --primary-soft:#ecf1fe; --primary-line:#c7d5fb;
+  --success:#189a5f; --success-soft:#e6f7ef;
+  --warn:#b97f0f; --warn-soft:#fdf3e0;
+  --danger:#d5493f; --danger-soft:#fdeceb;
+  --violet:#7a5af5; --violet-soft:#f1edfe;
+  --radius:12px; --radius-s:8px;
+  --shadow:0 1px 2px rgba(23,32,60,.05),0 4px 14px rgba(23,32,60,.05);
+  --mono:"SF Mono",Consolas,monospace;
+}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:14px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+input,select,textarea{font:inherit;color:var(--text)}
+::selection{background:var(--primary-soft)}
+
+/* ========== 布局：侧边栏 + 主区 ========== */
+.app{display:flex;min-height:100vh}
+.sidebar{width:224px;flex:0 0 224px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;background:var(--surface);border-right:1px solid var(--line);padding:20px 14px}
+.brand{display:flex;align-items:center;gap:10px;padding:2px 8px 22px}
+.brand-mark{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(135deg,#3a63f3,#7a5af5);color:#fff;font-weight:800;font-size:13px}
+.brand b{display:block;font-size:14px;letter-spacing:.01em}
+.brand span{display:block;font-size:10px;color:var(--muted)}
+.nav{display:grid;gap:4px}
+.nav-item{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:var(--radius-s);color:var(--text);border-left:3px solid transparent}
+.nav-item:hover{background:var(--surface-2);text-decoration:none}
+.nav-item.active{background:var(--primary-soft);border-left-color:var(--primary);color:var(--primary)}
+.nav-item .ic{width:28px;height:28px;flex:0 0 28px;display:grid;place-items:center;border:1px solid var(--line);border-radius:7px;background:#fff;font-size:12px;font-weight:700;color:var(--primary)}
+.nav-item b{font-size:13px;display:block}
+.nav-item small{display:block;font-size:10px;color:var(--muted)}
+.rail-recent{margin-top:auto;padding-top:16px;border-top:1px solid var(--line-2)}
+.rail-recent h4{font-size:11px;color:var(--faint);font-weight:600;margin:0 8px 8px;text-transform:uppercase;letter-spacing:.06em}
+.rail-recent a{display:block;padding:7px 8px;border-radius:7px;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rail-recent a:hover,.rail-recent a[aria-current]{background:var(--primary-soft);color:var(--primary);text-decoration:none}
+.rail-recent small{display:block;font-size:10px;color:var(--faint)}
+.rail-foot{padding:14px 8px 0;font-size:10px;color:var(--faint)}
+
+.main{flex:1;min-width:0;padding:26px 30px 60px;max-width:1460px}
+.topbar{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.topbar h1{font-size:22px;letter-spacing:-.01em}
+.topbar p{color:var(--muted);font-size:13px;margin-top:2px}
+.topbar .actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+
+/* ========== 组件 ========== */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.card-pad{padding:20px 22px}
+.card-title{font-size:15px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.card-title small{font-weight:400;color:var(--muted);font-size:12px}
+
+.btn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border:1px solid var(--line);border-radius:var(--radius-s);background:#fff;color:var(--text);font-size:13px;font-weight:500;transition:.15s}
+.btn:hover{border-color:#c9d2e4;background:var(--surface-2)}
+.btn-primary{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+.btn-primary:hover{background:#2f56dd;border-color:#2f56dd}
+.btn-danger{background:var(--danger-soft);border-color:#f3c6c2;color:var(--danger)}
+.btn-ghost{border-color:transparent;background:transparent;color:var(--primary)}
+.btn-ghost:hover{background:var(--primary-soft)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn-sm{padding:5px 10px;font-size:12px}
+.link-btn{background:none;border:0;color:var(--primary);font-size:12px;padding:2px 4px}
+
+.field{display:block;margin-bottom:14px}
+.field>span{display:block;font-size:12px;color:var(--muted);margin-bottom:5px;font-weight:500}
+.input,select.input,textarea.input{width:100%;padding:8px 11px;border:1px solid #d5dce9;border-radius:var(--radius-s);background:#fff;transition:.15s;min-width:0}
+.input:focus{outline:0;border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-soft)}
+.field small{display:block;color:var(--faint);font-size:11px;margin-top:4px}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+
+/* 统计卡片 */
+.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-bottom:18px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow)}
+.stat small{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:11px}
+.dot{width:8px;height:8px;border-radius:50%;background:#b8c0cf}
+.dot.on{background:var(--success);box-shadow:0 0 0 4px rgba(24,154,95,.13)}
+.dot.paused{background:var(--warn)}
+.stat b{display:block;font-size:22px;margin-top:6px;font-weight:700;letter-spacing:-.01em}
+.stat a{font-size:11px}
+
+/* 徽章 */
+.badge{display:inline-flex;align-items:center;padding:3px 9px;border-radius:20px;font-size:11px;font-weight:600;white-space:nowrap}
+.badge.gray{background:#eef1f6;color:#5a6578}
+.badge.green{background:var(--success-soft);color:var(--success)}
+.badge.amber{background:var(--warn-soft);color:var(--warn)}
+.badge.red{background:var(--danger-soft);color:var(--danger)}
+.badge.blue{background:var(--primary-soft);color:var(--primary)}
+.badge.violet{background:var(--violet-soft);color:var(--violet)}
+.tag{display:inline-block;padding:2px 7px;border-radius:5px;background:var(--surface-2);border:1px solid var(--line-2);color:var(--muted);font-size:11px;margin:1px 2px}
+
+/* Tabs */
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-bottom:18px;overflow-x:auto}
+.tab{padding:9px 16px;border:0;background:none;font-size:13px;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;font-weight:500}
+.tab:hover{color:var(--text)}
+.tab.active{color:var(--primary);border-bottom-color:var(--primary);font-weight:600}
+
+/* 复选 chip */
+.checks{display:flex;flex-wrap:wrap;gap:8px}
+.check-chip{position:relative}
+.check-chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.check-chip span{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--line);border-radius:20px;font-size:12px;background:#fff;transition:.15s;user-select:none}
+.check-chip span::before{content:"";width:7px;height:7px;border-radius:50%;background:#c4ccda;transition:.15s}
+.check-chip input:checked+span{background:var(--primary-soft);border-color:var(--primary-line);color:var(--primary);font-weight:600}
+.check-chip input:checked+span::before{background:var(--primary)}
+.check-chip input:disabled+span{opacity:.4;cursor:not-allowed}
+.check-chip:hover span{border-color:#c4d0e2}
+
+/* 过滤 chip */
+.chip{padding:5px 12px;border:1px solid var(--line);border-radius:20px;background:#fff;font-size:12px;color:var(--muted)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.chip-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+
+/* 表格 */
+.table-scroll{overflow-x:auto}
+table.tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:900px}
+.tbl th{text-align:left;font-size:11px;color:var(--muted);font-weight:600;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--surface-2);white-space:nowrap}
+.tbl td{padding:12px 14px;border-bottom:1px solid var(--line-2);vertical-align:middle}
+.tbl tbody tr{cursor:pointer;transition:background .12s}
+.tbl tbody tr:hover{background:#f6f9ff}
+.tbl tbody tr.is-live{background:#f0f6ff}
+.tbl td b.tname{display:block;font-size:13px;color:#173a8f;max-width:260px;overflow-wrap:anywhere}
+.tbl td small{display:block;color:var(--faint);font-size:11px;font-family:var(--mono)}
+.tbl td .actions{display:flex;gap:8px;align-items:center}
+progress{width:110px;height:6px;accent-color:var(--primary)}
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.toolbar .input{width:auto;min-width:200px}
+.pager{display:flex;justify-content:flex-end;align-items:center;gap:12px;padding:12px 16px;color:var(--muted);font-size:12px}
+
+/* 创建页布局 */
+.create-layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:18px;align-items:start}
+.create-body{min-width:0}
+.summary-panel{position:sticky;top:20px}
+.summary-panel dl{margin:6px 0 12px}
+.summary-panel dl div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--line-2);font-size:12px}
+.summary-panel dt{color:var(--muted);flex:0 0 auto}
+.summary-panel dd{margin:0;font-weight:600;text-align:right;overflow-wrap:anywhere}
+.summary-panel .btn{width:100%;justify-content:center;margin-top:8px}
+
+/* 样本列表 */
+.sample-list{border:1px solid var(--line);border-radius:var(--radius-s);max-height:420px;overflow:auto;background:#fff}
+.sample-item{display:flex;gap:12px;padding:11px 14px;border-bottom:1px solid var(--line-2);cursor:pointer;align-items:flex-start}
+.sample-item:last-child{border-bottom:0}
+.sample-item:hover{background:#f7faff}
+.sample-item.on{background:var(--primary-soft)}
+.sample-item input{margin-top:4px;accent-color:var(--primary);flex:0 0 auto}
+.sample-item b{font-size:13px;font-weight:600;color:#1e3f8f}
+.sample-item p{font-size:12px;color:var(--muted);margin-top:2px;overflow-wrap:anywhere}
+.sample-item .meta{font-size:11px;color:var(--faint);margin-top:3px}
+.empty{padding:26px;text-align:center;color:var(--faint);font-size:13px}
+
+.progress-line{height:8px;border-radius:6px;background:#edf0f6;overflow:hidden;margin:10px 0 4px}
+.progress-line i{display:block;height:100%;background:linear-gradient(90deg,#3a63f3,#7a5af5);border-radius:6px;transition:width .4s}
+
+/* 任务详情 job 行 */
+.job{border:1px solid var(--line);border-radius:var(--radius-s);margin-bottom:8px;background:#fff;overflow:hidden}
+.job-head{display:flex;align-items:center;gap:10px;padding:11px 14px;cursor:pointer;flex-wrap:wrap}
+.job-head:hover{background:var(--surface-2)}
+.job-head .jid{font-family:var(--mono);font-size:12px;color:#31529e}
+.job-head .grow{flex:1;min-width:120px}
+.job-body{border-top:1px dashed var(--line);padding:12px 14px;background:var(--surface-2);font-size:12px;color:var(--muted)}
+.job-body .kv{display:flex;flex-wrap:wrap;gap:4px 20px;margin-bottom:8px}
+.job-body pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;border:1px solid var(--line);border-radius:7px;padding:10px 12px;font-size:12px;color:#3d4a63;max-height:180px;overflow:auto}
+.job-body .warnline{color:var(--danger)}
+
+/* 锁屏分组 */
+.lock-group{margin-bottom:14px}
+.lock-group h4{font-size:12px;color:var(--muted);font-weight:600;margin-bottom:8px}
+
+/* dialog */
+dialog{border:1px solid var(--line);border-radius:14px;width:min(440px,94vw);padding:24px;box-shadow:0 20px 60px rgba(15,25,55,.25)}
+dialog::backdrop{background:rgba(15,25,55,.4);backdrop-filter:blur(2px)}
+
+.error-bar{background:var(--danger-soft);border:1px solid #f3c6c2;color:var(--danger);border-radius:var(--radius-s);padding:10px 16px;font-size:13px;margin-bottom:14px}
+.hint{color:var(--faint);font-size:11px}
+.muted{color:var(--muted)}
+.nowrap{white-space:nowrap}
+.mono{font-family:var(--mono);font-size:12px}
+
+@media(max-width:1100px){
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .create-layout{grid-template-columns:1fr}
+  .summary-panel{position:static}
+}
+@media(max-width:900px){
+  .sidebar{position:fixed;z-index:30;transform:translateX(-100%);transition:.25s}
+  .sidebar.open{transform:none;box-shadow:0 0 60px rgba(0,0,0,.2)}
+  .main{padding:18px 16px 50px;margin-left:0}
+  .menu-btn{display:inline-flex!important}
+  .grid2,.grid3{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+.menu-btn{display:none}
+.cat-choice{display:flex;align-items:center;border:1px solid var(--line);gap:5px;padding:4px 7px;border-radius:12px}
+.cat-choice button{padding:2px;border:0;background:transparent}
+.cat-choice:has(:checked){background:var(--primary-soft);border-color:var(--primary-line)}
+.cat-choice input[type=number]{width:54px}
+.cat-choice small,#picked{color:var(--muted);font-size:11px}
+.check-chip input:focus-visible+span{outline:2px solid var(--primary)}
+.sample-item:has(:checked){background:var(--primary-soft);border-color:var(--primary-line)}
+#lockGroups h4{margin:16px 0 8px}
+#dReports,.job-body .btn,#savedReports .toolbar{margin-top:10px}
+#savedReports article{padding:12px 0;border-bottom:1px solid var(--line-2);overflow-wrap:anywhere}
+#dMeta,.job-body,.tname{overflow-wrap:anywhere}
+</style>
+
+<div class="app">
+
+<!-- ================= 侧边栏 ================= -->
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brand-mark">&lt;/&gt;</div><div><b>AI Theme</b><span>Debug Workbench</span></div></div>
+  <nav class="nav" aria-label="主导航">
+    <a class="nav-item" data-view="center" href="#"><span class="ic">批</span><span><b>任务中心</b><small>批量测试 · 执行进度</small></span></a>
+    <a class="nav-item" data-view="create" href="#new"><span class="ic">建</span><span><b>创建任务</b><small>数据集 · 样本配置</small></span></a>
+    <a class="nav-item" data-view="trace" href="#analysis"><span class="ic">析</span><span><b>Trace 分析</b><small>批次对比 · 报告</small></span></a>
+  </nav>
+  <div class="rail-recent"><h4>最近批次</h4><div id="recentLinks"></div></div>
+  <div class="rail-foot">离线演示 · 数据为示例 · 刷新重置</div>
+</aside>
+
+<!-- ================= 主区 ================= -->
+<div class="main">
+  <button class="btn btn-sm menu-btn" id="menuBtn">☰ 菜单</button>
+
+  <!-- 任务中心 -->
+  <section id="view-center" hidden>
+    <div class="topbar">
+      <div><h1>批量测试任务</h1><p>鸿蒙主题 · 小艺 Work 本机批跑</p></div>
+      <div class="actions"><a class="btn" href="#analysis">Trace 分析 ↗</a><a class="btn btn-primary" href="#new">＋ 创建任务</a></div>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="card">
+      <div class="card-pad" style="padding-bottom:0">
+        <div class="card-title">任务列表</div>
+        <div class="toolbar">
+          <input class="input" id="fSearch" type="search" placeholder="搜索名称、编号或数据集" style="flex:1;min-width:180px">
+          <select class="input" id="fStatus" style="width:auto"><option value="">全部状态</option></select>
+          <button class="btn" id="btnReload">刷新</button>
+          <button class="btn" id="clearBatchSelection" disabled>清空已选</button>
+          <button class="btn btn-danger" id="deleteSelected" disabled>批量删除（0）</button>
+        </div>
+      </div>
+      <div class="table-scroll"><table class="tbl"><thead><tr>
+        <th><input type="checkbox" id="selectPage" aria-label="全选本页可删除任务" title="全选本页可删除任务"></th><th>任务名称</th><th>数据集</th><th>样本</th><th>并发</th><th>状态</th><th>进度</th><th>更新时间</th><th>操作</th>
+      </tr></thead><tbody id="taskRows"></tbody></table></div>
+      <div class="pager"><span id="pageInfo"></span><button class="btn btn-sm" id="pgPrev">上一页</button><button class="btn btn-sm" id="pgNext">下一页</button></div>
+    </div>
+  </section>
+
+  <!-- 创建任务 -->
+  <section id="view-create" hidden>
+    <div class="topbar">
+      <div><h1>创建批量测试任务</h1><p>先生成计划并核对样本，确认启动后才会派发</p></div>
+      <div class="actions"><a class="btn btn-ghost" href="#">← 返回任务中心</a></div>
+    </div>
+    <div class="create-layout">
+      <div class="create-body" id="setup">
+        <div class="card card-pad">
+          <div class="tabs" id="createTabs">
+            <button class="tab active" data-tab="base">① 基本信息</button>
+            <button class="tab" data-tab="modules">② 模块与输入</button>
+            <button class="tab" data-tab="samples">③ 题材与样本</button>
+            <button class="tab" data-tab="lock">④ 锁屏细分</button>
+          </div>
+
+          <!-- Tab1 基本信息 -->
+          <div data-pane="base">
+            <div class="grid2">
+              <label class="field"><span>任务名称</span><input class="input" id="batchName" maxlength="64" placeholder="例如 每日基线 · 锁屏 v2"></label>
+              <label class="field"><span>小艺 Work 并发数</span><select class="input" id="parallel"></select><small>同时执行的会话上限为 5，满载时自动等待</small></label>
+            </div>
+            <div id="targetEnv"></div>
+            <label class="field"><span>小艺 Work 模型</span><select class="input" id="model"></select><small>自动策略优先使用上次成功的模型，失败时可切换。指定后不自动换模型，可用性以客户端为准。</small></label>
+            <label class="field"><span>数据集</span><select class="input" id="dataset"></select></label>
+            <div id="splitWrap" hidden>
+              <label class="field"><span>黄金分组</span><select class="input" id="split"><option value="">全部分组 · 384 题</option><option value="reference">参考集 · 240 题</option><option value="calibration">校准集 · 72 题</option><option value="holdout">留出集 · 72 题</option></select>
+              <small class="hint">调优请用参考集，留出集仅供独立验收。筛选不清空已选。</small></label>
+            </div>
+            <div class="field"><label><input type="checkbox" id="autoRetry"> 首轮结束后自动补跑失败用例一次</label><small>仅补跑明确失败或产物不完整的用例，可能额外消耗积分。安全拦截和状态不明的会话不补跑。</small></div>
+            <label><input type="checkbox" id="pinSkill"> 指定本地 Skill</label>
+            <p class="hint">默认让小艺 Work 根据生成主题的请求自动匹配，不发送本地 Skill 路径。</p>
+            <label class="field" hidden><span>Skill 目录或 SKILL.md</span><input class="input" id="skill" disabled></label>
+            <p class="hint" id="datasetHint"></p>
+          </div>
+
+          <!-- Tab2 模块与输入 -->
+          <div data-pane="modules" hidden>
+            <div class="field"><span>交付模块</span><div class="checks" id="moduleChips"></div></div>
+            <div class="grid2">
+              <label class="field"><span>组合方式</span><select class="input" id="mode"><option value="fixed">固定组合 · 全部勾选项</option><option value="random">随机组合 · 每题至少一项</option></select></label>
+            </div>
+            <div class="field"><span>Query 复杂度</span><div class="checks" id="queryChips"></div><small class="hint">按用户描述和参考图分类，灰色表示当前数据集无此输入</small></div>
+          </div>
+
+          <!-- Tab3 题材与样本 -->
+          <div data-pane="samples" hidden>
+            <div class="toolbar">
+              <select class="input" id="method" style="width:auto"><option value="auto">自动均衡 · 每轮每类一题</option><option value="random">全池随机 · 按可选题目抽取</option><option value="manual">手动指定 · 逐类填数量</option></select>
+              <input class="input" id="size" type="number" min="1" value="20" style="width:90px">
+              <button class="btn" id="btnSample" type="button">随机追加</button>
+              <span class="hint" id="scopeHint"></span>
+            </div>
+            <div class="field"><span>题材筛选</span><div class="toolbar">
+<select class="input" id="categoryView" aria-label="直接选择题材" style="width:auto"></select>
+<button type="button" class="btn btn-sm" id="allTypes">全部题材</button>
+<button type="button" class="btn btn-sm" id="toggle">全选 / 清空题材</button>
+</div><div class="chip-row" id="catChips"></div></div>
+            <div class="toolbar">
+              <input class="input" id="find" type="search" placeholder="搜索编号、题材或需求" style="flex:1;min-width:160px">
+              <button class="btn btn-sm" id="btnPickAll" type="button">全选当前列表</button>
+              <button class="btn btn-sm" id="btnClear" type="button">清空已选</button>
+              <label style="font-size:12px;color:var(--muted);display:flex;gap:5px;align-items:center"><input type="checkbox" id="only">只看已选</label>
+              <span class="hint" id="matchHint"></span>
+            </div>
+            <div class="sample-list" id="sampleList"></div>
+          </div>
+
+          <!-- Tab4 锁屏细分 -->
+          <div data-pane="lock" hidden>
+            <p class="hint" style="margin-bottom:14px">不勾选路线时自动设计动态锁屏。勾选多条主路线按已选样本顺序轮换，每题一条，不增加任务数。</p>
+            <div id="lockGroups"></div>
+            <div class="field" style="margin-top:6px"><span>附加效果 · 每个锁屏样本都应用</span><div class="checks" id="lockExtraChips"></div></div>
+            <p class="hint">GIF 单文件须小于 5 MB。触摸粒子、双视频衔接需真机复核。</p>
+            <p id="lockHint" style="color:var(--danger);font-size:12px;margin-top:8px"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 摘要面板 -->
+      <aside class="card card-pad summary-panel">
+        <div class="card-title">任务摘要</div>
+        <dl id="recap"></dl>
+        <p class="hint">包含所有已选样本，切换筛选条件会保留勾选。</p>
+        <p id="picked" class="hint"></p><button class="btn btn-primary" id="btnPreview" disabled>生成计划并预览</button>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 任务详情 -->
+  <section id="view-detail" hidden>
+    <div class="topbar">
+      <div><h1 id="dTitle">任务详情</h1><p id="dMeta" class="mono" style="font-size:12px"></p></div>
+      <div class="actions">
+        <button class="btn" id="dRefresh">刷新</button>
+        <button class="btn" id="dRename" disabled>改名</button>
+        <button class="btn" id="dRerun" disabled>重跑此批次</button>
+        <button class="btn btn-danger" id="dDelete" disabled>删除任务</button>
+        <button class="btn btn-danger" id="dStop" disabled>终止批跑</button>
+        <button class="btn btn-primary" id="dStart" disabled>启动批跑</button>
+        <a class="btn" id="dPost" href="#analysis">Trace 分析 ↗</a>
+      </div>
+    </div>
+    <div class="stats" id="dStats"></div>
+    <div class="card card-pad" style="margin-bottom:16px">
+      <div id="dProgressWrap"><div class="progress-line"><i id="dProgress"></i></div>
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted)"><span id="dDist"></span><span id="dPhase"></span></div></div>
+      <div id="dReports" class="toolbar"></div><div id="dWarn" style="color:var(--danger);font-size:12px;margin-top:8px"></div>
+    </div>
+    <div class="card">
+      <div class="card-pad" style="padding-bottom:0">
+        <div class="card-title">执行明细 <small id="dCount"></small></div>
+        <div class="chip-row" id="dFilters" style="margin-bottom:12px"></div>
+      </div>
+      <div class="card-pad" style="padding-top:6px" id="dJobs"></div>
+    </div>
+  </section>
+
+  <!-- Trace 分析 -->
+  <section id="view-trace" hidden>
+    <div class="topbar">
+      <div><h1>Trace 分析与批次对比</h1><p>单批报告包含可读 HTML 和 Agent 分析资料。历史批次可重新生成单批报告补齐资料，不会派发任务。</p></div>
+      <div class="actions"><a class="btn btn-ghost" href="#">← 返回工作台</a></div>
+    </div>
+    <div class="grid2" style="align-items:start">
+      <div class="card card-pad">
+        <div class="card-title">生成报告</div>
+        <label class="field"><span>分析批次 · 候选</span><select class="input" id="run"></select></label>
+        <label class="field"><span>对比基线 · 可选</span><select class="input" id="base"><option value="">仅生成单批报告</option></select></label>
+        <button class="btn btn-primary" id="btnGo">生成并查看报告</button>
+        <div id="traceMsg" role="status" style="margin-top:12px;font-size:13px;color:var(--success)"></div>
+        <p class="hint" style="margin-top:10px">对比方向为候选减基线。优先选择相同需求、模块、素材和模型的两批。</p>
+      </div>
+      <div class="card card-pad">
+        <div class="card-title">已生成报告 <small>重新生成会更新同一组批次的报告</small></div>
+        <div id="savedReports"></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="errorBar" class="error-bar" role="alert" hidden></div>
+</div>
+</div>
+
+<dialog id="retryDialog">
+  <h3 style="margin-bottom:6px">重跑此批次</h3>
+  <p class="muted" id="retrySummary"></p>
+  <div id="retryEnv"></div>
+  <div class="field"><label><input type="checkbox" id="editModules"> 统一调整交付模块</label>
+    <small id="retryHint"></small><div id="retryModules" class="checks" hidden></div>
+  </div>
+  <div class="field"><label><input type="checkbox" id="retryFailed"> 首轮结束后自动补跑失败用例一次</label><small>可能额外消耗积分。安全拦截和状态不明的会话不补跑。</small></div>
+  <label class="field"><span>任务名称</span><input class="input" maxlength="64" id="retryName"></label>
+  <label class="field"><span>小艺 Work 模型</span><select class="input" id="retryModel"></select><small>指定模型后失败不自动换模型</small></label>
+  <label class="field"><span>小艺 Work 并发数</span><select class="input" id="retryParallel"></select></label>
+  <label><input type="checkbox" id="retryPinSkill"> 指定本地 Skill</label>
+  <label class="field" hidden><span>Skill 目录或 SKILL.md</span><input class="input" id="retrySkill" disabled></label>
+  <p class="hint" role="alert" id="retryError"></p>
+  <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:16px">
+    <button class="btn" id="retryCancel">取消</button>
+    <button class="btn btn-primary" id="retryOk">生成重跑计划</button>
+  </div>
+</dialog>
+
+<script>
+/* ================= 工具 ================= */
+const $=id=>document.getElementById(id),selected=id=>Array.from($(id).querySelectorAll(':checked'),e=>e.value);
+const el=(tag,cls,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e};
+const fmt=n=>n==null?'未记录':Number(n.toFixed?n.toFixed(2):n).toLocaleString();
+const sec=n=>n==null?'未记录':Math.floor(n/60)+'分'+Math.floor(n%60)+'秒';
+function errNotice(m){const b=$('errorBar');b.textContent=m;b.hidden=!m;if(m)setTimeout(()=>b.hidden=true,5000)}
+/* ================= 任务状态 ================= */
+const names={regular:'常规数据集',daily:'每日基线',gold:'黄金数据集',calibration:'黄金 · 校准集',holdout:'黄金 · 留出集'}
+
+const states={cancelled:['已取消·未派发','gray'],detached:['已停止跟踪','gray'],done:['已完成','green'],skipped_complete:['已复用','green'],running:['执行中','blue'],sending:['派发中','blue'],queued:['排队中','amber'],failed:['失败','red'],incomplete:['不完整','red'],dispatch_failed:['派发失败','red'],result_missing:['产物缺失','red'],publishing:['归档中','blue'],timed_out:['超时','red'],unconfirmed:['待确认','amber']};
+let version=0;
+const esc=value=>{const node=el('span');node.textContent=value??'';return node.innerHTML};
+let config,current,timer,revision=0,seq=0,inventory={},dirty=false,request=0
+function add(parent,tag,text){const el=document.createElement(tag);el.textContent=text;parent.append(el);return el}
+function check(parent,key,name,on=true){const l=add(parent,'label',''),b=add(l,'input','');l.className='check-chip';b.type='checkbox';b.value=key;b.checked=on;add(l,'span',name);return l}
+function options(id,map){for(const [k,v] of Object.entries(map))$(id).add(new Option(v,k))}
+const demo={"c": {"devices": {"phone": "普通直板手机", "wide_phone": "阔直板手机", "pc": "鸿蒙电脑（PC）"}, "versions": ["5.0", "5.1", "6.0", "6.1", "7.0"], "pcModules": ["lock", "home", "icons", "charging_effect"], "models": ["Auto-Model", "DeepSeek V4-Flash", "DeepSeek V4.1-Flash", "DeepSeek V4.1_VE", "openPangu-2.1-Pro", "GLM-5.3", "GLM-5.3-Flash", "MiniMax M3.1", "Kimi K3.1 Pro", "Kimi K3.1_Pro", "Pangu_Test"], "lockGroups": {"静态与视频": {"static": "纯静态", "video": "视频 · 自由运镜", "ambient_loop": "视频 · 循环微动", "reveal_intro": "视频 · 亮屏入场", "intro_then_loop": "视频 · 入场接循环"}, "动态图与逐帧": {"gif": "GIF 动图", "frame_animation": "序列帧", "press_reverse": "按住正放 · 松手倒放"}, "图层与景深": {"layer_effects": "图层微动", "parallax_depth": "重力视差", "depth_clock": "景深时钟", "popout_3d": "裸眼 3D 破框", "multilayer": "多层穿越"}, "引擎动效与交互": {"water_ripple": "水波", "gentle_fall": "飘落", "light_sweep": "扫光", "collision": "物理碰撞", "stereo_flip": "滑动翻转", "fluids": "实时流体", "touch_particles": "触摸粒子", "day_night": "日夜切换", "weather": "天气换景", "lock_cards": "双页互动"}}, "lockExtras": {"clock_entry": "时钟亮屏入场", "tap": "点按切换形态", "weather_info": "实时天气组件", "battery": "电量组件", "steps": "步数组件"}, "parallel": [1, 2, 3, 4, 5], "defaultParallel": 2, "skill": "示例目录 / harmonyos-theme-lockscreen / SKILL.md", "categories": {"抽象与图形": 20, "国风与传统": 24, "科幻与太空": 18, "卡通与童趣": 12, "生活与怀旧": 15, "商务与实用": 11, "建筑与空间": 20, "情绪与纪念": 9, "动物与萌宠": 18, "自然风光": 15, "节日与四季": 8, "运动与交通": 15, "花卉与植物": 13, "街头与涂鸦": 3, "奇幻与暗黑": 8, "海洋与水生": 4, "人物与动漫": 6, "器物与材质": 5, "美食与饮品": 3, "跨模块设计": 5}, "modules": {"lock": "锁屏", "aod": "熄屏显示（AOD）", "home": "桌面壁纸", "icons": "应用图标", "charging_effect": "充电动效", "playback_center": "播控中心", "control_center": "控制中心", "notification_center": "通知中心", "volume_panel": "音量面板"}, "queryTypes": ["一句话", "详细描述", "参考图＋一句话", "参考图＋详细描述"], "datasets": {"daily": 40, "regular": 464, "gold": 384}}, "rows": {"daily": [["S001", "抽象与图形", "一句话", null], ["S002", "国风与传统", "一句话", null], ["S003", "科幻与太空", "一句话", null], ["S004", "卡通与童趣", "一句话", null], ["S005", "生活与怀旧", "一句话", null], ["S006", "商务与实用", "一句话", null], ["S007", "卡通与童趣", "一句话", null], ["S010", "生活与怀旧", "一句话", null], ["S011", "建筑与空间", "一句话", null], ["S012", "抽象与图形", "一句话", null], ["S013", "情绪与纪念", "一句话", null], ["S014", "动物与萌宠", "一句话", null], ["S015", "情绪与纪念", "一句话", null], ["S017", "自然风光", "一句话", null], ["S018", "节日与四季", "一句话", null], ["S019", "商务与实用", "一句话", null], ["S021", "运动与交通", "一句话", null], ["S023", "节日与四季", "一句话", null], ["S036", "花卉与植物", "一句话", null], ["S038", "国风与传统", "一句话", null], ["S049", "动物与萌宠", "一句话", null], ["S054", "运动与交通", "一句话", null], ["S055", "街头与涂鸦", "一句话", null], ["S057", "科幻与太空", "一句话", null], ["S063", "海洋与水生", "一句话", null], ["S066", "人物与动漫", "一句话", null], ["S076", "建筑与空间", "一句话", null], ["S079", "奇幻与暗黑", "一句话", null], ["S089", "器物与材质", "一句话", null], ["S090", "自然风光", "一句话", null], ["S098", "美食与饮品", "一句话", null], ["S099", "花卉与植物", "一句话", null], ["S108", "器物与材质", "一句话", null], ["S110", "奇幻与暗黑", "一句话", null], ["S122", "人物与动漫", "一句话", null], ["S133", "美食与饮品", "一句话", null], ["S154", "海洋与水生", "一句话", null], ["S168", "街头与涂鸦", "一句话", null], ["S222", "跨模块设计", "一句话", null], ["S225", "跨模块设计", "一句话", null]], "regular": [["S001", "抽象与图形", "一句话", null], ["S001-detail", "抽象与图形", "详细描述", null], ["S002", "国风与传统", "一句话", null], ["S002-detail", "国风与传统", "详细描述", null], ["S003", "科幻与太空", "一句话", null], ["S003-detail", "科幻与太空", "详细描述", null], ["S004", "卡通与童趣", "一句话", null], ["S004-detail", "卡通与童趣", "详细描述", null], ["S005", "生活与怀旧", "一句话", null], ["S005-detail", "生活与怀旧", "详细描述", null], ["S006", "商务与实用", "一句话", null], ["S006-detail", "商务与实用", "详细描述", null], ["S007", "卡通与童趣", "一句话", null], ["S007-detail", "卡通与童趣", "详细描述", null], ["S008", "国风与传统", "一句话", null], ["S008-detail", "国风与传统", "详细描述", null], ["S009", "抽象与图形", "一句话", null], ["S009-detail", "抽象与图形", "详细描述", null], ["S010", "生活与怀旧", "一句话", null], ["S010-detail", "生活与怀旧", "详细描述", null], ["S011", "建筑与空间", "一句话", null], ["S011-detail", "建筑与空间", "详细描述", null], ["S012", "抽象与图形", "一句话", null], ["S012-detail", "抽象与图形", "详细描述", null], ["S013", "情绪与纪念", "一句话", null], ["S013-detail", "情绪与纪念", "详细描述", null], ["S014", "动物与萌宠", "一句话", null], ["S014-detail", "动物与萌宠", "详细描述", null], ["S015", "情绪与纪念", "一句话", null], ["S015-detail", "情绪与纪念", "详细描述", null], ["S016", "商务与实用", "一句话", null], ["S016-detail", "商务与实用", "详细描述", null], ["S017", "自然风光", "一句话", null], ["S017-detail", "自然风光", "详细描述", null], ["S018", "节日与四季", "一句话", null], ["S018-detail", "节日与四季", "详细描述", null], ["S019", "商务与实用", "一句话", null], ["S019-detail", "商务与实用", "详细描述", null], ["S020", "商务与实用", "一句话", null], ["S020-detail", "商务与实用", "详细描述", null], ["S021", "运动与交通", "一句话", null], ["S021-detail", "运动与交通", "详细描述", null], ["S022", "生活与怀旧", "一句话", null], ["S022-detail", "生活与怀旧", "详细描述", null], ["S023", "节日与四季", "一句话", null], ["S023-detail", "节日与四季", "详细描述", null], ["S024", "卡通与童趣", "一句话", null], ["S024-detail", "卡通与童趣", "详细描述", null], ["S030", "抽象与图形", "一句话", null], ["S030-detail", "抽象与图形", "详细描述", null], ["S031", "抽象与图形", "一句话", null], ["S031-detail", "抽象与图形", "详细描述", null], ["S032", "抽象与图形", "一句话", null], ["S032-detail", "抽象与图形", "详细描述", null], ["S033", "商务与实用", "一句话", null], ["S033-detail", "商务与实用", "详细描述", null], ["S034", "商务与实用", "一句话", null], ["S034-detail", "商务与实用", "详细描述", null], ["S035", "国风与传统", "一句话", null], ["S035-detail", "国风与传统", "详细描述", null], ["S036", "花卉与植物", "一句话", null], ["S036-detail", "花卉与植物", "详细描述", null], ["S037", "国风与传统", "一句话", null], ["S037-detail", "国风与传统", "详细描述", null], ["S038", "国风与传统", "一句话", null], ["S038-detail", "国风与传统", "详细描述", null], ["S039", "国风与传统", "一句话", null], ["S039-detail", "国风与传统", "详细描述", null], ["S040", "建筑与空间", "一句话", null], ["S040-detail", "建筑与空间", "详细描述", null], ["S041", "建筑与空间", "一句话", null], ["S041-detail", "建筑与空间", "详细描述", null], ["S042", "生活与怀旧", "一句话", null], ["S042-detail", "生活与怀旧", "详细描述", null], ["S043", "生活与怀旧", "一句话", null], ["S043-detail", "生活与怀旧", "详细描述", null], ["S044", "生活与怀旧", "一句话", null], ["S044-detail", "生活与怀旧", "详细描述", null], ["S045", "花卉与植物", "一句话", null], ["S045-detail", "花卉与植物", "详细描述", null], ["S046", "动物与萌宠", "一句话", null], ["S046-detail", "动物与萌宠", "详细描述", null], ["S047", "动物与萌宠", "一句话", null], ["S047-detail", "动物与萌宠", "详细描述", null], ["S048", "动物与萌宠", "一句话", null], ["S048-detail", "动物与萌宠", "详细描述", null], ["S049", "动物与萌宠", "一句话", null], ["S049-detail", "动物与萌宠", "详细描述", null], ["S050", "卡通与童趣", "一句话", null], ["S050-detail", "卡通与童趣", "详细描述", null], ["S051", "生活与怀旧", "一句话", null], ["S051-detail", "生活与怀旧", "详细描述", null], ["S052", "运动与交通", "一句话", null], ["S052-detail", "运动与交通", "详细描述", null], ["S053", "科幻与太空", "一句话", null], ["S053-detail", "科幻与太空", "详细描述", null], ["S054", "运动与交通", "一句话", null], ["S054-detail", "运动与交通", "详细描述", null], ["S055", "街头与涂鸦", "一句话", null], ["S055-detail", "街头与涂鸦", "详细描述", null], ["S056", "科幻与太空", "一句话", null], ["S056-detail", "科幻与太空", "详细描述", null], ["S057", "科幻与太空", "一句话", null], ["S057-detail", "科幻与太空", "详细描述", null], ["S058", "生活与怀旧", "一句话", null], ["S058-detail", "生活与怀旧", "详细描述", null], ["S059", "卡通与童趣", "一句话", null], ["S059-detail", "卡通与童趣", "详细描述", null], ["S060", "科幻与太空", "一句话", null], ["S060-detail", "科幻与太空", "详细描述", null], ["S061", "奇幻与暗黑", "一句话", null], ["S061-detail", "奇幻与暗黑", "详细描述", null], ["S062", "自然风光", "一句话", null], ["S062-detail", "自然风光", "详细描述", null], ["S063", "海洋与水生", "一句话", null], ["S063-detail", "海洋与水生", "详细描述", null], ["S064", "自然风光", "一句话", null], ["S064-detail", "自然风光", "详细描述", null], ["S065", "人物与动漫", "一句话", null], ["S065-detail", "人物与动漫", "详细描述", null], ["S066", "人物与动漫", "一句话", null], ["S066-detail", "人物与动漫", "详细描述", null], ["S067", "人物与动漫", "一句话", null], ["S067-detail", "人物与动漫", "详细描述", null], ["S068", "卡通与童趣", "一句话", null], ["S068-detail", "卡通与童趣", "详细描述", null], ["S069", "卡通与童趣", "一句话", null], ["S069-detail", "卡通与童趣", "详细描述", null], ["S070", "抽象与图形", "一句话", null], ["S070-detail", "抽象与图形", "详细描述", null], ["S071", "抽象与图形", "一句话", null], ["S071-detail", "抽象与图形", "详细描述", null], ["S072", "运动与交通", "一句话", null], ["S072-detail", "运动与交通", "详细描述", null], ["S073", "运动与交通", "一句话", null], ["S073-detail", "运动与交通", "详细描述", null], ["S074", "器物与材质", "一句话", null], ["S074-detail", "器物与材质", "详细描述", null], ["S075", "建筑与空间", "一句话", null], ["S075-detail", "建筑与空间", "详细描述", null], ["S076", "建筑与空间", "一句话", null], ["S076-detail", "建筑与空间", "详细描述", null], ["S077", "建筑与空间", "一句话", null], ["S077-detail", "建筑与空间", "详细描述", null], ["S078", "建筑与空间", "一句话", null], ["S078-detail", "建筑与空间", "详细描述", null], ["S079", "奇幻与暗黑", "一句话", null], ["S079-detail", "奇幻与暗黑", "详细描述", null], ["S080", "奇幻与暗黑", "一句话", null], ["S080-detail", "奇幻与暗黑", "详细描述", null], ["S081", "国风与传统", "一句话", null], ["S081-detail", "国风与传统", "详细描述", null], ["S082", "节日与四季", "一句话", null], ["S082-detail", "节日与四季", "详细描述", null], ["S083", "卡通与童趣", "一句话", null], ["S083-detail", "卡通与童趣", "详细描述", null], ["S084", "抽象与图形", "一句话", null], ["S084-detail", "抽象与图形", "详细描述", null], ["S085", "生活与怀旧", "一句话", null], ["S085-detail", "生活与怀旧", "详细描述", null], ["S086", "抽象与图形", "一句话", null], ["S086-detail", "抽象与图形", "详细描述", null], ["S087", "自然风光", "一句话", null], ["S087-detail", "自然风光", "详细描述", null], ["S088", "国风与传统", "一句话", null], ["S088-detail", "国风与传统", "详细描述", null], ["S089", "器物与材质", "一句话", null], ["S089-detail", "器物与材质", "详细描述", null], ["S090", "自然风光", "一句话", null], ["S090-detail", "自然风光", "详细描述", null], ["S091", "抽象与图形", "一句话", null], ["S091-detail", "抽象与图形", "详细描述", null], ["S092", "商务与实用", "一句话", null], ["S092-detail", "商务与实用", "详细描述", null], ["S093", "花卉与植物", "一句话", null], ["S093-detail", "花卉与植物", "详细描述", null], ["S094", "国风与传统", "一句话", null], ["S094-detail", "国风与传统", "详细描述", null], ["S095", "花卉与植物", "一句话", null], ["S095-detail", "花卉与植物", "详细描述", null], ["S096", "自然风光", "一句话", null], ["S096-detail", "自然风光", "详细描述", null], ["S097", "生活与怀旧", "一句话", null], ["S097-detail", "生活与怀旧", "详细描述", null], ["S098", "美食与饮品", "一句话", null], ["S098-detail", "美食与饮品", "详细描述", null], ["S099", "花卉与植物", "一句话", null], ["S099-detail", "花卉与植物", "详细描述", null], ["S100", "动物与萌宠", "一句话", null], ["S100-detail", "动物与萌宠", "详细描述", null], ["S101", "动物与萌宠", "一句话", null], ["S101-detail", "动物与萌宠", "详细描述", null], ["S102", "运动与交通", "一句话", null], ["S102-detail", "运动与交通", "详细描述", null], ["S103", "卡通与童趣", "一句话", null], ["S103-detail", "卡通与童趣", "详细描述", null], ["S104", "动物与萌宠", "一句话", null], ["S104-detail", "动物与萌宠", "详细描述", null], ["S105", "街头与涂鸦", "一句话", null], ["S105-detail", "街头与涂鸦", "详细描述", null], ["S106", "科幻与太空", "一句话", null], ["S106-detail", "科幻与太空", "详细描述", null], ["S107", "科幻与太空", "一句话", null], ["S107-detail", "科幻与太空", "详细描述", null], ["S108", "器物与材质", "一句话", null], ["S108-detail", "器物与材质", "详细描述", null], ["S109", "生活与怀旧", "一句话", null], ["S109-detail", "生活与怀旧", "详细描述", null], ["S110", "奇幻与暗黑", "一句话", null], ["S110-detail", "奇幻与暗黑", "详细描述", null], ["S111", "自然风光", "一句话", null], ["S111-detail", "自然风光", "详细描述", null], ["S112", "自然风光", "一句话", null], ["S112-detail", "自然风光", "详细描述", null], ["S113", "自然风光", "一句话", null], ["S113-detail", "自然风光", "详细描述", null], ["S114", "建筑与空间", "一句话", null], ["S114-detail", "建筑与空间", "详细描述", null], ["S115", "国风与传统", "一句话", null], ["S115-detail", "国风与传统", "详细描述", null], ["S116", "卡通与童趣", "一句话", null], ["S116-detail", "卡通与童趣", "详细描述", null], ["S117", "卡通与童趣", "一句话", null], ["S117-detail", "卡通与童趣", "详细描述", null], ["S118", "抽象与图形", "一句话", null], ["S118-detail", "抽象与图形", "详细描述", null], ["S119", "抽象与图形", "一句话", null], ["S119-detail", "抽象与图形", "详细描述", null], ["S120", "运动与交通", "一句话", null], ["S120-detail", "运动与交通", "详细描述", null], ["S121", "运动与交通", "一句话", null], ["S121-detail", "运动与交通", "详细描述", null], ["S122", "人物与动漫", "一句话", null], ["S122-detail", "人物与动漫", "详细描述", null], ["S123", "器物与材质", "一句话", null], ["S123-detail", "器物与材质", "详细描述", null], ["S124", "建筑与空间", "一句话", null], ["S124-detail", "建筑与空间", "详细描述", null], ["S125", "建筑与空间", "一句话", null], ["S125-detail", "建筑与空间", "详细描述", null], ["S126", "建筑与空间", "一句话", null], ["S126-detail", "建筑与空间", "详细描述", null], ["S127", "动物与萌宠", "一句话", null], ["S127-detail", "动物与萌宠", "详细描述", null], ["S128", "国风与传统", "一句话", null], ["S128-detail", "国风与传统", "详细描述", null], ["S129", "奇幻与暗黑", "一句话", null], ["S129-detail", "奇幻与暗黑", "详细描述", null], ["S130", "科幻与太空", "一句话", null], ["S130-detail", "科幻与太空", "详细描述", null], ["S131", "人物与动漫", "一句话", null], ["S131-detail", "人物与动漫", "详细描述", null], ["S132", "花卉与植物", "一句话", null], ["S132-detail", "花卉与植物", "详细描述", null], ["S133", "美食与饮品", "一句话", null], ["S133-detail", "美食与饮品", "详细描述", null], ["S134", "海洋与水生", "一句话", null], ["S134-detail", "海洋与水生", "详细描述", null], ["S135", "抽象与图形", "一句话", null], ["S135-detail", "抽象与图形", "详细描述", null], ["S136", "抽象与图形", "一句话", null], ["S136-detail", "抽象与图形", "详细描述", null], ["S137", "建筑与空间", "一句话", null], ["S137-detail", "建筑与空间", "详细描述", null], ["S138", "国风与传统", "一句话", null], ["S138-detail", "国风与传统", "详细描述", null], ["S139", "器物与材质", "一句话", null], ["S139-detail", "器物与材质", "详细描述", null], ["S140", "国风与传统", "一句话", null], ["S140-detail", "国风与传统", "详细描述", null], ["S141", "国风与传统", "一句话", null], ["S141-detail", "国风与传统", "详细描述", null], ["S142", "动物与萌宠", "一句话", null], ["S142-detail", "动物与萌宠", "详细描述", null], ["S143", "国风与传统", "一句话", null], ["S143-detail", "国风与传统", "详细描述", null], ["S144", "国风与传统", "一句话", null], ["S144-detail", "国风与传统", "详细描述", null], ["S145", "科幻与太空", "一句话", null], ["S145-detail", "科幻与太空", "详细描述", null], ["S146", "花卉与植物", "一句话", null], ["S146-detail", "花卉与植物", "详细描述", null], ["S147", "自然风光", "一句话", null], ["S147-detail", "自然风光", "详细描述", null], ["S148", "科幻与太空", "一句话", null], ["S148-detail", "科幻与太空", "详细描述", null], ["S149", "建筑与空间", "一句话", null], ["S149-detail", "建筑与空间", "详细描述", null], ["S150", "建筑与空间", "一句话", null], ["S150-detail", "建筑与空间", "详细描述", null], ["S151", "运动与交通", "一句话", null], ["S151-detail", "运动与交通", "详细描述", null], ["S152", "动物与萌宠", "一句话", null], ["S152-detail", "动物与萌宠", "详细描述", null], ["S153", "人物与动漫", "一句话", null], ["S153-detail", "人物与动漫", "详细描述", null], ["S154", "海洋与水生", "一句话", null], ["S154-detail", "海洋与水生", "详细描述", null], ["S155", "抽象与图形", "一句话", null], ["S155-detail", "抽象与图形", "详细描述", null], ["S156", "国风与传统", "一句话", null], ["S156-detail", "国风与传统", "详细描述", null], ["S157", "奇幻与暗黑", "一句话", null], ["S157-detail", "奇幻与暗黑", "详细描述", null], ["S158", "运动与交通", "一句话", null], ["S158-detail", "运动与交通", "详细描述", null], ["S159", "美食与饮品", "一句话", null], ["S159-detail", "美食与饮品", "详细描述", null], ["S160", "花卉与植物", "一句话", null], ["S160-detail", "花卉与植物", "详细描述", null], ["S161", "科幻与太空", "一句话", null], ["S161-detail", "科幻与太空", "详细描述", null], ["S162", "国风与传统", "一句话", null], ["S162-detail", "国风与传统", "详细描述", null], ["S163", "建筑与空间", "一句话", null], ["S163-detail", "建筑与空间", "详细描述", null], ["S164", "奇幻与暗黑", "一句话", null], ["S164-detail", "奇幻与暗黑", "详细描述", null], ["S165", "国风与传统", "一句话", null], ["S165-detail", "国风与传统", "详细描述", null], ["S166", "奇幻与暗黑", "一句话", null], ["S166-detail", "奇幻与暗黑", "详细描述", null], ["S167", "海洋与水生", "一句话", null], ["S167-detail", "海洋与水生", "详细描述", null], ["S168", "街头与涂鸦", "一句话", null], ["S168-detail", "街头与涂鸦", "详细描述", null], ["S169", "国风与传统", "一句话", null], ["S169-detail", "国风与传统", "详细描述", null], ["S170", "动物与萌宠", "一句话", null], ["S170-detail", "动物与萌宠", "详细描述", null], ["S171", "动物与萌宠", "一句话", null], ["S171-detail", "动物与萌宠", "详细描述", null], ["S172", "动物与萌宠", "一句话", null], ["S172-detail", "动物与萌宠", "详细描述", null], ["S173", "动物与萌宠", "一句话", null], ["S173-detail", "动物与萌宠", "详细描述", null], ["S174", "自然风光", "一句话", null], ["S174-detail", "自然风光", "详细描述", null], ["S175", "自然风光", "一句话", null], ["S175-detail", "自然风光", "详细描述", null], ["S176", "自然风光", "一句话", null], ["S176-detail", "自然风光", "详细描述", null], ["S177", "自然风光", "一句话", null], ["S177-detail", "自然风光", "详细描述", null], ["S178", "科幻与太空", "一句话", null], ["S178-detail", "科幻与太空", "详细描述", null], ["S179", "科幻与太空", "一句话", null], ["S179-detail", "科幻与太空", "详细描述", null], ["S180", "科幻与太空", "一句话", null], ["S180-detail", "科幻与太空", "详细描述", null], ["S181", "科幻与太空", "一句话", null], ["S181-detail", "科幻与太空", "详细描述", null], ["S182", "花卉与植物", "一句话", null], ["S182-detail", "花卉与植物", "详细描述", null], ["S183", "花卉与植物", "一句话", null], ["S183-detail", "花卉与植物", "详细描述", null], ["S184", "花卉与植物", "一句话", null], ["S184-detail", "花卉与植物", "详细描述", null], ["S185", "花卉与植物", "一句话", null], ["S185-detail", "花卉与植物", "详细描述", null], ["S186", "运动与交通", "一句话", null], ["S186-detail", "运动与交通", "详细描述", null], ["S187", "运动与交通", "一句话", null], ["S187-detail", "运动与交通", "详细描述", null], ["S188", "运动与交通", "一句话", null], ["S188-detail", "运动与交通", "详细描述", null], ["S189", "运动与交通", "一句话", null], ["S189-detail", "运动与交通", "详细描述", null], ["S190", "情绪与纪念", "一句话", null], ["S190-detail", "情绪与纪念", "详细描述", null], ["S191", "抽象与图形", "一句话", null], ["S191-detail", "抽象与图形", "详细描述", null], ["S192", "生活与怀旧", "一句话", null], ["S192-detail", "生活与怀旧", "详细描述", null], ["S193", "动物与萌宠", "一句话", null], ["S193-detail", "动物与萌宠", "详细描述", null], ["S194", "抽象与图形", "一句话", null], ["S194-detail", "抽象与图形", "详细描述", null], ["S195", "情绪与纪念", "一句话", null], ["S195-detail", "情绪与纪念", "详细描述", null], ["S196", "商务与实用", "一句话", null], ["S196-detail", "商务与实用", "详细描述", null], ["S197", "商务与实用", "一句话", null], ["S197-detail", "商务与实用", "详细描述", null], ["S198", "情绪与纪念", "一句话", null], ["S198-detail", "情绪与纪念", "详细描述", null], ["S199", "自然风光", "一句话", null], ["S199-detail", "自然风光", "详细描述", null], ["S200", "生活与怀旧", "一句话", null], ["S200-detail", "生活与怀旧", "详细描述", null], ["S201", "卡通与童趣", "一句话", null], ["S201-detail", "卡通与童趣", "详细描述", null], ["S202", "商务与实用", "一句话", null], ["S202-detail", "商务与实用", "详细描述", null], ["S203", "商务与实用", "一句话", null], ["S203-detail", "商务与实用", "详细描述", null], ["S204", "节日与四季", "一句话", null], ["S204-detail", "节日与四季", "详细描述", null], ["S205", "节日与四季", "一句话", null], ["S205-detail", "节日与四季", "详细描述", null], ["S206", "节日与四季", "一句话", null], ["S206-detail", "节日与四季", "详细描述", null], ["S207", "节日与四季", "一句话", null], ["S207-detail", "节日与四季", "详细描述", null], ["S208", "节日与四季", "一句话", null], ["S208-detail", "节日与四季", "详细描述", null], ["S209", "情绪与纪念", "一句话", null], ["S209-detail", "情绪与纪念", "详细描述", null], ["S210", "抽象与图形", "一句话", null], ["S210-detail", "抽象与图形", "详细描述", null], ["S211", "生活与怀旧", "一句话", null], ["S211-detail", "生活与怀旧", "详细描述", null], ["S212", "情绪与纪念", "一句话", null], ["S212-detail", "情绪与纪念", "详细描述", null], ["S213", "运动与交通", "一句话", null], ["S213-detail", "运动与交通", "详细描述", null], ["S214", "生活与怀旧", "一句话", null], ["S214-detail", "生活与怀旧", "详细描述", null], ["S215", "动物与萌宠", "一句话", null], ["S215-detail", "动物与萌宠", "详细描述", null], ["S216", "情绪与纪念", "一句话", null], ["S216-detail", "情绪与纪念", "详细描述", null], ["S217", "情绪与纪念", "一句话", null], ["S217-detail", "情绪与纪念", "详细描述", null], ["S218", "花卉与植物", "一句话", null], ["S218-detail", "花卉与植物", "详细描述", null], ["S219", "抽象与图形", "一句话", null], ["S219-detail", "抽象与图形", "详细描述", null], ["S220", "跨模块设计", "一句话", null], ["S220-detail", "跨模块设计", "详细描述", null], ["S221", "动物与萌宠", "一句话", null], ["S221-detail", "动物与萌宠", "详细描述", null], ["S222", "跨模块设计", "一句话", null], ["S222-detail", "跨模块设计", "详细描述", null], ["S223", "跨模块设计", "一句话", null], ["S223-detail", "跨模块设计", "详细描述", null], ["S225", "跨模块设计", "一句话", null], ["S225-detail", "跨模块设计", "详细描述", null], ["S228", "跨模块设计", "一句话", null], ["S228-detail", "跨模块设计", "详细描述", null], ["S230", "建筑与空间", "一句话", null], ["S230-detail", "建筑与空间", "详细描述", null], ["S231", "科幻与太空", "一句话", null], ["S231-detail", "科幻与太空", "详细描述", null], ["S232", "科幻与太空", "一句话", null], ["S232-detail", "科幻与太空", "详细描述", null], ["S233", "建筑与空间", "一句话", null], ["S233-detail", "建筑与空间", "详细描述", null], ["S234", "建筑与空间", "一句话", null], ["S234-detail", "建筑与空间", "详细描述", null], ["S235", "科幻与太空", "一句话", null], ["S235-detail", "科幻与太空", "详细描述", null], ["S236", "国风与传统", "一句话", null], ["S236-detail", "国风与传统", "详细描述", null], ["S237", "国风与传统", "一句话", null], ["S237-detail", "国风与传统", "详细描述", null], ["S238", "国风与传统", "一句话", null], ["S238-detail", "国风与传统", "详细描述", null], ["S239", "建筑与空间", "一句话", null], ["S239-detail", "建筑与空间", "详细描述", null], ["S240", "国风与传统", "一句话", null], ["S240-detail", "国风与传统", "详细描述", null], ["S241", "建筑与空间", "一句话", null], ["S241-detail", "建筑与空间", "详细描述", null]], "gold": [["S951-simple", "动物与萌宠", "一句话", "reference"], ["S951", "动物与萌宠", "详细描述", "reference"], ["S951-image-simple", "动物与萌宠", "参考图＋一句话", "reference"], ["S951-image-detail", "动物与萌宠", "参考图＋详细描述", "reference"], ["S983-simple", "卡通与童趣", "一句话", "reference"], ["S983", "卡通与童趣", "详细描述", "reference"], ["S983-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S983-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S988-simple", "自然风光", "一句话", "reference"], ["S988", "自然风光", "详细描述", "reference"], ["S988-image-simple", "自然风光", "参考图＋一句话", "reference"], ["S988-image-detail", "自然风光", "参考图＋详细描述", "reference"], ["S944-simple", "国风与传统", "一句话", "reference"], ["S944", "国风与传统", "详细描述", "reference"], ["S944-image-simple", "国风与传统", "参考图＋一句话", "reference"], ["S944-image-detail", "国风与传统", "参考图＋详细描述", "reference"], ["S947-simple", "国风与传统", "一句话", "reference"], ["S947", "国风与传统", "详细描述", "reference"], ["S947-image-simple", "国风与传统", "参考图＋一句话", "reference"], ["S947-image-detail", "国风与传统", "参考图＋详细描述", "reference"], ["S949-simple", "海洋与水生", "一句话", "reference"], ["S949", "海洋与水生", "详细描述", "reference"], ["S949-image-simple", "海洋与水生", "参考图＋一句话", "reference"], ["S949-image-detail", "海洋与水生", "参考图＋详细描述", "reference"], ["S952-simple", "国风与传统", "一句话", "reference"], ["S952", "国风与传统", "详细描述", "reference"], ["S952-image-simple", "国风与传统", "参考图＋一句话", "reference"], ["S952-image-detail", "国风与传统", "参考图＋详细描述", "reference"], ["S953-simple", "卡通与童趣", "一句话", "reference"], ["S953", "卡通与童趣", "详细描述", "reference"], ["S953-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S953-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S901-simple", "科幻与太空", "一句话", "reference"], ["S901", "科幻与太空", "详细描述", "reference"], ["S901-image-simple", "科幻与太空", "参考图＋一句话", "reference"], ["S901-image-detail", "科幻与太空", "参考图＋详细描述", "reference"], ["S925-simple", "抽象与图形", "一句话", "reference"], ["S925", "抽象与图形", "详细描述", "reference"], ["S925-image-simple", "抽象与图形", "参考图＋一句话", "reference"], ["S925-image-detail", "抽象与图形", "参考图＋详细描述", "reference"], ["S958-simple", "建筑与空间", "一句话", "reference"], ["S958", "建筑与空间", "详细描述", "reference"], ["S958-image-simple", "建筑与空间", "参考图＋一句话", "reference"], ["S958-image-detail", "建筑与空间", "参考图＋详细描述", "reference"], ["S987-simple", "人物与动漫", "一句话", "reference"], ["S987", "人物与动漫", "详细描述", "reference"], ["S987-image-simple", "人物与动漫", "参考图＋一句话", "reference"], ["S987-image-detail", "人物与动漫", "参考图＋详细描述", "reference"], ["S919-simple", "建筑与空间", "一句话", "reference"], ["S919", "建筑与空间", "详细描述", "reference"], ["S919-image-simple", "建筑与空间", "参考图＋一句话", "reference"], ["S919-image-detail", "建筑与空间", "参考图＋详细描述", "reference"], ["S902-simple", "花卉与植物", "一句话", "reference"], ["S902", "花卉与植物", "详细描述", "reference"], ["S902-image-simple", "花卉与植物", "参考图＋一句话", "reference"], ["S902-image-detail", "花卉与植物", "参考图＋详细描述", "reference"], ["S937-simple", "卡通与童趣", "一句话", "reference"], ["S937", "卡通与童趣", "详细描述", "reference"], ["S937-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S937-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S940-simple", "卡通与童趣", "一句话", "reference"], ["S940", "卡通与童趣", "详细描述", "reference"], ["S940-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S940-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S995-simple", "卡通与童趣", "一句话", "reference"], ["S995", "卡通与童趣", "详细描述", "reference"], ["S995-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S995-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S928-simple", "建筑与空间", "一句话", "reference"], ["S928", "建筑与空间", "详细描述", "reference"], ["S928-image-simple", "建筑与空间", "参考图＋一句话", "reference"], ["S928-image-detail", "建筑与空间", "参考图＋详细描述", "reference"], ["S930-simple", "动物与萌宠", "一句话", "reference"], ["S930", "动物与萌宠", "详细描述", "reference"], ["S930-image-simple", "动物与萌宠", "参考图＋一句话", "reference"], ["S930-image-detail", "动物与萌宠", "参考图＋详细描述", "reference"], ["S941-simple", "花卉与植物", "一句话", "reference"], ["S941", "花卉与植物", "详细描述", "reference"], ["S941-image-simple", "花卉与植物", "参考图＋一句话", "reference"], ["S941-image-detail", "花卉与植物", "参考图＋详细描述", "reference"], ["S954-simple", "自然风光", "一句话", "reference"], ["S954", "自然风光", "详细描述", "reference"], ["S954-image-simple", "自然风光", "参考图＋一句话", "reference"], ["S954-image-detail", "自然风光", "参考图＋详细描述", "reference"], ["S989-simple", "抽象与图形", "一句话", "reference"], ["S989", "抽象与图形", "详细描述", "reference"], ["S989-image-simple", "抽象与图形", "参考图＋一句话", "reference"], ["S989-image-detail", "抽象与图形", "参考图＋详细描述", "reference"], ["S903-simple", "动物与萌宠", "一句话", "reference"], ["S903", "动物与萌宠", "详细描述", "reference"], ["S903-image-simple", "动物与萌宠", "参考图＋一句话", "reference"], ["S903-image-detail", "动物与萌宠", "参考图＋详细描述", "reference"], ["S939-simple", "抽象与图形", "一句话", "reference"], ["S939", "抽象与图形", "详细描述", "reference"], ["S939-image-simple", "抽象与图形", "参考图＋一句话", "reference"], ["S939-image-detail", "抽象与图形", "参考图＋详细描述", "reference"], ["S955-simple", "国风与传统", "一句话", "reference"], ["S955", "国风与传统", "详细描述", "reference"], ["S955-image-simple", "国风与传统", "参考图＋一句话", "reference"], ["S955-image-detail", "国风与传统", "参考图＋详细描述", "reference"], ["S962-simple", "卡通与童趣", "一句话", "reference"], ["S962", "卡通与童趣", "详细描述", "reference"], ["S962-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S962-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S980-simple", "花卉与植物", "一句话", "reference"], ["S980", "花卉与植物", "详细描述", "reference"], ["S980-image-simple", "花卉与植物", "参考图＋一句话", "reference"], ["S980-image-detail", "花卉与植物", "参考图＋详细描述", "reference"], ["S984-simple", "人物与动漫", "一句话", "reference"], ["S984", "人物与动漫", "详细描述", "reference"], ["S984-image-simple", "人物与动漫", "参考图＋一句话", "reference"], ["S984-image-detail", "人物与动漫", "参考图＋详细描述", "reference"], ["S907-simple", "动物与萌宠", "一句话", "reference"], ["S907", "动物与萌宠", "详细描述", "reference"], ["S907-image-simple", "动物与萌宠", "参考图＋一句话", "reference"], ["S907-image-detail", "动物与萌宠", "参考图＋详细描述", "reference"], ["S966-simple", "卡通与童趣", "一句话", "reference"], ["S966", "卡通与童趣", "详细描述", "reference"], ["S966-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S966-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S975-simple", "卡通与童趣", "一句话", "reference"], ["S975", "卡通与童趣", "详细描述", "reference"], ["S975-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S975-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S976-simple", "动物与萌宠", "一句话", "reference"], ["S976", "动物与萌宠", "详细描述", "reference"], ["S976-image-simple", "动物与萌宠", "参考图＋一句话", "reference"], ["S976-image-detail", "动物与萌宠", "参考图＋详细描述", "reference"], ["S904-simple", "卡通与童趣", "一句话", "reference"], ["S904", "卡通与童趣", "详细描述", "reference"], ["S904-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S904-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S982-simple", "国风与传统", "一句话", "reference"], ["S982", "国风与传统", "详细描述", "reference"], ["S982-image-simple", "国风与传统", "参考图＋一句话", "reference"], ["S982-image-detail", "国风与传统", "参考图＋详细描述", "reference"], ["S985-simple", "人物与动漫", "一句话", "reference"], ["S985", "人物与动漫", "详细描述", "reference"], ["S985-image-simple", "人物与动漫", "参考图＋一句话", "reference"], ["S985-image-detail", "人物与动漫", "参考图＋详细描述", "reference"], ["S986-simple", "人物与动漫", "一句话", "reference"], ["S986", "人物与动漫", "详细描述", "reference"], ["S986-image-simple", "人物与动漫", "参考图＋一句话", "reference"], ["S986-image-detail", "人物与动漫", "参考图＋详细描述", "reference"], ["S920-simple", "海洋与水生", "一句话", "reference"], ["S920", "海洋与水生", "详细描述", "reference"], ["S920-image-simple", "海洋与水生", "参考图＋一句话", "reference"], ["S920-image-detail", "海洋与水生", "参考图＋详细描述", "reference"], ["S927-simple", "卡通与童趣", "一句话", "reference"], ["S927", "卡通与童趣", "详细描述", "reference"], ["S927-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S927-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S929-simple", "自然风光", "一句话", "reference"], ["S929", "自然风光", "详细描述", "reference"], ["S929-image-simple", "自然风光", "参考图＋一句话", "reference"], ["S929-image-detail", "自然风光", "参考图＋详细描述", "reference"], ["S959-simple", "卡通与童趣", "一句话", "reference"], ["S959", "卡通与童趣", "详细描述", "reference"], ["S959-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S959-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S964-simple", "自然风光", "一句话", "reference"], ["S964", "自然风光", "详细描述", "reference"], ["S964-image-simple", "自然风光", "参考图＋一句话", "reference"], ["S964-image-detail", "自然风光", "参考图＋详细描述", "reference"], ["S977-simple", "自然风光", "一句话", "reference"], ["S977", "自然风光", "详细描述", "reference"], ["S977-image-simple", "自然风光", "参考图＋一句话", "reference"], ["S977-image-detail", "自然风光", "参考图＋详细描述", "reference"], ["S979-simple", "抽象与图形", "一句话", "reference"], ["S979", "抽象与图形", "详细描述", "reference"], ["S979-image-simple", "抽象与图形", "参考图＋一句话", "reference"], ["S979-image-detail", "抽象与图形", "参考图＋详细描述", "reference"], ["S981-simple", "抽象与图形", "一句话", "reference"], ["S981", "抽象与图形", "详细描述", "reference"], ["S981-image-simple", "抽象与图形", "参考图＋一句话", "reference"], ["S981-image-detail", "抽象与图形", "参考图＋详细描述", "reference"], ["S910-simple", "抽象与图形", "一句话", "reference"], ["S910", "抽象与图形", "详细描述", "reference"], ["S910-image-simple", "抽象与图形", "参考图＋一句话", "reference"], ["S910-image-detail", "抽象与图形", "参考图＋详细描述", "reference"], ["S911-simple", "器物与材质", "一句话", "reference"], ["S911", "器物与材质", "详细描述", "reference"], ["S911-image-simple", "器物与材质", "参考图＋一句话", "reference"], ["S911-image-detail", "器物与材质", "参考图＋详细描述", "reference"], ["S913-simple", "卡通与童趣", "一句话", "reference"], ["S913", "卡通与童趣", "详细描述", "reference"], ["S913-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S913-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S915-simple", "花卉与植物", "一句话", "reference"], ["S915", "花卉与植物", "详细描述", "reference"], ["S915-image-simple", "花卉与植物", "参考图＋一句话", "reference"], ["S915-image-detail", "花卉与植物", "参考图＋详细描述", "reference"], ["S918-simple", "建筑与空间", "一句话", "reference"], ["S918", "建筑与空间", "详细描述", "reference"], ["S918-image-simple", "建筑与空间", "参考图＋一句话", "reference"], ["S918-image-detail", "建筑与空间", "参考图＋详细描述", "reference"], ["S921-simple", "卡通与童趣", "一句话", "reference"], ["S921", "卡通与童趣", "详细描述", "reference"], ["S921-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S921-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S922-simple", "建筑与空间", "一句话", "reference"], ["S922", "建筑与空间", "详细描述", "reference"], ["S922-image-simple", "建筑与空间", "参考图＋一句话", "reference"], ["S922-image-detail", "建筑与空间", "参考图＋详细描述", "reference"], ["S933-simple", "国风与传统", "一句话", "reference"], ["S933", "国风与传统", "详细描述", "reference"], ["S933-image-simple", "国风与传统", "参考图＋一句话", "reference"], ["S933-image-detail", "国风与传统", "参考图＋详细描述", "reference"], ["S938-simple", "人物与动漫", "一句话", "reference"], ["S938", "人物与动漫", "详细描述", "reference"], ["S938-image-simple", "人物与动漫", "参考图＋一句话", "reference"], ["S938-image-detail", "人物与动漫", "参考图＋详细描述", "reference"], ["S943-simple", "抽象与图形", "一句话", "reference"], ["S943", "抽象与图形", "详细描述", "reference"], ["S943-image-simple", "抽象与图形", "参考图＋一句话", "reference"], ["S943-image-detail", "抽象与图形", "参考图＋详细描述", "reference"], ["S945-simple", "卡通与童趣", "一句话", "reference"], ["S945", "卡通与童趣", "详细描述", "reference"], ["S945-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S945-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S956-simple", "卡通与童趣", "一句话", "reference"], ["S956", "卡通与童趣", "详细描述", "reference"], ["S956-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S956-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S963-simple", "卡通与童趣", "一句话", "reference"], ["S963", "卡通与童趣", "详细描述", "reference"], ["S963-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S963-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S905-simple", "国风与传统", "一句话", "reference"], ["S905", "国风与传统", "详细描述", "reference"], ["S905-image-simple", "国风与传统", "参考图＋一句话", "reference"], ["S905-image-detail", "国风与传统", "参考图＋详细描述", "reference"], ["S965-simple", "建筑与空间", "一句话", "reference"], ["S965", "建筑与空间", "详细描述", "reference"], ["S965-image-simple", "建筑与空间", "参考图＋一句话", "reference"], ["S965-image-detail", "建筑与空间", "参考图＋详细描述", "reference"], ["S974-simple", "卡通与童趣", "一句话", "reference"], ["S974", "卡通与童趣", "详细描述", "reference"], ["S974-image-simple", "卡通与童趣", "参考图＋一句话", "reference"], ["S974-image-detail", "卡通与童趣", "参考图＋详细描述", "reference"], ["S973-simple", "卡通与童趣", "一句话", "calibration"], ["S973", "卡通与童趣", "详细描述", "calibration"], ["S973-image-simple", "卡通与童趣", "参考图＋一句话", "calibration"], ["S973-image-detail", "卡通与童趣", "参考图＋详细描述", "calibration"], ["S923-simple", "人物与动漫", "一句话", "calibration"], ["S923", "人物与动漫", "详细描述", "calibration"], ["S923-image-simple", "人物与动漫", "参考图＋一句话", "calibration"], ["S923-image-detail", "人物与动漫", "参考图＋详细描述", "calibration"], ["S948-simple", "人物与动漫", "一句话", "calibration"], ["S948", "人物与动漫", "详细描述", "calibration"], ["S948-image-simple", "人物与动漫", "参考图＋一句话", "calibration"], ["S948-image-detail", "人物与动漫", "参考图＋详细描述", "calibration"], ["S969-simple", "动物与萌宠", "一句话", "calibration"], ["S969", "动物与萌宠", "详细描述", "calibration"], ["S969-image-simple", "动物与萌宠", "参考图＋一句话", "calibration"], ["S969-image-detail", "动物与萌宠", "参考图＋详细描述", "calibration"], ["S960-simple", "国风与传统", "一句话", "calibration"], ["S960", "国风与传统", "详细描述", "calibration"], ["S960-image-simple", "国风与传统", "参考图＋一句话", "calibration"], ["S960-image-detail", "国风与传统", "参考图＋详细描述", "calibration"], ["S968-simple", "人物与动漫", "一句话", "calibration"], ["S968", "人物与动漫", "详细描述", "calibration"], ["S968-image-simple", "人物与动漫", "参考图＋一句话", "calibration"], ["S968-image-detail", "人物与动漫", "参考图＋详细描述", "calibration"], ["S970-simple", "花卉与植物", "一句话", "calibration"], ["S970", "花卉与植物", "详细描述", "calibration"], ["S970-image-simple", "花卉与植物", "参考图＋一句话", "calibration"], ["S970-image-detail", "花卉与植物", "参考图＋详细描述", "calibration"], ["S972-simple", "国风与传统", "一句话", "calibration"], ["S972", "国风与传统", "详细描述", "calibration"], ["S972-image-simple", "国风与传统", "参考图＋一句话", "calibration"], ["S972-image-detail", "国风与传统", "参考图＋详细描述", "calibration"], ["S935-simple", "人物与动漫", "一句话", "calibration"], ["S935", "人物与动漫", "详细描述", "calibration"], ["S935-image-simple", "人物与动漫", "参考图＋一句话", "calibration"], ["S935-image-detail", "人物与动漫", "参考图＋详细描述", "calibration"], ["S908-simple", "建筑与空间", "一句话", "calibration"], ["S908", "建筑与空间", "详细描述", "calibration"], ["S908-image-simple", "建筑与空间", "参考图＋一句话", "calibration"], ["S908-image-detail", "建筑与空间", "参考图＋详细描述", "calibration"], ["S932-simple", "卡通与童趣", "一句话", "calibration"], ["S932", "卡通与童趣", "详细描述", "calibration"], ["S932-image-simple", "卡通与童趣", "参考图＋一句话", "calibration"], ["S932-image-detail", "卡通与童趣", "参考图＋详细描述", "calibration"], ["S994-simple", "国风与传统", "一句话", "calibration"], ["S994", "国风与传统", "详细描述", "calibration"], ["S994-image-simple", "国风与传统", "参考图＋一句话", "calibration"], ["S994-image-detail", "国风与传统", "参考图＋详细描述", "calibration"], ["S916-simple", "动物与萌宠", "一句话", "calibration"], ["S916", "动物与萌宠", "详细描述", "calibration"], ["S916-image-simple", "动物与萌宠", "参考图＋一句话", "calibration"], ["S916-image-detail", "动物与萌宠", "参考图＋详细描述", "calibration"], ["S934-simple", "动物与萌宠", "一句话", "calibration"], ["S934", "动物与萌宠", "详细描述", "calibration"], ["S934-image-simple", "动物与萌宠", "参考图＋一句话", "calibration"], ["S934-image-detail", "动物与萌宠", "参考图＋详细描述", "calibration"], ["S946-simple", "卡通与童趣", "一句话", "calibration"], ["S946", "卡通与童趣", "详细描述", "calibration"], ["S946-image-simple", "卡通与童趣", "参考图＋一句话", "calibration"], ["S946-image-detail", "卡通与童趣", "参考图＋详细描述", "calibration"], ["S967-simple", "卡通与童趣", "一句话", "calibration"], ["S967", "卡通与童趣", "详细描述", "calibration"], ["S967-image-simple", "卡通与童趣", "参考图＋一句话", "calibration"], ["S967-image-detail", "卡通与童趣", "参考图＋详细描述", "calibration"], ["S971-simple", "卡通与童趣", "一句话", "calibration"], ["S971", "卡通与童趣", "详细描述", "calibration"], ["S971-image-simple", "卡通与童趣", "参考图＋一句话", "calibration"], ["S971-image-detail", "卡通与童趣", "参考图＋详细描述", "calibration"], ["S990-simple", "卡通与童趣", "一句话", "calibration"], ["S990", "卡通与童趣", "详细描述", "calibration"], ["S990-image-simple", "卡通与童趣", "参考图＋一句话", "calibration"], ["S990-image-detail", "卡通与童趣", "参考图＋详细描述", "calibration"], ["S912-simple", "动物与萌宠", "一句话", "holdout"], ["S912", "动物与萌宠", "详细描述", "holdout"], ["S912-image-simple", "动物与萌宠", "参考图＋一句话", "holdout"], ["S912-image-detail", "动物与萌宠", "参考图＋详细描述", "holdout"], ["S996-simple", "自然风光", "一句话", "holdout"], ["S996", "自然风光", "详细描述", "holdout"], ["S996-image-simple", "自然风光", "参考图＋一句话", "holdout"], ["S996-image-detail", "自然风光", "参考图＋详细描述", "holdout"], ["S993-simple", "卡通与童趣", "一句话", "holdout"], ["S993", "卡通与童趣", "详细描述", "holdout"], ["S993-image-simple", "卡通与童趣", "参考图＋一句话", "holdout"], ["S993-image-detail", "卡通与童趣", "参考图＋详细描述", "holdout"], ["S931-simple", "自然风光", "一句话", "holdout"], ["S931", "自然风光", "详细描述", "holdout"], ["S931-image-simple", "自然风光", "参考图＋一句话", "holdout"], ["S931-image-detail", "自然风光", "参考图＋详细描述", "holdout"], ["S924-simple", "人物与动漫", "一句话", "holdout"], ["S924", "人物与动漫", "详细描述", "holdout"], ["S924-image-simple", "人物与动漫", "参考图＋一句话", "holdout"], ["S924-image-detail", "人物与动漫", "参考图＋详细描述", "holdout"], ["S991-simple", "卡通与童趣", "一句话", "holdout"], ["S991", "卡通与童趣", "详细描述", "holdout"], ["S991-image-simple", "卡通与童趣", "参考图＋一句话", "holdout"], ["S991-image-detail", "卡通与童趣", "参考图＋详细描述", "holdout"], ["S909-simple", "卡通与童趣", "一句话", "holdout"], ["S909", "卡通与童趣", "详细描述", "holdout"], ["S909-image-simple", "卡通与童趣", "参考图＋一句话", "holdout"], ["S909-image-detail", "卡通与童趣", "参考图＋详细描述", "holdout"], ["S926-simple", "人物与动漫", "一句话", "holdout"], ["S926", "人物与动漫", "详细描述", "holdout"], ["S926-image-simple", "人物与动漫", "参考图＋一句话", "holdout"], ["S926-image-detail", "人物与动漫", "参考图＋详细描述", "holdout"], ["S978-simple", "人物与动漫", "一句话", "holdout"], ["S978", "人物与动漫", "详细描述", "holdout"], ["S978-image-simple", "人物与动漫", "参考图＋一句话", "holdout"], ["S978-image-detail", "人物与动漫", "参考图＋详细描述", "holdout"], ["S942-simple", "科幻与太空", "一句话", "holdout"], ["S942", "科幻与太空", "详细描述", "holdout"], ["S942-image-simple", "科幻与太空", "参考图＋一句话", "holdout"], ["S942-image-detail", "科幻与太空", "参考图＋详细描述", "holdout"], ["S914-simple", "卡通与童趣", "一句话", "holdout"], ["S914", "卡通与童趣", "详细描述", "holdout"], ["S914-image-simple", "卡通与童趣", "参考图＋一句话", "holdout"], ["S914-image-detail", "卡通与童趣", "参考图＋详细描述", "holdout"], ["S950-simple", "卡通与童趣", "一句话", "holdout"], ["S950", "卡通与童趣", "详细描述", "holdout"], ["S950-image-simple", "卡通与童趣", "参考图＋一句话", "holdout"], ["S950-image-detail", "卡通与童趣", "参考图＋详细描述", "holdout"], ["S961-simple", "卡通与童趣", "一句话", "holdout"], ["S961", "卡通与童趣", "详细描述", "holdout"], ["S961-image-simple", "卡通与童趣", "参考图＋一句话", "holdout"], ["S961-image-detail", "卡通与童趣", "参考图＋详细描述", "holdout"], ["S906-simple", "卡通与童趣", "一句话", "holdout"], ["S906", "卡通与童趣", "详细描述", "holdout"], ["S906-image-simple", "卡通与童趣", "参考图＋一句话", "holdout"], ["S906-image-detail", "卡通与童趣", "参考图＋详细描述", "holdout"], ["S917-simple", "卡通与童趣", "一句话", "holdout"], ["S917", "卡通与童趣", "详细描述", "holdout"], ["S917-image-simple", "卡通与童趣", "参考图＋一句话", "holdout"], ["S917-image-detail", "卡通与童趣", "参考图＋详细描述", "holdout"], ["S936-simple", "抽象与图形", "一句话", "holdout"], ["S936", "抽象与图形", "详细描述", "holdout"], ["S936-image-simple", "抽象与图形", "参考图＋一句话", "holdout"], ["S936-image-detail", "抽象与图形", "参考图＋详细描述", "holdout"], ["S957-simple", "卡通与童趣", "一句话", "holdout"], ["S957", "卡通与童趣", "详细描述", "holdout"], ["S957-image-simple", "卡通与童趣", "参考图＋一句话", "holdout"], ["S957-image-detail", "卡通与童趣", "参考图＋详细描述", "holdout"], ["S992-simple", "卡通与童趣", "一句话", "holdout"], ["S992", "卡通与童趣", "详细描述", "holdout"], ["S992-image-simple", "卡通与童趣", "参考图＋一句话", "holdout"], ["S992-image-detail", "卡通与童趣", "参考图＋详细描述", "holdout"]]}, "titles": ["几何派对", "山水入梦", "星际漫游", "云朵乐园", "胶片时光", "极简商务", "光影建筑", "蓝调记忆", "猫咪日记", "山海日出", "初雪新年", "极速赛车", "春日花园", "霓虹街区", "暗夜森林", "橘子海", "少年与风", "琉璃光影", "青柠气泡", "夏日海岸"]}, records=[]
+let serial=1000
+function pool(d){
+ if(!d.modules.length)throw Error('请勾选交付模块')
+ return Object.fromEntries(demo.rows[d.dataset].map(([id,category,queryType,split],i)=>{
+ let seed=(+d.seed||1)+i,modules=d.random?d.modules.filter(()=>((seed=Math.imul(1664525,seed)+1013904223)>>>0)%101<50):d.modules.slice()
+ if(!modules.length)modules=[d.modules[i%d.modules.length]]
+ if(d.environment?.device==='wide_phone'&&modules.join()==='aod'&&d.modules.length>1)modules.push(d.modules.find(m=>m!=='aod'))
+ const brief=(queryType.includes('参考图')?'参考所附图片，':'')+'设计一套「'+demo.titles[Object.keys(demo.c.categories).indexOf(category)]+'」主题。'+(queryType.includes('详细')?'保留主体轮廓和层次，时钟区域留白，配色贯穿各模块，动效平缓自然。':'')
+ return [id,{category,queryType,split,modules,brief}]
+ }))
+}
+function draw(d){
+ const groups={},skip=new Set(d.exclude)
+ for(const [id,r] of Object.entries(pool(d)))if(!skip.has(id)&&d.categories.includes(r.category)&&d.queryTypes.includes(r.queryType)&&(!r.split||!d.split||r.split===d.split))(groups[r.category]??=[]).push(id)
+ function take(a){return a.splice(Math.floor(Math.random()*a.length),1)[0]}
+ const ids=[],all=Object.values(groups).flat()
+ if(d.method==='manual'){
+ for(const k of d.categories){const a=groups[k]||[],n=+d.quotas[k];if(n>a.length)throw Error('题材配额超过可选数量');for(let i=0;i<n;i++)ids.push(take(a))}
+ }else{
+ if(+d.size>all.length)throw Error('请检查数量与筛选后的题库容量')
+ while(ids.length<+d.size){
+ if(d.method==='random')ids.push(take(all))
+ else{const g=Object.values(groups).filter(a=>a.length);while(g.length&&ids.length<+d.size)ids.push(take(take(g)))}
+ }}
+ return {ids}
+}
+function summary(t){
+ const n=s=>t.jobs.filter(j=>j.status===s).length
+ t.success=n('done');t.failed=n('failed');t.finished=t.success+t.failed+n('cancelled')+n('detached');t.active=n('running');t.total=t.jobs.length;t.label=t.name+' · '+t.id
+ return {...t,dataset:names[t.dataset]}
+}
+function make(d,source,phase='待启动',fail=0){
+ const id=(++serial).toString(16).padStart(12,'0'),dataset=source?.dataset||d.dataset,rows=source?source.jobs:Object.entries(pool(d)).map(([id,r])=>({...r,id})), routes=d.lockRoutes||[]
+ const map=new Map(rows.map(j=>[j.id,j]))
+ let k=0
+ const jobs=(source?rows.map(j=>j.id):d.ids).map((sid,i)=>{
+ const row=map.get(sid),modules=d.replayModules||row.modules,lockOptions=!modules.includes('lock')?[]:source?row.lockOptions:[...(routes.length?[routes[k++%routes.length]]:[]),...(d.lockExtras||[])]
+ const status=phase==='待启动'?'queued':phase==='执行中'&&i>=12?(i<12+d.parallel?'running':'queued'):phase==='已终止'&&i>=6?'cancelled':i<fail?'failed':'done'
+ const checked=['done','failed'].includes(status),output='outputs/runs/'+id+'/artifacts/'+sid
+ const prompt=['生成鸿蒙主题','需求：'+row.brief,'环境：'+demo.c.devices[d.environment.device]+'，鸿蒙 '+d.environment.version,'交付模块：'+modules.map(m=>m==='lock'&&lockOptions.length?'锁屏（'+lockOptions.map(o=>demo.c.lockLabels[o]).join('、')+'）':demo.c.modules[m]).join('、'),d.skill?'指定 Skill：'+d.skill:'','独立创作，不参考任何历史会话，仅交付 HWT 主题包。','产物交付位置：'+output].filter(Boolean).join('\n')
+ return {id:sid,category:row.category,queryType:row.queryType,brief:row.brief,modules,lockOptions,status,output,prompt,checked,missing:status==='failed'?[modules[0]]:[],elapsed:checked?251+(i*67+serial*19)%650:null,retries:checked&&i%9===0?1:0,tokens:checked?20600+i*187:null,points:checked?+(4+i%11*.6).toFixed(1):null,files:[]}
+ })
+ const t={id,jobs,phase,dataset,environment:d.environment,model:d.model||'',name:d.name||'演示批次 '+id.slice(-3),parallel:+d.parallel,skill:d.skill||'',canEditModules:true,parent:source?.id,autoRetry:d.autoRetry,stamp:d.stamp||new Date().toLocaleString('zh-CN',{hour12:false}),directory:'outputs/runs/'+id,reports:[]}
+ summary(t);records.unshift(t);return t
+}
+function report(t,b){
+ const metrics=x=>[x.total,x.success,x.failed,(100*x.success/x.total).toFixed(1)+'%',sec(x.jobs.reduce((s,j)=>s+j.elapsed,0)/(x.success+x.failed||1)),x.jobs.reduce((s,j)=>s+j.retries,0),fmt(x.jobs.reduce((s,j)=>s+j.tokens,0)),fmt(x.jobs.reduce((s,j)=>s+j.points,0))]
+ const data=[t,b].filter(Boolean).map(x=>({name:x.name,values:metrics(x),issues:x.jobs.filter(j=>j.missing.length).map(j=>j.id+' · '+j.category+' · 缺少'+j.missing.map(m=>demo.c.modules[m]).join('、'))}))
+ const labels=['用例','成功','失败','成功率','平均耗时','重试','Token','积分']
+ const html='<!doctype html><meta charset=utf-8><title>Trace 分析 · 示例</title><style>body{background:#f5f7fb;color:#17284b;font:16px/1.7 system-ui;margin:6% auto;padding:0 4%;max-width:960px}table{width:100%;background:white;border-collapse:collapse}td,th{padding:12px 18px;text-align:left;border-bottom:1px solid #e4e8ef}th,small{color:#395ed9}button{float:right;padding:8px 16px}</style><button onclick="window.close()">关闭报告</button><small>AI THEME　 /　 离线演示 · 模拟数据</small><h1>Trace 分析 · '+(b?'批次对比':'单批报告')+'</h1><table><tr><th>指标</th>'+data.map(r=>'<th>'+esc(r.name)+'</th>').join('')+'</tr>'+labels.map((l,i)=>'<tr><td>'+l+'</td>'+data.map(r=>'<td>'+r.values[i]+'</td>').join('')+'</tr>').join('')+'</table><h2>产物校验</h2>'+data.map(r=>'<h3>'+esc(r.name)+'</h3>'+esc(r.issues.join('　')||'暂无缺项')).join('')
+ const url=(text,type)=>URL.createObjectURL(new Blob([text],{type:type+';charset=utf-8'}))
+ return {title:t.name+(b?' 对比 '+b.name:' · 单批报告'),html:url(html,'text/html'),json:url(JSON.stringify({示例:true,labels,data},null,2),'application/json')}
+}
+async function api(path,d={}){
+ if(path==='/config')return demo.c
+ if(path==='/tasks')return records.map(summary)
+ if(path==='/inventory')return pool(d)
+ if(path==='/sample')return draw(d)
+ if(path==='/plan')return make(d)
+ const t=records.find(x=>x.id===d.id)
+ if(path==='/postprocess'){
+ const a=records.filter(x=>x.finished&&x.phase!=='已终止')
+ if(d.action==='list')return {history:Object.fromEntries(a.map(x=>[x.id,x.name])),reports:a.slice(0,3).map((x,i)=>report(x,i===0?a[1]:null))}
+ return report(t,records.find(x=>x.id===d.baseline))
+ }
+ if(path.startsWith('/delete')){
+ const deleted=d.ids||[d.id]
+ for(let i=records.length-1;i>=0;i--)if(deleted.includes(records[i].id))records.splice(i,1)
+ return {deleted,failed:{}}
+ }
+ if(!t)throw Error('演示批次已重置，请返回任务中心')
+ if(path==='/rerun')return make(d,t)
+ if(path==='/rename')t.name=d.name
+ if(path==='/start'){t.phase='执行中';t.jobs.slice(0,t.parallel).forEach(j=>j.status='running')}
+ if(path==='/stop'){t.phase='已终止';for(const j of t.jobs)if(['queued','running'].includes(j.status))j.status=j.status==='queued'?'cancelled':'detached'}
+ summary(t);return t
+}
+
+for(const [i,[name,dataset,phase,m,n,f]] of [
+ ['桌面与图标 · 配色验证','regular','已终止',['home','icons'],16,0],
+ ['每日基线 · 上一轮','daily','有失败',['lock','aod'],40,5],
+ ['跨模块设计 · 组合回归','regular','已完成',['lock','home','icons','control_center'],24,0],
+ ['黄金集 · 参考图校准','gold','有失败',['lock','home'],32,2],
+ ['每日基线 · 本轮','daily','已完成',['lock','aod'],40,0],
+ ['阔直板 · 桌面适配','regular','待启动',['home','lock'],18,0],
+ ['锁屏动效 · 视频与景深','regular','执行中',['lock'],30,0]
+].entries()){
+ const d={name,dataset,modules:m,parallel:i===6?5:3,model:demo.c.models[i%2],environment:{device:i===5?'wide_phone':'phone',version:i===2?'6.1':'7.0'},ids:demo.rows[dataset].slice(0,n).map(x=>x[0]),stamp:'12-17 '+String(9+i).padStart(2,'0')+':20'}
+ make(d,null,phase,f)
+}
+const randomSeed=()=>crypto.getRandomValues(new Uint32Array(1))[0]
+let moduleSeed=randomSeed(),picked=new Set(),eligible=[],loading=false
+const running=t=>['执行中','正在终止'].includes(t.phase);
+const badge=(st)=>{const s=Object.hasOwn(states,st)?states[st]:[st,'gray'];return '<span class="badge '+s[1]+'">'+esc(s[0])+'</span>'};
+const phaseBadge=p=>({'已完成':'green','有失败':'red','已终止':'gray','待启动':'amber','执行中':'blue','正在终止':'amber'}[p]||'gray');
+
+/* ================= 路由 ================= */
+async function refreshTasks(){
+  const ticket=++version;
+  clearTimeout(timer);
+  try{
+    const rows=await api('/tasks');
+    if(ticket!==version)return;
+    tasksCache=rows;renderRecent();
+    if(!$('view-center').hidden){
+      renderCenter();
+      if(rows.some(running))timer=setTimeout(refreshTasks,5000);
+    }
+  }catch(e){errNotice(e.message)}
+}
+function route(){
+  errNotice('');clearTimeout(timer);version++;request++;
+  const key=location.hash.slice(1);
+  const view=key.startsWith('analysis')?'trace':key==='new'?'create':/^[a-f0-9]{12}$/.test(key)?'detail':'center';
+  for(const id of ['center','create','detail','trace'])$('view-'+id).hidden=id!==view;
+  document.querySelectorAll('.nav-item').forEach(a=>a.classList.toggle('active',a.dataset.view===(view==='detail'?'center':view)));
+  $('sidebar').classList.remove('open');
+  window.scrollTo(0,0);
+  if(view==='center'||view==='detail'||!tasksCache.length)refreshTasks();
+  if(view==='trace')renderTrace();
+  if(view==='detail'){
+    current=null;dirty=false;jobFilter='全部';
+    for(const id of ['dStart','dStop','dRerun','dRename','dDelete'])$(id).disabled=true;
+    $('dTitle').textContent='正在加载任务';
+    for(const id of ['dMeta','dPhase','dStats','dJobs','dDist','dReports','dWarn','dFilters','dCount'])$(id).replaceChildren();
+    $('dProgress').style.width='0%';
+    updateDetail(key);
+  }
+}
+$('menuBtn').onclick=()=>$('sidebar').classList.toggle('open');
+
+function renderRecent(){
+  const list=$('recentLinks');list.replaceChildren();
+  const rows=tasksCache;
+  if(!rows.length){list.textContent='暂无批次';return}
+  for(const t of rows.slice(0,6)){
+    const a=el('a');a.href='#'+t.id;a.title=t.label;
+    a.append((t.name||t.dataset)+' · '+t.id.slice(0,6),el('small',null,t.stamp+' · '+t.phase));
+    list.append(a);
+  }
+}
+
+/* ================= 任务中心 ================= */
+let tasksCache=[],page=1;
+function renderCenter(){
+  const rows=tasksCache;tasksCache=[...rows].sort((a,b)=>Number(running(b))-Number(running(a)));
+  const live=rows.find(running);
+  const stat=(label,val,dotCls,href)=>{const d=el('div','stat',`<small>${dotCls?'<i class="dot '+dotCls+'"></i>':''}${label}</small><b>${val}</b>`);if(href){const a=el('a',null,'查看 →');a.href=href;d.append(a)}return d};
+  const s=$('stats');s.replaceChildren();
+  s.append(stat('调度状态 · 演示',live?'运行中':'空闲',live?'on':'',live?'#'+live.id:''));
+  for(const p of ['待启动','执行中','已完成','已终止']){
+    const n=rows.filter(t=>p==='执行中'?running(t):t.phase===p).length;
+    const d=el('div','stat',`<small>${p}</small><b>${n}</b>`);s.append(d);
+  }
+  const pq=el('div','stat',`<small>小艺 Work 并发</small>`);
+  if(live)pq.append(el('b',null,live.active+' / '+live.parallel+' 路'),el('div',null,`<a href="#${live.id}">${esc(live.name||live.id)}</a>`));
+  else pq.append(el('b',null,'—'),el('div','hint','创建任务时可选 1–5 路'));
+  s.append(pq);
+  const f=$('fStatus'),old=f.value;f.length=1;
+  for(const p of new Set(rows.map(t=>t.phase)))f.add(new Option(p,p));
+  f.value=old;drawTasks();
+}
+const batchSelection=new Set()
+let deleting=false
+function drawTasks(){
+  const q=$('fSearch').value.trim().toLowerCase(),status=$('fStatus').value;
+  const filtered=tasksCache.filter(t=>t.label.toLowerCase().includes(q)&&(!status||t.phase===status));
+  const pages=Math.max(1,Math.ceil(filtered.length/10));page=Math.max(1,Math.min(page,pages));
+  const tb=$('taskRows');tb.replaceChildren();
+  const visible=filtered.slice((page-1)*10,page*10)
+  const eligible=t=>!running(t)&&!pending.has(t.id)
+  const available=new Set(tasksCache.filter(eligible).map(t=>t.id))
+  for(const id of batchSelection)if(!available.has(id))batchSelection.delete(id)
+  const ids=visible.filter(eligible).map(t=>t.id)
+  const all=$('selectPage'),n=ids.filter(id=>batchSelection.has(id)).length
+  all.disabled=deleting||!ids.length
+  all.checked=n>0&&n===ids.length
+  all.indeterminate=n>0&&n<ids.length
+  all.onchange=()=>{
+    for(const id of ids)if(all.checked)batchSelection.add(id);else batchSelection.delete(id)
+    drawTasks()
+  }
+  $('deleteSelected').textContent='批量删除（'+batchSelection.size+'）'
+  $('deleteSelected').disabled=$('clearBatchSelection').disabled=deleting||!batchSelection.size
+  for(const t of visible){
+    const tr=el('tr',running(t)?'is-live':'');
+    tr.onclick=()=>location.hash=t.id;
+    const col=el('td'),tick=document.createElement('input')
+    tick.type='checkbox';tick.checked=batchSelection.has(t.id);tick.disabled=deleting||!eligible(t)
+    tick.setAttribute('aria-label','选择 '+(t.name||t.id))
+    col.onclick=e=>e.stopPropagation()
+    tick.onchange=()=>{if(tick.checked)batchSelection.add(t.id);else batchSelection.delete(t.id);drawTasks()}
+    col.append(tick);tr.append(col)
+    tr.append(
+      el('td',null,`<b class="tname">${esc(t.name||t.dataset)}</b><small>${t.id}${t.model?' · '+esc(t.model):''}</small>`),
+      el('td',null,esc(t.dataset)+(t.environment?'<small>'+esc(environmentLabel(t.environment))+'</small>':'')),el('td',null,t.total),
+      el('td',null,running(t)?t.active+' / '+t.parallel:(t.parallel??'—')),
+      el('td',null,`<span class="badge ${phaseBadge(t.phase)}">${t.phase}</span>`),
+      el('td',null,`${t.finished} / ${t.total}<br><progress max="${t.total}" value="${t.finished}"></progress>`),
+      el('td','nowrap',t.stamp));
+    const act=el('td','actions');
+    const a1=el('a',null,'详情');a1.href='#'+t.id;a1.onclick=e=>e.stopPropagation();
+    const trace=el('a',null,'Trace');trace.href='#analysis/'+t.id+(t.parent?'/'+t.parent:'');
+    trace.onclick=e=>e.stopPropagation();act.append(a1,'　',trace,'　');
+    if(running(t)){
+      const stop=el('button','btn btn-sm btn-danger',t.phase==='执行中'?'终止':'正在终止');
+      stop.disabled=t.phase!=='执行中'||pending.has(t.id);
+      stop.onclick=e=>{e.stopPropagation();stopBatch(t,stop)};
+      act.append(stop);
+    }
+    if(!running(t)){const b=el('button','btn btn-sm','重跑');b.onclick=e=>{e.stopPropagation();openRetry(t)};act.append(b)
+      const del=el('button','btn btn-sm btn-danger','删除')
+      del.onclick=e=>{e.stopPropagation();deleteBatch(t)}
+      act.append(' ',del)
+    }
+    tr.append(act);tb.append(tr);
+  }
+  if(!filtered.length)tb.append(el('tr',null,'<td colspan="9"><div class="empty">暂无匹配任务</div></td>'));
+  $('pageInfo').textContent='共 '+filtered.length+' 条 · 第 '+page+' / '+pages+' 页';
+  $('pgPrev').disabled=page===1;$('pgNext').disabled=page===pages;
+}
+$('fSearch').oninput=$('fStatus').onchange=()=>{page=1;drawTasks()};
+$('pgPrev').onclick=()=>{page--;drawTasks()};
+$('pgNext').onclick=()=>{page++;drawTasks()};
+$('btnReload').onclick=refreshTasks;
+
+/* ================= 创建任务 ================= */
+function environmentPicker(id){
+ const root=$(id),group=add(root,'div','')
+ group.className='grid2'
+ function field(title,items){
+   const label=add(group,'label','');label.className='field'
+   add(label,'span',title+'（必选）')
+   const select=add(label,'select','');select.className='input';select.required=true
+   select.add(new Option('请选择'+title,''))
+   for(const [key,name] of Object.entries(items))select.add(new Option(name,key))
+   return select
+ }
+ const device=field('目标设备',config.devices)
+ const version=field('系统版本',Object.fromEntries(config.versions.map(v=>[v,'HarmonyOS '+v])))
+ const hint=add(root,'p','');hint.className='hint';hint.setAttribute('role','status')
+ return {
+   read:()=>({device:device.value,version:version.value}),
+   load:env=>{device.value=env?.device||'';version.value=env?.version||''},
+   valid(modules){
+     let error=''
+     if(!device.value||!version.value)error='请选择目标设备和系统版本'
+     else if(device.value==='pc'){
+       const bad=modules.filter(k=>!config.pcModules.includes(k))
+       if(bad.length)error='鸿蒙电脑不支持所选模块，请取消 '+bad.map(k=>config.modules[k]).join('、')
+     }else if(version.value==='5.0'&&modules.includes('charging_effect'))error='手机充电动效要求鸿蒙 5.1 或更高版本'
+     else if(device.value==='wide_phone'&&modules.length===1&&modules[0]==='aod')error='阔直板 AOD 需随主题交付，请同时选择其他模块'
+     hint.textContent=error||(modules.includes('aod')?(device.value==='wide_phone'?'阔直板使用静态 AOD，需随主题交付':'普通直板使用动态 AOD'):'')
+     hint.style.color=error&&device.value&&version.value?'var(--danger)':''
+     return !error
+   }
+ }
+}
+let targetEnv,retryEnv
+function environmentLabel(env){
+ if(!env)return '环境未记录'
+ return (config.devices[env.device]||'设备待选')+' · '+(env.version?'鸿蒙 '+env.version:'版本待选')
+}
+function invalidate(){
+ revision++;dirty=true;$('dStart').disabled=true;errNotice('')
+
+}
+function lockSelection(){
+ const enabled=selected('moduleChips').includes('lock')
+ return {lockRoutes:enabled?selected('lockGroups'):[],lockExtras:enabled?selected('lockExtraChips'):[]}
+}
+function counts(){
+ const byCat={}
+ for(const id of picked){const c=inventory[id]?.category;if(!c)continue;byCat[c]=(byCat[c]||0)+1}
+ const available={}
+ for(const [id,row] of Object.entries(inventory))if(!picked.has(id)&&inSplit(row)&&selectedTypes.includes(row.queryType))available[row.category]=(available[row.category]||0)+1
+ let cap=0,total=0
+ for(const l of $('catChips').children){
+ const b=l.firstChild,q=l.lastChild,n=available[b.value]||0
+ l.querySelector('small').textContent='已选 '+(byCat[b.value]||0)+' · 可加 '+n
+ if(n&&q.max==='0'&&q.value==='0')q.value=1
+ q.max=n;if(+q.value>n)q.value=n
+ if(b.checked){cap+=n;total+=Number(q.value)}}
+ $('size').max=cap
+ if($('size').disabled)$('size').value=total
+ else if(+$('size').value>cap&&cap)$('size').value=cap
+ $('scopeHint').textContent='可追加 '+cap+' 题'
+ $('picked').textContent='已选 '+picked.size+' 题 · '+Object.keys(byCat).length+' 类'
+ const ready=targetEnv.valid(selected('moduleChips'))
+ $('btnPreview').disabled=!ready||loading||!picked.size||!Object.keys(inventory).length
+ $('btnSample').disabled=loading||!cap
+ const recap=$('recap');recap.replaceChildren()
+ const {lockRoutes,lockExtras}=lockSelection()
+ const n=[...picked].filter(id=>inventory[id]?.modules.includes('lock')).length
+ const issue=lockRoutes.includes('static')&&lockExtras.some(k=>['clock_entry','tap'].includes(k))?'纯静态不能叠加时钟入场或点按切换。':
+  lockRoutes.length>n||(!n&&lockExtras.length)?'当前 '+n+' 题含锁屏，请增加锁屏样本或减少路线。':''
+ $('lockHint').textContent=loading?'':issue
+ if(issue)$('btnPreview').disabled=true
+ for(const [label,value] of [['环境',environmentLabel(targetEnv.read())],['数据集',names[$('dataset').value]],['样本',picked.size+' 个'],['交付模块',selected('moduleChips').map(k=>config.modules[k]).join('、')||'未选择'],...(selected('moduleChips').includes('lock')?[['锁屏路线',lockRoutes.map((k,i)=>config.lockLabels[k]+' × '+(Math.floor(n/lockRoutes.length)+(i<n%lockRoutes.length?1:0))).join('、')||'自动'],['附加效果',lockExtras.map(k=>config.lockLabels[k]).join('、')||'无']]:[]),['失败补跑',$('autoRetry').checked?'一轮':'关闭'],['Skill',$('pinSkill').checked?'指定本地':'自动匹配'],['小艺 Work 模型',$('model').value||'自动策略'],['小艺 Work 并发',$('parallel').value+' 路']]){
+  const row=add(recap,'div','');add(row,'dt',label);add(row,'dd',value)
+ }
+}
+let selectedTypes=[]
+function focusCategory(cat){
+ revision++
+ for(const b of $('catChips').querySelectorAll('[type=checkbox]'))b.checked=!cat||b.value===cat
+ $('only').checked=false;$('find').value='';scope();$('sampleList').scrollTop=0
+}
+$('categoryView').onchange=e=>focusCategory(e.target.value)
+$('allTypes').onclick=()=>focusCategory('')
+function renderChoices(){
+ const query=$('find').value.trim().toLowerCase(), box=$('sampleList')
+ const visible=($('only').checked?[...picked]:eligible).filter(id=>{const row=inventory[id];return row&&
+ (id+' '+row.category+' '+row.brief).toLowerCase().includes(query)})
+ box.replaceChildren()
+ for(const id of visible){
+ const row=inventory[id],l=add(box,'label',''),b=add(l,'input',''),text=add(l,'div','');l.className='sample-item'
+ b.type='checkbox';b.value=id;b.checked=picked.has(id)
+ add(text,'b',id+' · '+row.category+' · '+row.queryType+'　'+row.modules.map(m=>config.modules[m]).join(' / '))
+ add(text,'p',row.brief)}
+ if(!visible.length)add(box,'p','　暂无匹配用例，请调整筛选条件。')
+ $('matchHint').textContent='显示 '+visible.length+' 题'
+ counts()
+}
+$('sampleList').onchange=e=>{
+ invalidate();const b=e.target
+ if(b.checked)picked.add(b.value);else picked.delete(b.value)
+ if($('only').checked)renderChoices();else counts()
+}
+$('find').oninput=renderChoices
+$('only').onchange=()=>{$('find').value='';renderChoices()}
+$('btnPickAll').onclick=()=>{invalidate();for(const b of $('sampleList').querySelectorAll('input'))picked.add(b.value);renderChoices()}
+$('btnClear').onclick=()=>{invalidate();picked.clear();$('only').checked=false;renderChoices()}
+$('btnSample').onclick=async()=>{
+ invalidate();const rev=revision;$('btnSample').disabled=true
+ try{
+ const d=params()
+ if(d.method==='manual'?Array.from($('catChips').querySelectorAll('input[type=number]:enabled')).some(q=>!q.checkValidity()):!$('size').checkValidity())throw Error('请填写可用范围内的整数数量')
+ const result=await api('/sample',{...d,exclude:[...picked],drawSeed:randomSeed()})
+ if(rev!==revision)return
+ for(const sid of result.ids)picked.add(sid);$('only').checked=true;$('find').value='';renderChoices();$('sampleList').scrollTop=0
+ }catch(e){errNotice(e.message)}finally{counts()}
+}
+function params(){return {environment:targetEnv.read(),split:$('split').value,dataset:$('dataset').value,modules:selected('moduleChips'),random:$('mode').value==='random',
+ seed:moduleSeed,size:$('size').value,skill:skillPath('skill'),method:$('method').value,queryTypes:selected('queryChips'),categories:selected('catChips'),
+ quotas:Object.fromEntries(Array.from($('catChips').querySelectorAll('[type=number]'),q=>[q.dataset.cat,q.value]))}}
+function inSplit(row){return !$('split').value||row.split===$('split').value}
+function scope(){
+ const d=params(), manual=d.method==='manual'
+ selectedTypes=d.queryTypes
+ for(const l of $('catChips').children){
+ const b=l.firstChild,q=l.lastChild;q.hidden=!manual;q.disabled=!manual||!b.checked}
+ $('size').disabled=manual
+ $('categoryView').value=d.categories.length===1?d.categories[0]:''
+ if($('categoryView').options.length)$('categoryView').options[0].textContent=d.categories.length===$('catChips').children.length?'全部题材':'已筛选 '+d.categories.length+' 类'
+ eligible=Object.keys(inventory).filter(id=>inSplit(inventory[id])&&d.categories.includes(inventory[id].category)&&d.queryTypes.includes(inventory[id].queryType))
+ renderChoices()
+}
+function categories(reset){
+ const d=params(),counts={},prev=$('catChips').children.length
+ for(const row of Object.values(inventory))counts[row.category]=(counts[row.category]||0)+1
+ $('catChips').replaceChildren();$('categoryView').replaceChildren(new Option('全部题材',''))
+ for(const [cat,n] of Object.entries(counts)){
+ $('categoryView').add(new Option(cat,cat))
+ const l=add($('catChips'),'div','');l.className='cat-choice'
+ const b=add(l,'input','');b.type='checkbox';b.value=cat;b.checked=reset||!prev||d.categories.includes(cat);b.setAttribute('aria-label',cat)
+ const direct=add(l,'button',cat);direct.className='btn btn-sm';direct.type='button';direct.onclick=()=>focusCategory(cat)
+ add(l,'small','')
+ const q=add(l,'input','');q.type='number';q.min=0;q.max=n;q.dataset.cat=cat;q.value=reset?1:Math.min(n,d.quotas[cat]??1)}
+ scope()
+}
+async function load(reset=false){
+ document.querySelector('[data-tab="lock"]').hidden=!selected('moduleChips').includes('lock')
+ if(reset)$('split').value=''
+ $('splitWrap').hidden=$('dataset').value!=='gold'
+ const id=++seq,d=params();loading=true;counts()
+ if(reset){picked.clear();$('sampleList').replaceChildren();$('find').value='';$('only').checked=false}
+ $('datasetHint').textContent=({regular:'232 个主题，每题有一句话和详细描述两版。',daily:'固定题目，手动启动。',gold:'96 套黄金主题，每套 4 种输入。'})[d.dataset]
+ try{const rows=await api('/inventory',d);if(id!==seq)return;inventory=rows;loading=false
+ if(d.dataset==='daily'){
+ const ids=Object.keys(rows), total=new Set(Object.values(rows).map(r=>r.category)).size
+ $('datasetHint').textContent=`固定 ${ids.length} 题，覆盖 ${total} 个题材。默认全选，手动启动。`
+ if(reset){picked=new Set(ids);$('size').value=ids.length}
+ }
+ updateTypes(reset)
+ categories(reset)}catch(e){if(id===seq){loading=false;inventory={};categories(true);errNotice(e.message)}}
+}
+function updateTypes(reset){
+ for(const l of $('queryChips').children){
+ const b=l.firstChild,n=Object.values(inventory).filter(r=>inSplit(r)&&r.queryType===b.value).length
+ b.disabled=!n;if(reset||!n)b.checked=!!n
+ l.lastChild.textContent=b.value+' '+n;l.style.opacity=n?'1':'.5'}
+}
+function change(e){
+ if(e.target.closest('#sampleList')||['only','find','categoryView'].includes(e.target.id))return
+ invalidate()
+ if(['batchName','skill'].includes(e.target.id))return
+ const el=e.target
+ if(el.id==='dataset'){for(const box of $('queryChips').querySelectorAll('input'))box.checked=true;$('size').value=20}
+ if(el.id==='split'){$('only').checked=false;updateTypes(true);scope()}
+ else if(['dataset','mode'].includes(el.id)||el.closest('#moduleChips')||el.closest('#targetEnv'))load(el.id==='dataset')
+ else if(el.closest('#queryChips')||el.closest('#catChips')||el.id==='toggle'){$('only').checked=false;scope()}
+ else scope()
+}
+$('toggle').onclick=()=>{const all=selected('catChips').length===$('catChips').children.length;for(const b of $('catChips').querySelectorAll('[type=checkbox]'))b.checked=!all;change({target:$('toggle')})}
+const seconds=n=>n==null?'未记录':Math.floor(n/60)+'分'+Math.floor(n%60)+'秒'
+const problem=j=>['incomplete','dispatch_failed','failed','result_missing'].includes(j.status)||j.missing.length
+function links(parent,files){for(const f of files){const a=add(parent,'a',f.name+' · '+(f.size/1048576).toFixed(2)+' MB');a.className='btn btn-sm';a.href=f.url}}
+function explain(m){return config.modules[m]||({trace_txt:'会话轨迹',missing_hwt:'未找到 HWT',multiple_hwt:'多个 HWT',dynamic_aod:'AOD 动帧不完整',session_history:'会话历史'})[m]||(m.startsWith('unexpected_')?'额外模块 '+(config.modules[m.slice(11)]||m):m)}
+$('btnPreview').onclick=async e=>{
+ e.preventDefault();const rev=revision,ticket=++request;clearTimeout(timer);$('btnPreview').disabled=true;$('dStart').disabled=true;errNotice('')
+ if(loading||!picked.size)return
+ const data={...params(),...lockSelection(),autoRetry:$('autoRetry').checked,model:$('model').value,parallel:+$('parallel').value,name:$('batchName').value,ids:[...picked]}
+ try{if($('pinSkill').checked&&!data.skill)throw Error('请填写本地 Skill 路径或取消勾选')
+ const r=await api('/plan',data)
+ if(rev===revision&&request===ticket){location.hash=r.id}}
+ catch(err){errNotice(err.message)}finally{scope()}}
+/* ================= 任务详情 ================= */
+let jobFilter='全部';
+async function updateDetail(id){
+  const ticket=++request;
+  clearTimeout(timer);
+  try{
+    const r=await api('/status',{id});
+    if(ticket!==request)return;
+    current=r;showDetail(r);
+    if(running(r))timer=setTimeout(()=>updateDetail(id),5000);
+  }catch(e){errNotice(e.message)}
+}
+function showDetail(r){
+  const active=running(r);
+  const stopped=r.jobs.filter(j=>['cancelled','detached'].includes(j.status)).length;
+  $('dTitle').textContent=r.name||r.id;
+  $('dMeta').textContent=(r.parent?'重跑自 '+r.parent+' · ':'')+(names[r.dataset]||r.dataset)+' · '+r.directory+' · '+(r.skill||'Skill 自动匹配');
+  $('dPhase').textContent=r.phase+' · '+environmentLabel(r.environment)+' · '+(r.model||'自动策略')+' · 并发上限 '+(r.parallel??'未记录')+(active?' · 占用 '+r.jobs.filter(j=>['sending','running','unconfirmed','timed_out'].includes(j.status)).length+' 路':'');
+  $('dStop').disabled=r.phase!=='执行中';$('dStart').disabled=dirty||r.phase!=='待启动';
+  $('dRerun').disabled=$('dDelete').disabled=active;
+  if(r.autoRetry){
+    const rate=n=>n+'/'+r.jobs.length+'（'+(100*n/r.jobs.length).toFixed(1)+'%）'
+    $('dPhase').textContent+=r.retried?' · 首轮成功 '+rate(r.success-r.recovered)+' · 补跑 '+r.retried+' 题，恢复 '+r.recovered+' 题 · '+(active?'当前':'最终')+'成功 '+rate(r.success):' · 首轮结束后补跑失败用例一次'
+  }
+  $('dRename').disabled=false;
+  $('dStop').textContent=r.phase==='正在终止'?'正在终止':'终止批跑';
+  $('dReports').replaceChildren();links($('dReports'),r.reports);
+  const done=r.success+r.failed+stopped;
+  const times=r.jobs.filter(j=>['done','skipped_complete'].includes(j.status)&&j.elapsed!=null).map(j=>j.elapsed).sort((a,b)=>a-b);
+  const sum=k=>{const a=r.jobs.filter(j=>j[k]!=null);return a.length?fmt(a.reduce((n,j)=>n+j[k],0)):'未记录'};
+  const counts={},cats={},queryTypes={},miss={};
+  for(const j of r.jobs){for(const m of j.modules)counts[m]=(counts[m]||0)+1;for(const m of j.missing)miss[m]=(miss[m]||0)+1;cats[j.category]=(cats[j.category]||0)+1;queryTypes[j.queryType]=(queryTypes[j.queryType]||0)+1}
+  const stat=(l,v)=>el('div','stat',`<small>${l}</small><b>${v}</b>`);
+  const ds=$('dStats');
+  ds.replaceChildren(
+    stat('已结束 / 总数',done+' / '+r.jobs.length),
+    stat('成功',r.success),
+    stat('失败或不完整',r.failed),
+    stat('平均完成耗时',sec(times.length?times.reduce((a,b)=>a+b)/times.length:null)),
+    stat('已记录积分',sum('points')),
+    stat('已记录 Token',sum('tokens')));
+  $('dProgress').style.width=(100*done/(r.jobs.length||1))+'%';
+  const listObj=(o,fn=k=>k)=>Object.entries(o).map(([k,v])=>fn(k)+' × '+v).join('　');
+  $('dDist').textContent='校验 '+r.jobs.filter(j=>j.checked).length+' 题　'+ (listObj(miss,explain)||'无缺项') +'　覆盖 '+Object.keys(cats).length+' 类　'+listObj(queryTypes);
+  $('dWarn').textContent=stopped?('终止调度 · 未派发 '+r.jobs.filter(j=>j.status==='cancelled').length+' 条，停止跟踪 '+r.jobs.filter(j=>j.status==='detached').length+' 条。已派发会话可能仍在运行并计费。'):'';
+  if(r.warning)$('dWarn').append(' '+r.warning);
+  $('dDist').append(el('br'),listObj(counts,explain)+'　重试 '+sum('retries')+' 次　耗时 P90 '+sec(times[Math.ceil(times.length*.9)-1])+'　视频报价（非扣费） '+sum('quote'));
+  const breakdown=el('details');breakdown.append(el('summary',null,'按题材查看'),listObj(cats));$('dReports').append(breakdown);
+  $('dCount').textContent='共 '+r.jobs.length+' 条';
+  $('dPost').href='#analysis/'+r.id+(r.parent?'/'+r.parent:'');
+  const filters={'全部':()=>true,'异常':problem,'有产物':j=>j.files.length,'执行中':j=>['running','sending','publishing'].includes(j.status),'排队':j=>j.status==='queued'};
+  const fb=$('dFilters');fb.replaceChildren();
+  for(const [k,fn] of Object.entries(filters)){
+    const b=el('button','chip'+(jobFilter===k?' active':''),k+' '+r.jobs.filter(fn).length);
+    b.onclick=()=>{jobFilter=k;showDetail(r)};fb.append(b);
+  }
+  const box=$('dJobs');
+  const opened=new Set([...box.querySelectorAll('.job-body:not([hidden])')].map(n=>n.dataset.id));
+  box.replaceChildren();
+  for(const j of r.jobs.filter(filters[jobFilter])){
+    const tags=j.modules.map(m=>'<span class="tag">'+config.modules[m]+'</span>').join('')+j.lockOptions.map(k=>'<span class="tag">'+config.lockLabels[k]+'</span>').join('');
+    const warn=j.missing.length?'<span class="badge red">'+esc(j.missing.map(explain).join('、'))+'</span>':'';
+    const item=el('div','job');
+    item.append(el('div','job-head',
+      `<span class="jid">${esc(j.id)}</span><span class="badge gray">${esc(j.category)}</span><span class="badge violet">${esc(j.queryType)}</span>${tags}${warn}<span class="grow"></span>${badge(j.status)}<span class="hint nowrap">▾</span>`));
+    const body=el('div','job-body',
+      `<div class="kv"><span>耗时 <b>${sec(j.elapsed)}</b></span><span>重试 <b>${j.retries}</b></span><span>积分 <b>${fmt(j.points)}</b></span><span>Token <b>${j.tokens??'未记录'}</b></span><span>校验 <b>${j.checked?(j.missing.length?'异常':'无缺项'):'未记录'}</b></span></div>
+       <div class="mono" style="margin-bottom:8px">产物目录 ${esc(j.output)}</div>${j.prompt?'<pre>'+esc(j.prompt)+'</pre>':''}`);
+    body.dataset.id=j.id;body.hidden=!opened.has(j.id);
+    if(j.reason)add(body,'p',j.reason==='safety_blocked'?'工具输出未通过安全检测，已跳过自动补跑':j.reason);
+    links(body,j.files);
+    item.querySelector('.job-head').onclick=()=>body.hidden=!body.hidden;
+    item.append(body);box.append(item);
+  }
+  if(!box.children.length)box.append(el('div','empty','当前筛选下暂无任务'));
+}
+$('dRefresh').onclick=()=>updateDetail(location.hash.slice(1));
+const pending=new Set();
+async function control(path,t,data={}){
+  if(pending.has(t.id))return;
+  pending.add(t.id);
+  const fromDetail=location.hash==='#'+t.id;
+  if(fromDetail){clearTimeout(timer);request++}
+  try{await api(path,{id:t.id,...data})}
+  catch(e){errNotice(e.message)}
+  finally{
+    pending.delete(t.id);
+    if(location.hash==='#'+t.id)updateDetail(t.id);
+    if(!location.hash||location.hash==='#'+t.id)refreshTasks();
+  }
+}
+$('clearBatchSelection').onclick=()=>{batchSelection.clear();drawTasks()}
+$('deleteSelected').onclick=async()=>{
+  const selected=tasksCache.filter(t=>batchSelection.has(t.id))
+  if(deleting||!selected.length)return
+  const list=selected.map(t=>t.id+'  '+(t.name||t.dataset)).join('\n')
+  if(!confirm('仅从演示页面移除以下 '+selected.length+' 个批次（包含其他页已选项）？\n'+list+'\n刷新即可恢复示例数据。'))return
+  deleting=true;drawTasks();errNotice('')
+  try{
+    const result=await api('/delete-batches',{ids:selected.map(t=>t.id)})
+    for(const id of result.deleted)batchSelection.delete(id)
+    if(Object.keys(result.failed).length)errNotice('部分删除失败：'+Object.entries(result.failed).map(([k,v])=>k+' '+v).join('；'))
+    await refreshTasks()
+  }catch(e){errNotice(e.message)}finally{deleting=false;drawTasks()}
+}
+async function deleteBatch(t){
+  if(!t||running(t)||pending.has(t.id))return
+  if(!confirm(`永久删除「${t.name||t.id}」？\n将清除 outputs/runs/${t.id} 下的计划、日志、报告和全部产物，无法撤销。其他批次与小艺 Work 客户端记录会保留。\n此操作不会停止已派发的会话。`))return
+  pending.add(t.id)
+  try{
+    await api('/delete',{id:t.id})
+    if(location.hash==='#'+t.id)location.hash=''
+    else await refreshTasks()
+  }catch(e){errNotice(e.message)}finally{pending.delete(t.id)}
+}
+function stopBatch(t,button){
+  if(!t||t.phase!=='执行中'||pending.has(t.id))return;
+  if(!confirm('终止批跑「'+(t.name||t.id)+'」？将停止后续派发和跟踪，保留已有产物。已派发的小艺 Work 会话可能继续运行并计费。'))return;
+  button.disabled=true;button.textContent='正在终止';
+  control('/stop',t);
+}
+$('dStart').onclick=()=>{
+  if(current?.phase==='待启动'&&confirm(environmentLabel(current.environment)+'，确认派发 '+current.jobs.length+' 个小艺 Work 任务，并发上限 '+current.parallel+'？'+(current.autoRetry?'首轮后将对明确失败的用例自动补跑一次。':'')+'仅模拟派发，不会消耗积分。')){
+    $('dStart').disabled=true;control('/start',current);
+  }
+};
+$('dStop').onclick=()=>stopBatch(current,$('dStop'));
+$('dRename').onclick=()=>{
+  if(!current)return;
+  const name=prompt('批次名称 · 最多 64 字',current.name);
+  if(name!==null)control('/rename',current,{name});
+};
+$('dRerun').onclick=()=>{if(current)openRetry(current)};
+function syncSkill(toggle,path){
+  const enabled=$(toggle).checked
+  $(path).disabled=$(path).parentElement.hidden=!enabled
+  $(path).required=enabled
+}
+function skillPath(id){return $(id).disabled?'':$(id).value.trim()}
+$('dDelete').onclick=()=>deleteBatch(current)
+$('editModules').onchange=()=>{$('retryModules').hidden=!$('editModules').checked}
+async function openRetry(t){
+  try{if(!t.jobs)t=await api('/status',{id:t.id})}catch(e){errNotice(e.message);return}
+  if(running(t)||$('retryDialog').open)return
+  $('retryError').textContent=''
+  $('retrySummary').textContent='复用原批次 '+t.jobs.length+' 道题及顺序，生成独立计划。'
+  $('retryFailed').checked=false
+  $('editModules').disabled=!t.canEditModules
+  $('editModules').checked=false
+  $('retryModules').hidden=true
+  $('retryModules').replaceChildren()
+  const previous=new Set(t.jobs.flatMap(j=>j.modules))
+  $('retryHint').textContent=t.canEditModules?'默认保留每题原配置。勾选后全部用例使用下方模块，初始勾选为原批次涉及的所有模块。':'旧版专项仅支持原模块重跑。'
+  for(const [k,v] of Object.entries(config.modules))check($('retryModules'),k,v,previous.has(k))
+
+  retryEnv.load(t.environment)
+  function validateRetry(){
+    const modules=$('editModules').checked?selected('retryModules'):[...previous]
+    $('retryOk').disabled=!retryEnv.valid(modules)||($('editModules').checked&&!modules.length)
+  }
+  $('retryDialog').oninput=validateRetry
+  validateRetry()
+  $('retryName').value=(t.name||t.id).slice(0,55)+' · 重跑';
+  $('retryModel').value=t.model||'';
+  $('retryParallel').value=t.parallel??config.defaultParallel;
+  $('retrySkill').value=t.skill||$('skill').value||config.skill;
+  $('retryPinSkill').checked=!!t.skill;
+  syncSkill('retryPinSkill','retrySkill');
+  $('retryDialog').dataset.source=t.id;
+  $('retryDialog').showModal();
+}
+$('retryCancel').onclick=()=>$('retryDialog').close();
+$('retryOk').onclick=async()=>{
+  $('retryOk').disabled=true;
+  const id=$('retryDialog').dataset.source;
+  try{
+    if($('retryPinSkill').checked&&!skillPath('retrySkill'))throw Error('请填写本地 Skill 路径或取消勾选')
+    const replayModules=$('editModules').checked?selected('retryModules'):null
+    if(replayModules&&!replayModules.length)throw Error('请至少选择一个交付模块')
+    const r=await api('/rerun',{id,replayModules,environment:retryEnv.read(),autoRetry:$('retryFailed').checked,name:$('retryName').value,skill:skillPath('retrySkill'),model:$('retryModel').value,parallel:+$('retryParallel').value});
+    $('retryDialog').close();location.hash=r.id;
+  }catch(e){$('retryError').textContent=e.message}finally{$('retryOk').disabled=false}
+};
+
+/* ================= Trace 分析 ================= */
+async function renderTrace(){
+  const key=location.hash;
+  $('btnGo').disabled=true;$('traceMsg').textContent='';
+  try{
+    const data=await api('/postprocess',{action:'list'});
+    if(location.hash!==key)return;
+    for(const id of ['run','base']){
+      const box=$(id);box.replaceChildren();
+      if(id==='base')box.add(new Option('仅生成单批报告',''));
+      options(id,data.history);
+    }
+    const [,id,base]=key.split('/');
+    if(data.history[id])$('run').value=id;
+    if(data.history[base])$('base').value=base;
+    const box=$('savedReports');box.replaceChildren();
+    for(const r of data.reports){
+      const item=add(box,'article',r.title),actions=add(item,'div','');
+      actions.className='toolbar';
+      for(const [label,ext] of [['查看','html'],['HTML','html'],['JSON','json']]){
+        const a=add(actions,'a',label);a.href=r[ext];a.className='btn btn-sm';
+        if(label==='查看'){a.target='_blank';a.rel='noopener'}else a.download='Trace-demo.'+ext;
+      }
+      for(const [name,size] of Object.entries(r.packs||{})){
+        const label=({'index.json':'Agent 索引','diagnostics.zip':'诊断资料','previews.zip':'静态预览'})[name]
+        const a=add(actions,'a',label+' · '+(size/1048576).toFixed(2)+' MB')
+        a.className='btn btn-sm';a.href=r.url.replace(/overview$/,'agent/')+name;a.download=name
+      }
+    }
+    if(!data.reports.length)box.append(el('div','empty','暂无已生成报告'));
+    $('btnGo').disabled=!$('run').value;
+  }catch(e){errNotice(e.message)}
+}
+$('btnGo').onclick=async()=>{
+  const id=$('run').value,baseline=$('base').value,key=location.hash;
+  $('btnGo').disabled=true;$('traceMsg').textContent='正在分析日志和计费回执…';
+  try{
+    let result=await api('/postprocess',{action:'generate',id,baseline});
+    while(result.running&&location.hash===key){
+      await new Promise(resolve=>setTimeout(resolve,1200));
+      result=await api('/postprocess',{action:'check',id,baseline});
+    }
+    if(location.hash===key)window.open(result.html,'_blank','noopener');
+  }catch(e){$('traceMsg').textContent=e.message;$('btnGo').disabled=false}
+};
+$('createTabs').onclick=e=>{
+  const tab=e.target.closest('.tab');if(!tab)return;
+  for(const t of $('createTabs').children)t.classList.toggle('active',t===tab);
+  for(const pane of document.querySelectorAll('[data-pane]'))pane.hidden=pane.dataset.pane!==tab.dataset.tab;
+};
+api('/config').then(c=>{config=c
+ targetEnv=environmentPicker('targetEnv');retryEnv=environmentPicker('retryEnv')
+ for(const [k,v] of Object.entries(c.datasets))$('dataset').add(new Option(names[k]+' · '+v+' 题',k))
+
+ for(const id of ['model','retryModel']){
+  $(id).add(new Option('自动策略（允许切换模型）',''))
+  for(const model of c.models||[])$(id).add(new Option(model,model))
+ }
+ for(const id of ['parallel','retryParallel']){
+  for(const n of c.parallel)$(id).add(new Option(n+' 路',n))
+  $(id).value=c.defaultParallel
+ }
+ for(const [k,v] of Object.entries(c.modules))check($('moduleChips'),k,v,k==='lock')
+ c.lockLabels=Object.assign({},...Object.values(c.lockGroups),c.lockExtras)
+ for(const [group,items] of Object.entries(c.lockGroups)){
+  add($('lockGroups'),'h4',group)
+  const box=add($('lockGroups'),'div','');box.className='checks'
+  for(const [key,label] of Object.entries(items))check(box,key,label,false)
+ }
+ for(const [key,label] of Object.entries(c.lockExtras))check($('lockExtraChips'),key,label,false)
+ for(const k of c.queryTypes)check($('queryChips'),k,k)
+ for(const [toggle,path] of [['pinSkill','skill'],['retryPinSkill','retrySkill']]){
+  $(toggle).oninput=()=>syncSkill(toggle,path)
+  syncSkill(toggle,path)
+ }
+ $('skill').value=c.skill;$('setup').oninput=change;load(true);window.onhashchange=route;route()
+}).catch(e=>errNotice(e.message))
+</script></html>
